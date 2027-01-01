@@ -1,7 +1,7 @@
 {
- "at": "2027-01-01T18:25:21-04:00",
- "total": 167,
- "ok": 142,
+ "at": "2027-01-01T18:37:16-04:00",
+ "total": 189,
+ "ok": 163,
  "failed": [
   "oGC",
   "g/mas-ka-kle/1",
@@ -25,6 +25,7 @@
   "g/kontak/3",
   "g/vidim/2",
   "g/kalson-all-star/2",
+  "g/pirouli-band/3",
   "g/pirouli-band/4",
   "g/pikan/4",
   "g/morne-bourg-mass/1"
@@ -37,7 +38,7 @@
   "W": "dc6f7ecc8089c40daa9a18cf689b897dca9b628e307863803ae0ed5a44489045",
   "K": "efead19cf3560a424de9e63f6c5ac9ed29000e33a11818afb62b545dfc4f351c",
   "L": "85d2edf800ef66dfb66249da2c9e5d01f0497a7c05a5172fe40c69a8d41b36ad",
-  "M": "3252e89ed1dd5349a8116ecd169909a388d7c59c8686cae0add97fba6acfc09d",
+  "M": "8946c19f75898a7cbc85a0fdad74f01d336ac7c91d205ffb003d914622e3d0ff",
   "A": "39e35de0c05190520cca0693e8e5d173d3c8021f6169d52e876974cebf7df029",
   "oF": "c5cc4fe2c4fd3d2408394cea5de4d9f8623221de039322496948d49ae135a382",
   "oL": "1d5942a5fb658a31d579681542071c66c8b94035bfc872cb0f0b8ecb2e0437dc",
@@ -45,8 +46,8 @@
   "oP": "08158cbd2444f685fd49e7c779389e9f1ad24b70db5f71b7d33a74937ecf065d",
   "oI": "0160999d46d9d4737dd1080970f0494e0d33cbd50d595d464abefc23e0199311",
   "oG": "a04e4a549e9c06d9e9cb47b0836122bc83eee60f14d308b22f535d79b2b32fcb",
-  "btRss": "4354647f2dce1426d67cc5587ec2cf54cf9d0622c7f5a099536b420163ab5560",
-  "goRss": "0cda22f0305eb42d84920ac6e7cdf8fea55a024b978c16c2dc1a77da0f867046",
+  "btRss": "66fd2f3355de644842d3a2d89032a7df4366f6b201a76e20fcaf57d978ba21df",
+  "goRss": "a7207bd82aef7417ae7d3402d64eb75d5830072cf6bc0fbe5cae1589536289d3",
   "saRss": "bd88c3c14fae14d8a8d36f3e9de956bee2ceadb4facfbe33c94cb257135e2868",
   "btArretes": "5ea3193b384698e0a82e0a239ea529f80d1441c89caa9cce56851a07b23c0824",
   "g/mas-ka-kle/2": "2ee53703d162ad0430fc7474c12bc5b7af3aa733b388d942ef7abbc082f9229a",
@@ -57,7 +58,7 @@
   "g/explosion-v/0": "3898e1271eeb6dd2ada8bb0c9c6b99ca373cb3e83c04c88e62206cb72faafdf8",
   "g/explosion-v/1": "b9b0153ac0e3e2933bc896444f71f2fe6f5ec069f999e86860eb37d77b6e866b",
   "g/akiyo/0": "bacbe07b70c132cc9726f93e8829ee3403abf03bfe6e3915c6761a027fc46b64",
-  "g/akiyo/1": "0069addeb46ee7302f6a4fa8bfc8f71bdefa802c4d8374f60f74d9f45357bf28",
+  "g/akiyo/1": "ded5229a86c3d256bffe8b5b50abcb096809d0c78139293a433eb78fe6797a56",
   "g/voukoum/1": "e77d4cf99eed284596d487b3b2db01f791c48386ed98edc7ada747ed3d0a9358",
   "g/kle-la/0": "c185ba710e46ec5a0f8e027389750ecc31e22b24bfff764ebe3108e8ddc14dbf",
   "g/kle-la/2": "15a68da8eab5fbc9fd7c4e7ffa5faafe2c0fcfca5cf510e6cd83951356a3ca0c",
@@ -79,7 +80,7 @@
   "g/voukoum/5": "5ff1068dfecac5020d9e624bc1f246b78abe4927651a98c68c379c74c562dcc0",
   "g/mas-ka-kle/3": "87d2bba5563d675d528eba8c9cfcf1e63a74990a0c22ee42f7ce47843185cdd9",
   "g/moun-ki-moun/2": "ecb9b3e7d85cd069efb7583c7252713abfda1cf87f9522b09cafb80912b2deee",
-  "g/kontak/4": "201d411e829e4fc30b4913f9918f5efb159e11373603700b44d63b598e724a09",
+  "g/kontak/4": "c59f4cc25a9ce97e01b9c3032f2549605b5c3e1844b62bbde191787d28f05676",
   "image/mangrov-la/logo": "9470e17584ac564a711320e69b776fbabfbe73ccdaac1d38b82aadd996003911",
   "image/inite-mas/logo": "97078370078d979b916e8eae384647b07322e60d3056094730e4a259d8b3d2f8",
   "image/sonje-sa/logo": "d5ade7e9e149fae147274d01c87f609c7a26ebc26fb9fe2047aa850de356d0f7",
@@ -107,13 +108,13 @@
   "image/kle-la/cover": "862f0db23d9a2d6e317d34647cc3ce137c9d078fdf9aa7e86471ae2f16b2b032",
   "image/ti-kanno/logo": "0ee079705d3b5b7bddd009bfec1aed6b4c4268e89c5f9764ef2d526695862390",
   "image/kontak/cover": "24468c82c03ecb0eec17bea3c1e85f3a722d56ed1f6091cf82c8c055e91ca262",
-  "KK": "863453a949473b6def142321a74ffcbd13c356b4a56c9d1aecd9610fd8a68cf9",
-  "KK9": "261e441d9ed5ac1fb9b5803f1c181c98735df7d9a7bafcd8b4a265b3f4598afa",
-  "KK16": "3c8f8816c571731585770a056009d78080f09924d50d548275c0f4e51cdec1f1",
-  "KK23": "1cfe2936b6c6d8aa98134abf3d62be8587f1cc50d17b9a217e6ea73555e4f240",
+  "KK": "a67193cc75afe43e0c669f049e4cf4b9266e345b122db359efb7126eda07d6b1",
+  "KK9": "28f9a5cb060886cba820dd7a20b70338a1bbb864e71209c97240efb912af60a8",
+  "KK16": "4298ac468d0848160e9080d417ce32dad7907a36f738d005983fd514643d89b1",
+  "KK23": "0ecf375379060e9970b397a28b88d568c75f702aef4bda76af3ab79a4e2a46f0",
   "linkRss": "ce916489dce290e26c48c559586bc27c95b8062550c38a84576c46c6e1fc8510",
   "cultureRss": "ca9a069f156f27bc43963673160f10a5d1c93fa7e815760e3ab16d98e45ac01e",
-  "presseRss": "03a53d9d475236da0d23a85095cc5523bbaeaf3655771ebd7fb62d7a2b89eb74",
+  "presseRss": "23f4d80bfd31527a03e6a7f74d3d2db02edc41d5e355d0038627a93879d9505d",
   "g/moun-ki-moun/4": "d9bcfa835f5ee5e91efa17303bf0929e3899589d3a49cb49751c5cbf02b9c247",
   "g/akiyo/3": "46a09d3dd840af683f109700559c386d2c2dce902ceaa32e50b5980c3eab4db0",
   "g/kongo-karayib/2": "97c7a00eedf711c0bd8413230439927dc13cc33def73699dcba9be3660cb7c88",
@@ -121,7 +122,7 @@
   "g/chenn-la/2": "d22dadf171a96fca8ab94dabf3ec3e1c244bcdc2720164d889470c681f7465fc",
   "g/mas-2-0/2": "0e2eee2f776e7c7948e8ae2bf22b4aeb823983d09968e7d0a7fe74ccb56e491e",
   "g/mas-ay/3": "1c76eda53331bbf1434abfe5d566d1e2bdfb9cffe5c8b56b47188441e8d36dd3",
-  "g/ti-kanno/2": "414689ad70d5d0939a484d3e4bda823ff1d063852ce39956653d3cb329904470",
+  "g/ti-kanno/2": "cd83bf043bef9fd281ebdc5562f68a6f5324ede6d9907e2e6a64814cc9fb9644",
   "g/mas-an-mas/2": "10fff40eed9cafb99dfadbf51ee94df90f54043ad3b0db946cdf8eeec7df2ee6",
   "g/avan-van/2": "6d6c2960b23c087ff3a2eb7dbdecfdf06d09ebb340859cb514a1dfd2f1f9dbf1",
   "g/waka/2": "7c59c10de4459c78a8f68ad84223bbce477e764957d49a3365872565c311c1fb",
@@ -129,10 +130,10 @@
   "g/waka-chire-band/2": "ddb454b6a85eaf0e7f10bc0e6174479b5137fbf48dd9179c2f5fb1c410faf96c",
   "g/matamba/2": "4eee61c52a188a016d2f9cd971cedb1081991211e14e59d3af1a36f80f62713f",
   "g/kasika/3": "a94b6a236fb89fdeb367cab07685a04eba5ff6239dd74dcd2430b219e4a28f6d",
-  "g/pirouli-band/2": "abeadd1b6dd25acaf8735f6d0e8625f6371ebbf8ec7e5d91bd06145a3855c6a9",
+  "g/pirouli-band/2": "96386719735f31f0904de1e5b147328652da60fdca25f5ee6c58106b6b3ccbc1",
   "g/pikan/2": "bb8e753ecc3ac7fb60fb066bad14613bc257075a9d126048c4ecf5c3eb90a66b",
   "g/volcan/2": "5f73dff735ad9f37247ffcd3919d9d5a4fb225ddf7ea30ded5c5752e3f7736bb",
-  "g/kolektif-mas-kiltirel/1": "5ef7e9995d329a5bf2afd4c65d0473b9b6388d694258f7568f43f639904df2a4",
+  "g/kolektif-mas-kiltirel/1": "74144083f83e704e24e5e727f5040f6267733f6d1f8af0f39276546429feecf4",
   "image/moun-ki-moun/cover": "68288f9764babf78bf0514356bf6820bb0d3bdf18cde0e7eb9c3bcbb0eb45687",
   "image/mas-2-0/cover": "5adfa81d7dcede4e3e3b7900927c2f624fa399d4abd66f8b1cef3ba870b2ddc6",
   "image/vim/cover": "c10fb4f913c7ab3ad55079e54bc75e2e5b7287b13a42e679d2e97d25cfc08385",
@@ -156,10 +157,10 @@
   "g/double-face/3": "ef81d3d6eb2e5d9afac2446d65a4dcedcbf9f196680d5f08ab9abfacbcf1ed9d",
   "g/guimbo-all-star/3": "66d69559bd184393326626a5bd1f3f41530cef0c36c75a89588eef5b498ff2ec",
   "g/guimbo-all-star/5": "269f3590a5814ebdd042cf946010445932cce52a3b62bf6a6c8d084d5d6850f3",
-  "g/atout-band/3": "e03337c3ebfd14f5a361569f825ba5491c937d2ddf841d82e8d05fcf62c67c9b",
+  "g/atout-band/3": "46e8e38ae3ca25fc368fe5c95846a80e4f356e6b8d3feff22ac5eceffc423f51",
   "g/pirouli-band/3": "420eb684f4fce04c970562d42ef1412d05a794b744ce7436b5969165aebe2f48",
   "g/pirouli-band/5": "eacc06edfd49db59d11741095a696f13cb77ba1587caa4305b49d4dd706618cf",
-  "g/pikan/3": "365a79a8f469ca79c78464181f22b59f7babb22edffb9de07d72bab914c72e35",
+  "g/pikan/3": "f1ca59e1acfa87a37082996b107680b141a9fbdb713f6e4e3f34d285799aeea8",
   "image/inite-mas/cover": "0a3177886332ea71135b1fb7f49d5c2a6a71880be721090a7ccb501c5102eb4e",
   "image/waka-chire-band/cover": "e36ab7e79b11b8753e1707e547e5968e2ca779d7ef6530b6c7bce4d3aebb85ca",
   "image/mas-2-0/logo": "4a87efd27d815ddee1cab25c816be90fd9bc216e5a40a1fd6d2908b3f429f0cd",
@@ -174,7 +175,29 @@
   "image/ti-kanno/cover": "8ccf05ce9def9943e0c16c77b3d2854449707822ebf36274d12fc5aa9e20148e",
   "image/mas-a-wobe/cover": "c33d3a3d32e1f89c16536a8ebfd6ec88bb774febb8269ea8453a128ffca5bb97",
   "image/ka-mass-ka/cover": "34d402fc2cf20899f464fb6f38e29c7f079f6ce6881055c0446cea958bf14879",
-  "image/sik-a-mas/logo": "50369dd4425bb1bae158a82eae1778257e0bb4c9f3cbd3a4167367c360598a40"
+  "image/sik-a-mas/logo": "50369dd4425bb1bae158a82eae1778257e0bb4c9f3cbd3a4167367c360598a40",
+  "image/guimbo-all-star/cover": "30b626633c2661f2f1b09bce6163c6655f57429c2257f2656b7b001471e2b01e",
+  "image/pikan/cover": "22c47b5669081a7f13c7a5d9e8b1d0255d3cd972d94e094b7c106ea388d86687",
+  "image/senat-all-star/cover": "c46c8d29ef95a8a02310b9e1efd8e5ab92d1b6e8cd1810fb9518cff6e7bed985",
+  "image/atout-band/cover": "a886076918d41a9a5553a9c9bcbc8062323f5e72ea18572beb2f42544cd1a38d",
+  "image/avan-van/cover": "825a7ccbec4cc2aacdc031489ff81a5c3afe6c0985d6756ea742ee93de2c4142",
+  "image/waka/cover": "bb647fcc43915323139a04f50a13aa92b2e87ff8b2db1fefdef0c205b01583b4",
+  "image/bouyot-doree/cover": "377a32d3fb2b7addc851593a79b26baa705993031795cc677b0e85a256ba2fc5",
+  "image/la-couronne-verte/cover": "54ffa3c4e75576e1ef3f32442e85c2eaf89ecb58018bc985839eb88ed76d79e1",
+  "image/karmelo/cover": "e72249255d878d6f933f2172d4fa408cd0f65d1868bc8f45f434f249cc81a49b",
+  "image/kalson-all-star/cover": "4b902265f3a923c47ba2dfd6e091a1924c94165941ecaddd618921dcc1e67997",
+  "image/lakou-zaboka/cover": "bdcd2629290c551cd10c8dd0fea8edf6a4e8d9f04eb7b43745d88a69c72c58b4",
+  "image/akwarel/cover": "35de688f2aa10fbfa4122789a15fe176b2f9c4cd67278a1820d4695c6f233abb",
+  "image/golden-star-114/cover": "4312e047ef91c72a0d611c1b2004cdd77d8ad22a9cda77cc48ec62cc4acb5efc",
+  "image/foud-la/cover": "5d0e9392492277f33257275f5cea0f6b2a6585002b4ba7795c772c1e1dad1ad6",
+  "image/black-marbre/cover": "a9043b3fa423371477cd33e0d552a3401e759b9871f183456c082041b6286c69",
+  "image/arioka/cover": "a73d054ee9999641c23a5aa1622916b239db5721cd0a022690d4ca613ac9f56c",
+  "image/soleil-d-argent/cover": "31e2279a4affcf09b3f9a665b7249c63848867741e626504d4bef0496a669419",
+  "image/vibration/cover": "d2c202975de39786a37e4a7c7a1aef379b0145f4216edc104b1a806b5016b4a2",
+  "image/pikanga/cover": "06cb3736cb03f5aec37d1c4d49e16c39fc87b6930dc7322e1d4624fd664b0f74",
+  "image/magma/cover": "0771d1d11e0de4d3048379c0f9d671d8f41d837b30ca62056a2a1d90683751db",
+  "image/ti-bwa/cover": "7c8b9bbdee20f59b8147eae66f6fe6af6eb3edb8f4fe855e83e950b7a69e520f",
+  "image/toumblack-tns/cover": "832159b664a31fb982ab5418ea2f20add87fbc22bcf65c5ceaefb6beb3eb6589"
  },
  "changed": [
   "M",
@@ -185,10 +208,11 @@
   "btRss",
   "goRss",
   "presseRss",
+  "g/akiyo/1",
+  "g/ti-kanno/2",
   "g/kontak/4",
   "g/atout-band/3",
   "g/pirouli-band/2",
-  "g/pirouli-band/3",
   "g/pikan/3",
   "g/kolektif-mas-kiltirel/1"
  ],
@@ -4537,7 +4561,12 @@
    "total": 4,
    "ok": 4,
    "direct": 0,
-   "changed": []
+   "changed": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/fr/artist/akiyo/129144336"
+    }
+   ]
   },
   "voukoum": {
    "events": [
@@ -4717,7 +4746,12 @@
    "total": 3,
    "ok": 3,
    "direct": 0,
-   "changed": []
+   "changed": [
+    {
+     "title": "Repère documentaire",
+     "url": "https://www.villedugosier.fr/vivre-au-gosier/vie-associative-et-des-quartiers/actualites-associatives/article/ti-kanno-ni-on-nouvo-bik-l-association-ti-kanno-a-un-nouveau-local"
+    }
+   ]
   },
   "yo-min-m": {
    "events": [],
@@ -5024,16 +5058,12 @@
   "pirouli-band": {
    "events": [],
    "total": 6,
-   "ok": 5,
+   "ok": 4,
    "direct": 2,
    "changed": [
     {
      "title": "Repère documentaire",
      "url": "https://www.kariculture.net/carnaval-de-guadeloupe-dimanche-gras-habituel-pointe-a-pitre-2e-partie/"
-    },
-    {
-     "title": "Facebook",
-     "url": "https://www.facebook.com/piroulibandofficiel/"
     }
    ]
   },
@@ -5363,6 +5393,237 @@
      "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
     }
    ]
+  }
+ },
+ "media": {
+  "at": "2027-01-01T18:37:16-04:00",
+  "groups": 100,
+  "pages": 59,
+  "unavailable": 0,
+  "rejected": 0,
+  "added": 17,
+  "items": {
+   "pirouli-band": {
+    "photos": [
+     {
+      "url": "https://www.kariculture.net/wp-content/uploads/2019/03/Dimanche-Gras2-Guadeloupe-0-600x381.jpg",
+      "source": "https://www.kariculture.net/carnaval-de-guadeloupe-dimanche-gras-habituel-pointe-a-pitre-2e-partie/",
+      "credit": "Kariculture",
+      "fingerprint": "7d69ab7691f63ce11618677ea6d044bc64ce625adc87a52fbb1ef8ae6124ea62",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Pirouli band · Kariculture"
+     }
+    ]
+   },
+   "bouyot-doree": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/278-IMG_4116M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3618/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "ed864091cf21492862d6a1f8c8b0b178b3332d5c1972c3b050e7e7599b90a672",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Bouyot dorée · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "golden-star-114": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/203-IMG_3815M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3543/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "f9df3af851152466734d2255ba836522133bbf7f6f5e24267451cc70ca519e9c",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Golden star 114 · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "toumblack-tns": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/271-IMG_4104M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3611/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "a5dfc9e2871a54ace0d13afefb7904919f2686ee1fe0c51023871ee6d7cc2567",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Toumblack TNS · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "black-marbre": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/133-IMG_3597M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3473/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "e379c12e6717fe87cfe855b41321480c5e03b8c02dd36cc04e466c6ff34c67ee",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Black marbré · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "pikan": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/210-IMG_3844M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3550/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "09129dc3e5e1a684967858aafd6288fb1f65d15fb003c54e9db5023daf71f849",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Pikan · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "la-couronne-verte": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/138-IMG_3611M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3478/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "515789569fc8aee409b2577e64130a63d96f4d34608158b4234a6ade7d70913d",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "La couronne verte · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "kontak": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/149-IMG_3662M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3489/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "143d6e4c3f6626abf9f65ae3489d05cad3e5517115af4543c23a7112e4d5a5ad",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Kontak · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "guimbo-all-star": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/161-IMG_3695M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3501/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "a1a4a613b49cbbcefe03d487d52f874b6f29b9e7912bba251b0293d64964496b",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Guimbo All Star · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "senat-all-star": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/169-DSC09076M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3509/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "6a407e5563c3ada3303f0f6a0f686021010074cc7f0368c2a82c6edd59d70de9",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Senat all star · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "avan-van": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/183-DSC09092M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3523/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "f433381a636d2163651e8ad064c712bf43801dbcf1fa2a04b14cda303f8e4cbd",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Avan Van · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "karmelo": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/195-DSC09112M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3535/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "67ae30c81995e2afdd876f2ab4f3b5330e8c49c6c0fa0f2126a811d60b87eba9",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Karmelo · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "kalson-all-star": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/219-IMG_3924M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3559/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "7677a2cc5117c69e66764d324d6f6f49a84ea4f476c4fbc1c242883c36f6938f",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Kalson all star · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "akwarel": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/234-IMG_3966M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3574/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "4d56bacaa42825896db5fcf685583fb30e574db4ce106eb00fb826e1e822f1a0",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Akwarel · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "vibration": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/274-DSC09297M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3614/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "b4df19170fdebcfa377cfc3d1a042e01cf591b9d2477478f6864a75038cd5d58",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Vibration · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "waka": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/284-IMG_4138M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3624/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "00b9f69871531b9fefec8f29c74aa7c53cdbb682133d6c229fe23e35026870bd",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Waka · Tiracoon · Carnaval 2013"
+     }
+    ]
+   },
+   "magma": {
+    "photos": [
+     {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/288-IMG_4153M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3628/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "fingerprint": "3112969fac993f8c31fef0bb063883e5ab35e6ebeeda390e06044433c816de22",
+      "at": "2027-01-01T18:37:16-04:00",
+      "type": "Photo",
+      "alt": "Magma · Tiracoon · Carnaval 2013"
+     }
+    ]
+   }
   }
  }
 }
