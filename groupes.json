@@ -1592,10 +1592,13 @@
     "description": "Vibration appartient aux formations à caisses claires du carnaval à Sainte-Rose. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "HelloAsso": "https://www.helloasso.com/associations/vibration-nouvelle-formule"
     },
     "songs": [],
-    "aliases": [],
+    "aliases": [
+      "Vibration Nouvelle Formule"
+    ],
     "category": "Groupe",
     "palette": {
       "bg": "#0b1319",
@@ -1976,13 +1979,16 @@
     "id": "mouvman-kalite",
     "name": "Mouvman Kalité",
     "category": "Groupe à po",
-    "city": "Guadeloupe",
+    "city": "Basse-Terre",
     "description": "Les tambours à po de Mouvman Kalité ouvrent la série de concerts de carnaval de la brasserie Lékouz à Goyave, le 9 janvier 2027.",
     "links": {
-      "Concert à Goyave · KKFèt": "https://kkfet.com/event/mouvman-kalite-group-a-po-a-la-brasserie-lekouz/"
+      "Concert à Goyave · KKFèt": "https://kkfet.com/event/mouvman-kalite-group-a-po-a-la-brasserie-lekouz/",
+      "HelloAsso": "https://www.helloasso.com/associations/mouvman-kiltirel-kalite"
     },
     "songs": [],
-    "aliases": [],
+    "aliases": [
+      "Mouvman Kiltirèl Kalité"
+    ],
     "palette": {
       "bg": "#10210f",
       "paper": "#18321d",
@@ -2062,10 +2068,13 @@
     "description": "Le comité carnavalesque du Moule annonce Tout’ Génération Mass parmi les groupes locaux du déboulé du 3 janvier 2027, avec Avan Van et Mas Moul Massif.",
     "category": "Groupe",
     "links": {
-      "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement"
+      "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement",
+      "Facebook": "https://www.facebook.com/toutesgenerationsmass/"
     },
     "songs": [],
-    "aliases": [],
+    "aliases": [
+      "Toutes Générations Mass"
+    ],
     "palette": {
       "bg": "#221402",
       "paper": "#332312",

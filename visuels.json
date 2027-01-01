@@ -987,6 +987,11 @@
       "credit": "Tiracoon · Carnaval 2013",
       "type": "Photo",
       "alt": "Vibration · Tiracoon · Carnaval 2013"
+    },
+    "logo": {
+      "url": "https://cdn.helloasso.com/img/logos/cropped-image-039c3d531e1c43a787032b3953dd1ade.png",
+      "source": "https://www.helloasso.com/associations/vibration-nouvelle-formule",
+      "credit": "Vibration Nouvelle Formule · HelloAsso"
     }
   },
   "pikanga": {
@@ -1167,5 +1172,19 @@
         "alt": "Le Pwen · 2025"
       }
     ]
+  },
+  "mouvman-kalite": {
+    "logo": {
+      "url": "https://cdn.helloasso.com/img/logos/cropped-image-3eb870ca230f41c78cc9c3e1b23caadf.png",
+      "source": "https://www.helloasso.com/associations/mouvman-kiltirel-kalite/adhesions/adhesion-kal-te",
+      "credit": "Mouvman Kiltirèl Kalité · HelloAsso"
+    }
+  },
+  "tout-generation-mass": {
+    "avatar": {
+      "url": "images/tgm-profil.jpg",
+      "source": "https://www.facebook.com/toutesgenerationsmass/",
+      "credit": "Image de profil · Tgm Moule · Toutes Générations Mass"
+    }
   }
 }
