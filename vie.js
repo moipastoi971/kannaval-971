@@ -29,7 +29,7 @@ function directory(){leaveProfile();
  const find=$('#find');
  (find.oninput=()=>{
  let list=groups.filter(g=>norm([g.name,g.city,g.description,...(g.aliases||[])].join(' ')).includes(norm(find.value)));
- $('#results').innerHTML='<p>'+list.length+' fiche'+(list.length>1?'s':'')+' · Répertoire historique et actuel. La présence dans cet annuaire ne confirme pas une participation en 2027.'+'</p>'+list.map(g=>'<button class="group" data-g="'+safe(g.id)+'">'+(visuals[g.id]?.logo?'<img loading="lazy" alt="" referrerpolicy="no-referrer" src="'+safe(visuals[g.id].logo.url)+'">':'')+'<span><strong>'+safe(g.name)+'</strong><br>'+safe(g.category+' · '+g.city)+'</span></button>').join('');
+ $('#results').innerHTML='<p>'+list.length+' fiche'+(list.length>1?'s':'')+' · Répertoire historique et actuel. La présence dans cet annuaire ne confirme pas une participation en 2027.'+'</p>'+list.map(g=>'<button class="group" data-g="'+safe(g.id)+'">'+((visuals[g.id]?.logo||visuals[g.id]?.avatar)?'<img loading="lazy" alt="" referrerpolicy="no-referrer" src="'+safe((visuals[g.id].logo||visuals[g.id].avatar).url)+'">':'')+'<span><strong>'+safe(g.name)+'</strong><br>'+safe(g.category+' · '+g.city)+'</span></button>').join('');
  })();dlg.showModal();dlg.scrollTop=0
 }
 function group(g,pick,live=false){if(!g)return;if(g.id==='voukoum')return renderVoukoum(g,pick,live);profilePage(g,pick,live)}

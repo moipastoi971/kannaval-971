@@ -2,7 +2,7 @@
 let groupMap,groupLife,groupReturn;
 function groupHeading(g,logo,menu){
  return `<div class="vbar"><button id="vback" aria-label="Retour aux groupes">←</button><b>Kannaval <em>971</em></b></div>
- <div class="identity">${logo?`<img class="vemblem" referrerpolicy="no-referrer" src="${safe(logo.url)}" alt="Logo de ${safe(g.name)}">`:''}<div><h1 id="v-title">${safe(g.name)}</h1><span>${g.id==='voukoum'?'Bas-du-Bourg · Basse-Terre':safe(g.city)}</span></div></div>
+ <div class="identity">${logo?`<img class="vemblem" referrerpolicy="no-referrer" src="${safe(logo.url)}" alt="${logo===visuals[g.id]?.avatar?'Photo de profil':'Logo'} de ${safe(g.name)}">`:''}<div><h1 id="v-title">${safe(g.name)}</h1><span>${g.id==='voukoum'?'Bas-du-Bourg · Basse-Terre':safe(g.city)}</span></div></div>
  <nav class="tabs" aria-label="Rubriques du groupe">${menu.map(([id,t])=>`<button data-j="${id}">${t}</button>`).join('')}</nav>
  <div class="vshell reportage"><div class="vhero" id="v-actus"><div class="mosaic" hidden></div><div class="vintro">`;
 }
@@ -60,7 +60,7 @@ function profilePage(g,pick,live=false){
  leaveProfile();
  groupLife=new AbortController();
  const thread='g-'+g.id, info=watch.groups?.[g.id], media=visuals[g.id]||{};
- const {logo,cover,gallery}=media,assets=[cover,...(media.photos||[])].filter(Boolean);
+ const {logo,avatar,cover,gallery}=media,assets=[cover,...(media.photos||[])].filter(Boolean);
  const slides=assets.filter(x=>x.type!=='Bannière'),banners=assets.filter(x=>x.type==='Bannière');
  const name=safe(g.name),town=safe(g.city);
  const events=data.events.filter(e=>within(e,g)).sort((a,b)=>a.date.localeCompare(b.date));
@@ -81,7 +81,7 @@ function profilePage(g,pick,live=false){
  const press=pressLinks(g);
 
  const menu=[['actus','Actus'],['route','Parcours'],['agenda','Agenda'],['portrait','Portrait'],...(g.songs?.length?[['culture','Chants']]:[]),['mur','Photos']];
- panel.innerHTML=`${groupHeading(g,logo,menu)}${first?`${nextDate(first,first.type,eventHours(first)||'À préciser',place(first))}<div class="vactions"><button class="vact" data-pick="${safe(first.id)}">${available(first)?'Voir le parcours':first.point?'Voir la carte':'Voir le secteur'}</button><button data-event="${safe(first.id)}">Détails et photos</button></div>
+ panel.innerHTML=`${groupHeading(g,logo||avatar,menu)}${first?`${nextDate(first,first.type,eventHours(first)||'À préciser',place(first))}<div class="vactions"><button class="vact" data-pick="${safe(first.id)}">${available(first)?'Voir le parcours':first.point?'Voir la carte':'Voir le secteur'}</button><button data-event="${safe(first.id)}">Détails et photos</button></div>
  <small>${first.window?'Départ à confirmer. ':''}${!available(first)&&['Déboulé','Parade'].includes(first.type)?'Rues de passage à confirmer. ':''}Heure de Guadeloupe.</small>`:
  `<div class="vcap">Prochaine sortie</div><h2>Date à confirmer</h2><div class="vactions"><button class="vact" data-j="${nearby.length?'agenda':'portrait'}">${nearby.length?'Sorties à '+town:'Découvrir le groupe'}</button><button data-j="mur">Publier une photo</button></div>`}</div></div>
  ${first?following(upcoming,first,slides.map(x=>x.url),'pick'):''}
@@ -100,7 +100,7 @@ function profilePage(g,pick,live=false){
  <div class="gnet">${gallery?link(gallery.url,gallery.title):''}${visit(links)}<button id="copygroup">Partager ↗</button></div></div>
  ${g.songs?.length?`<div class="vblock" id="v-culture"><h2>Chants et enregistrements</h2><ul>${g.songs.map(t=>`<li>${safe(t)}</li>`).join('')}</ul>${visit(Object.fromEntries(Object.entries(links).filter(([k])=>/Apple Music|YouTube/.test(k))))}</div>`:''}
  <div id="v-mur" class="vblock"><div class="vcap">Avec ${name}</div><h2>Vos photos et commentaires</h2><div id="group-wall"></div></div>
- <div class="vblock vcredits"><details><summary>Sources et crédits</summary><p>${logo?'':'Logo non vérifié.'}</p><p>Veille toutes les 4 h${stamp?' · Dernier passage le '+stamp:''}${info?' · '+info.ok+' / '+info.total+' sources consultables':''}. ${!info||info.direct?'':'Aucune source directe suivie lors de ce relevé.'}</p>${credit(logo)}${assets.map(credit).join('')}${visit(refs)}</details></div></div>`;
+ <div class="vblock vcredits"><details><summary>Sources et crédits</summary><p>${logo?'':'Logo non vérifié.'}</p><p>Veille toutes les 4 h${stamp?' · Dernier passage le '+stamp:''}${info?' · '+info.ok+' / '+info.total+' sources consultables':''}. ${!info||info.direct?'':'Aucune source directe suivie lors de ce relevé.'}</p>${credit(logo||avatar)}${assets.map(credit).join('')}${visit(refs)}</details></div></div>`;
  mountMosaic(slides);
  $('#vback').onclick=()=>{
   const origin=groupReturn;directory();const input=$('#find');input.value=origin.query;input.dispatchEvent(new Event('input'));

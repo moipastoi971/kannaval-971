@@ -11,7 +11,21 @@
       "url": "https://cdn.helloasso.com/img/logos/mouvman%20kiltirel%20inite%20mas-614ecdf8d1b9475ba74d29b5a2af0c60.jpg?height=140&img_format=webp&quality=80&resize=fill&width=140",
       "source": "https://www.helloasso.com/associations/mouvman-kiltirel-inite-mas",
       "credit": "Fiche de l’association sur HelloAsso"
-    }
+    },
+    "cover": {
+      "url": "https://www.kariculture.net/wp-content/uploads/2018/01/Carnaval-Guadeloupe-2018-10-1024x768.jpg",
+      "source": "https://www.kariculture.net/carnaval-groupes-a-peau-show-toujours/",
+      "credit": "Kariculture",
+      "type": "Photo"
+    },
+    "photos": [
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2018/02/Carnaval-Guadeloupe-2018-12-1024x768.jpg",
+        "source": "https://www.kariculture.net/carnaval-tendance-ecolo-mas-pas-cher/",
+        "credit": "Kariculture · Groupe INITÉ MAS",
+        "type": "Photo"
+      }
+    ]
   },
   "sonje-sa": {
     "cover": {
@@ -72,6 +86,12 @@
     "gallery": {
       "url": "https://rci.fm/guadeloupe/infos/Culture/Carnaval-de-Basse-Terre-le-groupe-Waka-Chire-Band-de-Sainte-Rose-sacre-Maestro-2026",
       "title": "En images · rci.fm"
+    },
+    "cover": {
+      "url": "https://www.kariculture.net/wp-content/uploads/2019/03/Dimanche-Gras-Guadeloupe-46-1024x768.jpg",
+      "source": "https://www.kariculture.net/carnaval-de-guadeloupe-dimanche-gras-habituel-pointe-a-pitre-1ere-partie/",
+      "credit": "Kariculture · Groupe “Waka Chiré Band”",
+      "type": "Photo"
     }
   },
   "mas-ka-kle": {
@@ -188,6 +208,12 @@
         "source": "https://thelinkfwi.fr/istwa-a-mas-moun-ki-moun-konnet-pase-a-w-se-on-biye-pou-demen/",
         "credit": "The Link FWI · Reportage",
         "type": "Photo"
+      },
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2018/02/Carnaval-de-Guadeloupe-4-1024x768.jpg",
+        "source": "https://www.kariculture.net/carnaval-tendance-ecolo-mas-pas-cher/",
+        "credit": "Kariculture · Groupe MOUN KI MOUN",
+        "type": "Photo"
       }
     ]
   },
@@ -202,7 +228,21 @@
       "url": "https://cdn.helloasso.com/img/logos/croppedimage-ab52725b586f442ab5b369ba3e489963.png?height=140&img_format=webp&quality=80&resize=fill&width=140",
       "source": "https://www.helloasso.com/associations/nasyon-a-neg-mawon",
       "credit": "Fiche de l’association sur HelloAsso"
-    }
+    },
+    "photos": [
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2018/01/Carnaval-Guadeloupe-2018-1-678x381.jpg",
+        "source": "https://www.kariculture.net/carnaval-groupes-a-peau-show-toujours/",
+        "credit": "Évelyne Chaville · Kariculture",
+        "type": "Photo"
+      },
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2018/02/Mercredi-des-Cendres-Mort-du-Roi-Vaval-0-678x381.jpg",
+        "source": "https://www.kariculture.net/carnaval-2018-roi-vaval-mort-mercredi-cendres/",
+        "credit": "Évelyne Chaville · Kariculture",
+        "type": "Photo"
+      }
+    ]
   },
   "vidim": {
     "cover": {
@@ -291,7 +331,21 @@
       "url": "https://static.wixstatic.com/media/6f4929_18ab9b505e7449a9b0848e1725d7e85d~mv2.png",
       "source": "https://www.klelamass.com/",
       "credit": "Klé La"
-    }
+    },
+    "photos": [
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2019/01/Carnaval-Ben-Démaré-6-B-1024x768.jpg",
+        "source": "https://www.kariculture.net/groupes-carnaval-ben-demare-jour-de-lan/",
+        "credit": "Kariculture",
+        "type": "Photo"
+      },
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2018/02/Carnaval-de-Guadeloupe-35-1024x768.jpg",
+        "source": "https://www.kariculture.net/carnaval-tendance-ecolo-mas-pas-cher/",
+        "credit": "Kariculture · Groupe KLÉ LA",
+        "type": "Photo"
+      }
+    ]
   },
   "ti-kanno": {
     "logo": {
@@ -335,7 +389,12 @@
         "credit": "The Link FWI · Reportage",
         "type": "Photo"
       }
-    ]
+    ],
+    "logo": {
+      "url": "https://ekomoun.com/wp-content/uploads/2024/10/MAS2-02024-logo-1024x1024.webp",
+      "source": "https://ekomoun.com/organisme/mas-2-0/",
+      "credit": "Mas 2.0 · Fiche Ékomoun"
+    }
   },
   "vim": {
     "gallery": {
@@ -347,7 +406,15 @@
       "source": "https://thelinkfwi.fr/istwa-a-mas-vim-lheure-de-la-transmission/",
       "credit": "The Link FWI · Reportage",
       "type": "Photo"
-    }
+    },
+    "photos": [
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2018/01/Carnaval-Guadeloupe-2018-44-C-1024x584.jpg",
+        "source": "https://www.kariculture.net/carnaval-groupes-a-peau-show-toujours/",
+        "credit": "Kariculture",
+        "type": "Photo"
+      }
+    ]
   },
   "kongo-karayib": {
     "gallery": {
@@ -379,7 +446,27 @@
     "gallery": {
       "url": "https://www.lesilesdeguadeloupe.com/fete-manifestation/kasika-chante-nwel-2026/",
       "title": "En images · lesilesdeguadeloupe.com"
-    }
+    },
+    "cover": {
+      "url": "https://thelinkfwi.fr/wp-content/uploads/2025/12/Kasika-10-1620x1080.jpg",
+      "source": "https://thelinkfwi.fr/kasika-40-ans-a-faire-vibrer-noel-en-guadeloupe/",
+      "credit": "The Link FWI · Kasika, 40 ans sur scène",
+      "type": "Photo"
+    },
+    "photos": [
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2025/12/Kasika-6-1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/kasika-40-ans-a-faire-vibrer-noel-en-guadeloupe/",
+        "credit": "The Link FWI · Kasika, 40 ans sur scène",
+        "type": "Photo"
+      },
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2025/12/Kasika-1-1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/kasika-40-ans-a-faire-vibrer-noel-en-guadeloupe/",
+        "credit": "The Link FWI · Kasika, 40 ans sur scène",
+        "type": "Photo"
+      }
+    ]
   },
   "guimbo-all-star": {
     "gallery": {
@@ -396,6 +483,12 @@
     "gallery": {
       "url": "https://rci.fm/guadeloupe/infos/Societe/Marie-Galante-la-tradition-du-Ben-Demare-respectee-par-les-membres-de-Yon-de-Mas",
       "title": "En images · rci.fm"
+    },
+    "cover": {
+      "url": "https://rci.fm/sites/default/files/2026-01/WhatsApp%20Image%202026-01-01%20at%208.52.14%20AM%20%282%29.jpeg",
+      "source": "https://rci.fm/guadeloupe/infos/Societe/Marie-Galante-la-tradition-du-Ben-Demare-respectee-par-les-membres-de-Yon-de-Mas",
+      "credit": "RCI Guadeloupe · Ben Démaré à Marie-Galante, 1er janvier 2026",
+      "type": "Photo"
     }
   },
   "k-mawon": {
@@ -414,6 +507,11 @@
     "gallery": {
       "url": "https://www.kariculture.net/kolektif-mas-kiltirel-presente-larel-an-nou/",
       "title": "Exposition · Kariculture"
+    },
+    "logo": {
+      "url": "https://www.laboutiqueducarnaval.com/wp-content/uploads/2025/11/kmk.jpg",
+      "source": "https://www.laboutiqueducarnaval.com/kolektif-mas-kiltirel/",
+      "credit": "Kolèktif Mas Kiltirèl · La Boutique du Carnaval"
     }
   },
   "pikan": {
@@ -442,7 +540,20 @@
       "source": "https://www.lesilesdeguadeloupe.com/commerce-service/double-face-mas-xperience/",
       "credit": "Comité du tourisme des îles de Guadeloupe · fiche de la prestation",
       "type": "Photo"
-    }
+    },
+    "avatar": {
+      "url": "images/double-face-profil.jpg",
+      "source": "https://www.facebook.com/doubleface971/",
+      "credit": "Photo de profil · Facebook du groupe"
+    },
+    "photos": [
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2019/03/Dimanche-Gras-Guadeloupe-0-600x381.jpg",
+        "source": "https://www.kariculture.net/carnaval-de-guadeloupe-dimanche-gras-habituel-pointe-a-pitre-1ere-partie/",
+        "credit": "Kariculture · Groupe \"Double Face\"",
+        "type": "Photo"
+      }
+    ]
   },
   "volcan": {
     "cover": {
@@ -506,6 +617,11 @@
     "gallery": {
       "url": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre",
       "title": "Photos de la parade de 2024 · RCI"
+    },
+    "logo": {
+      "url": "images/atout-band-profil.jpg",
+      "source": "https://www.facebook.com/atoutband/",
+      "credit": "Photo de profil · Facebook du groupe"
     }
   },
   "avan-van": {
@@ -525,5 +641,44 @@
       "url": "https://rci.fm/guadeloupe/infos/Culture/Revivez-la-Giga-parade-maestro-du-Mardi-Gras-Basse-Terre",
       "title": "Photos de la parade de 2024 · RCI"
     }
+  },
+  "mas-a-yo": {
+    "logo": {
+      "url": "https://www.villedugosier.fr/local/cache-gd2/de/1f5eb3c0d3708889a62b844f7e4e42.webp?1793895880",
+      "source": "https://www.villedugosier.fr/vivre-au-gosier/vie-associative-et-des-quartiers/actualites-associatives/article/on-dimanch-an-mas-eve-mas-a-yo",
+      "credit": "Ville du Gosier · Mas A Yo"
+    }
+  },
+  "otantik-mass": {
+    "cover": {
+      "url": "https://i0.wp.com/karibbeannewsweek.com/wp-content/uploads/2021/03/otantik-mass.jpg?fit=780%2C774&ssl=1",
+      "source": "https://karibbeannewsweek.com/2021/03/03/carnaval-2021-les-instruments-du-groupe-otantik-mass-ont-resonne-le-mercredi-des-cendres-a-marie-galante/",
+      "credit": "K@ribbean Newsweek · Reportage de Salaura Didon, 17 février 2021 · Banderole",
+      "type": "Photo"
+    }
+  },
+  "50-50": {
+    "cover": {
+      "url": "https://www.kariculture.net/wp-content/uploads/2022/04/Misyé-Mizik-Mas-Larel-Senjan-Mozar-5-1024x683.jpg",
+      "source": "https://www.kariculture.net/misye-mizik-mas-larel-senjan-dalain-mozar-livre-acteur-majeur-carnaval-guadeloupeen/",
+      "credit": "Kariculture · Le groupe à peau 50/50",
+      "type": "Photo"
+    }
+  },
+  "mas-moul-massif": {
+    "cover": {
+      "url": "https://www.lenordguadeloupe.com/wp-content/uploads/2023/02/mass-moul-massif-cs-mart.png",
+      "source": "https://www.lenordguadeloupe.com/blog/top-depart-pour-le-carnaval-de-guadeloupe/",
+      "credit": "Office de tourisme du Nord Grande-Terre · Mas Moul Massif",
+      "type": "Photo"
+    },
+    "photos": [
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2019/01/Ti-Mas-Guadeloupe-1A-1024x768.jpg",
+        "source": "https://www.kariculture.net/carnaval-guadeloupe-reglementer-groupes-ti-mas/",
+        "credit": "Kariculture · Mas Moul Massif",
+        "type": "Photo"
+      }
+    ]
   }
 }
