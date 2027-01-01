@@ -29,25 +29,46 @@ dialog.gp{--ink:#f4f4f4;--dim:#d2dae0;--line:color-mix(in srgb,var(--mint) 29%,v
 .mot1 .gposter:before{background:repeating-linear-gradient(45deg,transparent 0 var(--step),var(--mint) var(--step) calc(var(--step) + 5px),transparent calc(var(--step) + 5px) calc(2 * var(--step)),var(--sand) calc(2 * var(--step)) calc(2 * var(--step) + 2px))}
 .mot2 .gposter:before{background:repeating-conic-gradient(from 25deg at 20% 28%,var(--mint) 0deg 3deg,transparent 3deg 9deg,var(--sand) 9deg 10deg,transparent 10deg 16deg)}
 .mot3 .gposter:before{background:radial-gradient(ellipse at 50% 0%,transparent 43%,var(--mint) 45% 51%,transparent 54%) 0 0/calc(2 * var(--step)) var(--step)}
-.gposter strong{font:700 clamp(38px,5.3vw,88px)/1.04 Fraunces,Georgia,serif;letter-spacing:-.045em;max-width:100%;overflow-wrap:anywhere;text-wrap:balance}
-.gposter span{color:var(--mint);font-size:14px;letter-spacing:.09em;font-weight:700}
-.gposter small{position:absolute;bottom:10px;right:10px;padding:3px 8px;font-size:11px;background:var(--deep);color:var(--dim);border-radius:6px}
-.gp .vphoto:has(img:not([hidden])) .gposter{visibility:hidden}
-.gp .vphoto:has(.banner){min-height:250px;align-self:center}
-.gp .vphoto:has(.banner) img{background:var(--deep)}
-.gp .vintro p{font-size:16px}
-.gp .vid .vloc{font-size:16px}
-@media(max-width:850px){
-.gp .vphoto{min-height:0;aspect-ratio:1.4}
-.gp .vphoto:has(.banner){min-height:0;aspect-ratio:2}
-.gp .vphoto:has(img[hidden]),.gp .vphoto:not(:has(img)){aspect-ratio:1.65}
-.gp .vemblem{width:63px;height:63px}
-.gp .vid:has(.vemblem) #v-title{padding-right:72px}
-.gp #v-title{font-size:clamp(30px,8.2vw,48px)}
-.gposter strong{font-size:clamp(24px,8vw,52px)}
-.gposter span{font-size:12px}
-.gposter small{font-size:10px;bottom:4px;right:4px}
-.gp .vfeature{gap:10px}
-.gp .vintro p{margin:0 0 14px}
-.gp .vhead{min-width:0}
+
+dialog.gp .reportage{background:var(--panel)}
+.gp .reportage .vhero{background:var(--panel);border-top:5px solid var(--trim,var(--mint))}
+.gp .reportage .vphoto:after{background:linear-gradient(90deg,var(--panel),color-mix(in srgb,var(--panel) 90%,transparent) 17%,transparent 69%),linear-gradient(0deg,#0005,transparent 33%)}
+.gp .reportage .vphoto:has(img:not([hidden])) .gposter{visibility:hidden}
+.gp .reportage .vphoto:not(:has(img:not([hidden]))){background:linear-gradient(130deg,var(--sea),var(--base,var(--deep)))}
+.gp .gposter:after{background:radial-gradient(closest-side at 70% 55%,var(--trim,var(--mint)),transparent 80%);opacity:.28}
+.gp .reportage #v-title{color:var(--sand);font-size:clamp(46px,5.6vw,86px);letter-spacing:-.05em;line-height:1.04}
+.gp .reportage .vintro h2{color:var(--ink)}
+.gp .reportage .vintro small{color:var(--dim)}
+.gp .reportage .vgallery{background:color-mix(in srgb,var(--deep) 91%,transparent);padding:3px 14px;max-width:48%}
+.gp .reportage .vgallery .gcredit{padding:5px 0}
+.gp .reportage .vlead{margin-inline:0}
+.gp .reportage .vnews{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.gp .vnews>div:not(:has(img:not([hidden]))){padding-top:18px;border-top:4px solid var(--trim,var(--mint))}
+.gp .vnews img[hidden]{display:none}
+.gp .reportage .vfeature{background:var(--sea)}
+.gp .reportage .vfeature:hover{background:var(--mint)}
+.gp .reportage .vhero{padding-bottom:22px}
+.gp .vintro h2+.vactions{margin-top:20px}
+.gp .reportage .vbrand{overflow-wrap:anywhere}
+.gp .reportage .vemblem{width:64px;height:64px;border-radius:50%;flex:none}
+.gp .reportage .vsub{max-width:none}
+.gp .reportage .vhero:focus{outline:none}
+@media(max-width:900px){
+ .gp .reportage .vphoto:after{background:linear-gradient(0deg,var(--panel),color-mix(in srgb,var(--panel) 82%,transparent) 14%,transparent 60%)}
+ .gp .reportage #v-title{font-size:clamp(35px,10.8vw,64px);margin:10px 0 16px}
+ .gp .reportage .vgallery{padding:0 10px;max-width:calc(100% - 24px)}
+ .gp .gcredit a{font-size:11px}
+ .gp .reportage .vemblem{width:48px;height:48px}
+ .gp .reportage #v-actus .vphoto:not(:has(img:not([hidden]))){height:clamp(118px,31vw,210px)}
+ .gp .reportage .vbrand{margin-top:-54px}
+ .gp .vfeature{gap:10px}
+ .gp .vhead{min-width:0}
 }
+
+.gp[data-gid="aqua-band-star"] .gposter:before{inset:0;transform:none;opacity:.92;background:repeating-radial-gradient(ellipse at 68% 96%,transparent 0 29px,#fac865aa 30px 31px,transparent 32px 38px,#febc4666 39px 40px),repeating-conic-gradient(from 6deg at 68% 96%,#c97b1e 0deg 1deg,#543312 1.5deg 5deg,#98611c 5.5deg 6deg,#38200c 6.5deg 12deg)}
+.gp[data-gid="aqua-band-star"] .gposter:after{background:radial-gradient(ellipse at 60% 75%,#ffe297,transparent 48%);opacity:.65}
+.gp .reportage .vphoto:has(.banner){min-height:0}
+.gp .reportage .vblock,.gp .reportage .vbrand{overflow-wrap:anywhere}
+.gp .reportage .vintro .vtimes b{font-variant-numeric:tabular-nums}
+.gp .reportage .vintro .vtimes{flex-wrap:wrap}
+@media(min-width:901px){.gp .reportage .vhero{padding-bottom:0}.gp .reportage .vphoto{min-height:0}}

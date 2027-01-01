@@ -1,0 +1,49 @@
+dialog:has(.evsheet){width:min(480px,95vw);max-height:92dvh;padding:24px;scrollbar-width:thin}
+dialog:has(.evsheet) #close{width:40px;height:40px;line-height:1;z-index:3;top:0;box-shadow:0 0 0 4px #fff9ed}
+.evsheet{font:16px/1.42 system-ui,sans-serif;color:#261538}
+.evsheet svg{width:20px;height:20px;flex-shrink:0}
+.evtop,.evdate,.evplace,.evbuttons,.evbuttons>*{display:flex;align-items:center;gap:10px}
+.evtop{min-height:40px;flex-wrap:wrap;gap:6px 12px;padding-right:6px}
+.evtop>span{font-size:12px;letter-spacing:1.3px;font-weight:800;color:#991045;text-transform:uppercase}
+.evtop>b{font-size:14px}
+.evsheet button[data-g]{display:inline-flex;align-items:center;gap:6px;margin:0;padding:9px 12px;min-height:40px;font-size:15px;line-height:1.2}
+.evsheet h2{clear:both;font:800 clamp(23px,5.6vw,29px)/1.14 system-ui,sans-serif;letter-spacing:-.035em;text-wrap:balance;margin:15px 0}
+.evdate{font-size:17px}
+.evdate b:first-letter{text-transform:uppercase}
+.evdate svg,.evplace svg{color:#a41450}
+.evhours{display:flex;gap:8px;margin:14px 0 17px}
+.evhours>div{flex:1;min-width:0;padding:11px 14px;font-size:14px;font-weight:600;background:#f1e7d8;border-radius:13px}
+.evhours>div:last-child{background:#ffdf83}
+.evhours b{display:block;font-size:clamp(23px,5.6vw,28px);font-weight:800;letter-spacing:-.04em;line-height:1.24}
+.evplace{align-items:flex-start}
+.evplace svg{margin-top:3px}
+.evplace strong,.evplace span{display:block}
+.evplace strong{font-size:18px}
+.evplace span,.evstatus,.evtheme{color:#5d5064}
+.evsheet p{margin:8px 0 12px;line-height:1.42}
+.evsheet .evstatus{font-size:15px;margin-left:30px}
+.evsheet .evtheme b{color:#261538;margin-left:4px}
+.evwarning{display:block;margin-top:12px;color:#991045}
+.evbuttons{margin:17px 0;gap:8px;flex-wrap:wrap}
+.evbuttons>*{margin:0;min-height:47px;justify-content:center;flex:1 0 auto;background:#261538;color:#fff9ed;border-radius:12px;text-decoration:none;font:700 15px/1.2 system-ui,sans-serif;padding:10px 12px;gap:7px}
+.evbuttons>*:hover,.evsheet button[data-g]:hover{background:#561650;color:white}
+.evbuttons #share{background:#f1e7d8;color:#261538}
+.evbuttons #share:hover{background:#f4d796}
+.evmore{border-top:1px solid #dfcfbb}
+.evmore>summary{cursor:pointer;min-height:49px;display:flex;align-items:center;gap:10px;list-style:none;font-weight:650;font-size:15px}
+.evmore>summary::-webkit-details-marker{display:none}
+.evmore>summary:after{content:"+";margin-left:auto;font-size:22px;color:#991045;line-height:1}
+.evmore[open]>summary:after{content:"−"}
+.evmore>div{padding-bottom:12px}
+.evmore button[data-g]{margin:4px}
+.evmore>summary:focus-visible,.evsheet a:focus-visible{outline:3px solid #af1450;outline-offset:1px}
+@media(max-width:500px){
+ dialog:has(.evsheet){padding:18px}
+ .evhours>div{padding:10px;font-size:13px}
+ .evbuttons>*{font-size:14px;padding:10px 9px}
+}
+@media(max-width:355px){
+ .evbuttons>*{font-size:13px;padding:9px 6px;gap:5px}
+ .evhours>div{font-size:12px;padding:9px 6px}
+ .evbuttons svg{width:16px}
+}

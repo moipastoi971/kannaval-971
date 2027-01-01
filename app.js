@@ -57,12 +57,59 @@ function render(){
 function reset(){q.value=city.value=kind.value=day.value='';when.value='next';render()}
 const link=(url,txt)=>'<a target="_blank" rel="noopener noreferrer" href="'+safe(url)+'">'+safe(txt)+' ↗</a>';
 const source=k=>k.startsWith('trace')?link(data.sources[k],'Source du parcours'):link(data.sources[k],data.orgs[k.slice(1)]||({KK9:'KKFèt',KK16:'KKFèt',KK23:'KKFèt',KK:'KKFèt',VOU:'Voukoum · Programme 2027',M:'Mediatac',A:'Arrêté municipal',T:'Ti Guadeloupe',R:'RCI',B:'RCI'}[k]||'Îles de Guadeloupe'));
+function eventHours(e){
+ const range=e.window&&e.note?.match(/de (\d+h\d*) à (\d+h\d*)/i);
+ return range?range[1]+' – '+range[2]:e.time;
+}
 function openEvent(e){leaveProfile();
  history.replaceState(null,'','#'+e.id);
- const name=data.towns[e.city][0];
- panel.innerHTML='<span class="label">'+safe(e.status||e.type)+'</span><h2>'+safe(e.title)+'</h2><b>'+fmt(e.date)+(e.end?' au '+fmt(e.end):'')+' · '+safe(e.time||'Horaire à préciser')+'</b><p>'+safe(name)+'<br>'+safe(e.place||'Lieu précis à confirmer')+'</p>'+(e.theme?'<p>Thème · <b>'+safe(e.theme)+'</b></p>':'')+(e.org?'<p>Groupe ou programme · '+safe(e.org)+'</p>':'')+(e.note?'<p>'+safe(e.note)+'</p>':'')+(e.decree?'<p>'+safe(municipalLabel(e))+'</p>':'')+(available(e)?'<button id="route">Voir la carte</button><ol>'+(e.steps||[]).map(s=>'<li>'+safe(s)+'</li>').join('')+'</ol>':['Parade','Déboulé'].includes(e.type)?'<p>Parcours détaillé à confirmer.</p>':'')+(e.place?link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.place+', '+name+', Guadeloupe'),'Rechercher le lieu'):'')+'<button id="share">Partager</button><h3>Sources</h3>'+e.refs.map(source).join('');
- panel.insertAdjacentHTML('afterbegin',groups.filter(g=>within(e,g)).map(g=>'<button data-g="'+safe(g.id)+'">'+safe(g.name)+' ↗</button>').join(''));
- community(e);dlg.scrollTop=0;
+ const name=data.towns[e.city][0], parade=['Déboulé','Parade'].includes(e.type);
+ const lineup=groups.filter(g=>within(e,g)), only=lineup.length===1&&norm(lineup[0].name)===norm(e.org||'');
+ const groupLink=g=>`<button data-g="${safe(g.id)}">${safe(g.name)} <span aria-hidden="true">↗</span></button>`;
+ const meet=(e.note||'').match(/^Rassemblement (?:dès|à) (\d+ h(?: \d+)?|midi)( à confirmer)?\.(?: |$)/);
+ const note=(e.note||'').slice(meet?.[0].length||0).trim();
+ const human=h=>safe((h||'').replace(/(\d)h(\d{2})?/g,(_,n,m)=>n+' h'+(m&&m!=='00'?' '+m:'')));
+ const timing=e.window?'Créneau autorisé':parade&&e.time&&!e.time.includes('–')?'Départ':'Horaire';
+ const uncertain=e.window&&/confirmer/i.test(note);
+ const title=fmt(e.date)+(e.end?' au '+fmt(e.end):'');
+ const known=available(e);
+ const place=e.place||'Lieu à préciser';
+ const lakou=/Lakou Voukoum|Espace Kiltirèl Voukoum/.test(place);
+ const gps=lakou?'https://www.google.com/maps/dir/?api=1&destination=16.00046,-61.73422':'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([place,name,'Guadeloupe'].join(', '));
+ const icons={
+  pin:'M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0',
+  calendar:'M5 5h14a2 2 0 0 1 2 2v13H3V7a2 2 0 0 1 2-2M7 3v4m10-4v4M3 10h18',
+  camera:'M3 7h4l2-3h6l2 3h4v13H3ZM16 13a4 4 0 1 1-8 0 4 4 0 0 1 8 0',
+  share:'M12 15V3m-5 5 5-5 5 5M5 12H3v9h18v-9h-2',
+  map:'M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2ZM9 3v15m6-12v15'
+ };
+ const icon=k=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[k]}"/></svg>`;
+ const extra=(label,content)=>`<details class="evmore"><summary>${label}</summary><div>${content}</div></details>`;
+ const routeNote=e.decree?municipalLabel(e):!known&&parade?'Rues de passage à confirmer.':'';
+ const details=note.length>130&&!uncertain;
+ const org=only?'':e.org||'';
+ dlg.setAttribute('aria-labelledby','event-title');
+ panel.innerHTML=`<div class="evsheet">
+ <div class="evtop"><span>${safe(e.status||e.type)}</span>${only?groupLink(lineup[0]):org&&org.length<40&&!lineup.length?'<b>'+safe(org)+'</b>':''}</div>
+ <h2 id="event-title">${safe(e.title)}</h2>
+ <div class="evdate">${icon('calendar')}<b>${safe(title)}</b></div>
+ ${uncertain?'<strong class="evwarning">Départ à confirmer</strong>':''}
+ <div class="evhours">${meet?`<div>Rassemblement<b>${human(meet[1])}</b>${meet[2]?'<small>À confirmer</small>':''}</div>`:''}<div>${timing}<b>${human(eventHours(e))||'À préciser'}</b></div></div>
+ <div class="evplace">${icon('pin')}<div><strong>${safe(place)}</strong><span>${lakou?'Rue Arnaud Sylvie · ':''}${safe(name)}</span></div></div>
+ ${routeNote?`<p class="evstatus">${safe(routeNote)}</p>`:''}
+ ${uncertain?`<p class="evnote">${safe(note)}</p>`:''}
+ <div class="evbuttons">
+ ${known?`<button id="route">${icon('map')}Voir la carte</button>`:e.place?`<a href="${safe(gps)}" target="_blank" rel="noopener noreferrer">${icon('pin')}${lakou?'Y aller':'Trouver le lieu'}</a>`:''}
+ <button id="share">${icon('share')}Partager</button></div>
+ ${e.theme?`<p class="evtheme">Thème <b>${safe(e.theme)}</b></p>`:''}
+ ${note&&!details&&!uncertain?`<p class="evnote">${safe(note)}</p>`:''}
+ ${details?extra('Infos pratiques',safe(note)):''}
+ ${known&&(e.steps?.length||e.place)?extra('Détail du parcours',(e.place?link(gps,'Trouver le lieu'):'')+(e.steps?.length?'<ol>'+e.steps.map(s=>'<li>'+safe(s)+'</li>').join('')+'</ol>':'')):''}
+ ${!only&&(lineup.length||org.length>=40)?extra(lineup.length?'Groupes et organisation':'Organisation',(org?'<p>'+safe(org)+'</p>':'')+lineup.map(groupLink).join('')):''}
+ ${extra(icon('camera')+'Photos et messages','<div id="evwall"></div>')}
+ ${extra('Sources',Array.from(new Set(e.refs)).map(source).join(''))}
+ </div>`;
+ mountWall($('#evwall'),'e-'+e.id);dlg.scrollTop=0;
  if($('#route'))$('#route').onclick=()=>{selected=e;dlg.close();showMap(true)};
  $('#share').onclick=async()=>{try{if(navigator.share)await navigator.share({title:e.title,url:location.href});else{await navigator.clipboard.writeText(location.href);$('#share').textContent='Lien copié'}}catch(err){if(err.name!=='AbortError')window.prompt('Lien à copier',location.href)}};
  dlg.showModal();dlg.scrollTop=0
