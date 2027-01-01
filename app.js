@@ -20,17 +20,17 @@ function draw(){
  if(selected){
   L.polyline(selected.path,{weight:9,color:'white'}).addTo(layer);
   L.polyline(selected.path,{weight:5,color:'#bc1150'}).addTo(layer);
-  L.circleMarker(selected.path[0],{radius:8,color:'#261538',fillColor:'#ffca3b',fillOpacity:1}).addTo(layer).bindTooltip('Départ et arrivée',{permanent:true,direction:'top'});
+  L.circleMarker(selected.path[0],{radius:8,color:'#261538',fillColor:'#ffca3b',fillOpacity:1}).addTo(layer).bindTooltip('Départ',{permanent:true,direction:'top'});
   legend.innerHTML='<b>'+safe(selected.title)+'</b> · Tracé indicatif d’après les rues annoncées et OpenStreetMap (ODbL). <button id="back">Fiche</button><button id="overview">Toutes les communes</button>';
   $('#back').onclick=()=>openEvent(selected);$('#overview').onclick=reset;
  }else{
  let missing=0;
  for(const [code,[name,lat,lon]] of Object.entries(data.towns)){
  const es=rows.filter(e=>e.city===code);if(!es.length)continue;if(!lat){missing+=es.length;continue}
- const m=L.marker([lat,lon],{title:name,alt:name,icon:L.divIcon({className:'pin'+(es.some(e=>e.path)?' route':''),html:String(es.length),iconSize:[34,34]})}).addTo(layer);
- m.bindTooltip(safe(name));m.on('click',()=>{selected=null;city.value=code;render();showMap(false);if(es.length===1)openEvent(es[0])});
+ const m=L.marker([lat,lon],{title:name+' · '+countEvents(es.length),alt:name+' · '+countEvents(es.length),icon:L.divIcon({className:'pin'+(es.some(e=>e.path)?' route':''),html:String(es.length)+'<small>év.</small>',iconSize:[38,38]})}).addTo(layer);
+ m.bindTooltip(safe(name)+' · '+countEvents(es.length));m.on('click',()=>{selected=null;city.value=code;render();showMap(false);if(es.length===1)openEvent(es[0])});
  }
- legend.innerHTML='Nombre de sorties par commune · Repères approximatifs, pas les départs. Rose = parcours disponible. '+(missing?missing+' sans commune précise. ':'')+'<button id="overview">Vue d’ensemble</button>';
+ legend.innerHTML='Événements par commune · Repères approximatifs, pas les départs. Rose = parcours disponible. '+(missing?missing+' sans commune précise. ':'')+'<button id="overview">Vue d’ensemble</button>';
  $('#overview').onclick=reset;
  }
  if(layer.getLayers().length)map.fitBounds(layer.getBounds(),{animate:false,padding:[32,40],maxZoom:selected?17:12});
@@ -41,7 +41,7 @@ function render(){
  let [start,end]=({next:[today,'9999'],all:['','9999'],today:[today,today],week:[sat,sun],pick:[day.value,day.value]})[when.value];
  const needle=norm(q.value);
  rows=data.events.filter(e=>(e.end||e.date)>=start&&e.date<=end&&(!city.value||e.city===city.value)&&(!kind.value||kind.value===e.type||(kind.value==='Parcours tracés'&&e.path))&&norm([data.towns[e.city][0],e.title,e.org,e.place,e.theme,e.note,e.type,...(e.steps||[])].join(' ')).includes(needle));
- $('#count').textContent=rows.length+' rendez-vous';
+ $('#count').textContent=countEvents(rows.length);
  let last='';
  items.innerHTML=rows.map(e=>{
  const date=e.date<start?start:e.date;
@@ -58,33 +58,37 @@ function openEvent(e){
  history.replaceState(null,'','#'+e.id);
  const name=data.towns[e.city][0];
  panel.innerHTML='<span class="label">'+safe(e.status||e.type)+'</span><h2>'+safe(e.title)+'</h2><b>'+fmt(e.date)+(e.end?' au '+fmt(e.end):'')+' · '+safe(e.time||'Horaire à préciser')+'</b><p>'+safe(name)+'<br>'+safe(e.place||'Lieu précis à confirmer')+'</p>'+(e.theme?'<p>Thème · <b>'+safe(e.theme)+'</b></p>':'')+(e.org?'<p>Groupe ou programme · '+safe(e.org)+'</p>':'')+(e.note?'<p>'+safe(e.note)+'</p>':'')+(e.path?'<button id="route">Voir le tracé</button><ol>'+e.steps.map(s=>'<li>'+safe(s)+'</li>').join('')+'</ol>':['Parade','Déboulé'].includes(e.type)?'<p>Parcours détaillé à confirmer.</p>':'')+(e.place?link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.place+', '+name+', Guadeloupe'),'Rechercher le lieu'):'')+'<button id="share">Partager</button><h3>Sources</h3>'+e.refs.map(source).join('');
+ panel.insertAdjacentHTML('afterbegin',groups.filter(g=>within(e,g)).map(g=>'<button data-g="'+safe(g.id)+'">'+safe(g.name)+' ↗</button>').join(''));
+ community(e);dlg.scrollTop=0;
  if($('#route'))$('#route').onclick=()=>{selected=e;dlg.close();showMap(true)};
  $('#share').onclick=async()=>{try{if(navigator.share)await navigator.share({title:e.title,url:location.href});else{await navigator.clipboard.writeText(location.href);$('#share').textContent='Lien copié'}}catch(err){if(err.name!=='AbortError')window.prompt('Lien à copier',location.href)}};
- dlg.showModal()
+ dlg.showModal();dlg.scrollTop=0
 }
 $('#close').onclick=()=>dlg.close();dlg.onclose=()=>history.replaceState(null,'',location.pathname+location.search);
 $('#info').onclick=()=>{
- panel.innerHTML='<h2>Veille carnaval</h2><p>Guide indépendant et évolutif. Heures de Guadeloupe (UTC−4). Les annonces peuvent changer. Vérifiez la source avant de partir.</p><p>Veille programmée toutes les 4 h. Le relevé affiché indique la dernière édition disponible. Les annonces privées ou non publiées peuvent manquer.</p><h3>Programmes suivis</h3>'+Object.keys(data.orgs).map(k=>source('o'+k)).join('')+'<h3>Autres sources</h3>'+['M','A','B','R','W','E','K','L'].map(source).join('')+'<p>Les chiffres sur la carte regroupent les sorties par commune. Les tracés sont des reconstitutions indicatives. Les arrêtés municipaux font foi.</p><small>Fond et géométrie © contributeurs OpenStreetMap, ODbL. La carte charge des tuiles depuis OpenStreetMap. Centres indicatifs des communes complémentaires issus de geo.api.gouv.fr. Aucune géolocalisation demandée.</small>';
- dlg.showModal()
+ panel.innerHTML=watchInfo()+'<h2>Veille carnaval</h2><p>Guide indépendant et évolutif. Heures de Guadeloupe (UTC−4). Les annonces peuvent changer. Vérifiez la source avant de partir.</p><p>Veille programmée toutes les 4 h. Le relevé affiché indique la dernière édition disponible. Les annonces privées ou non publiées peuvent manquer.</p><h3>Programmes suivis</h3>'+Object.keys(data.orgs).map(k=>source('o'+k)).join('')+'<h3>Autres sources</h3>'+['M','A','B','R','W','E','K','L'].map(source).join('')+'<p>Les chiffres sur la carte regroupent les sorties par commune. Les tracés sont des reconstitutions indicatives. Les arrêtés municipaux font foi.</p><small>Fond et géométrie © contributeurs OpenStreetMap, ODbL. La carte charge des tuiles depuis OpenStreetMap. Centres indicatifs des communes complémentaires issus de geo.api.gouv.fr. Aucune géolocalisation demandée.</small>';
+ dlg.showModal();dlg.scrollTop=0
 };
 items.onclick=ev=>{let b=ev.target.closest('[data-key]');if(b)openEvent(data.events.find(e=>e.id===b.dataset.key))};
 toggle.onclick=()=>showMap(!document.body.classList.contains('mapmode'));
 async function refresh(){
- const res=await fetch('agenda.json',{cache:'no-cache'});if(!res.ok)throw Error();let next=await res.json();
- if(data?.updated===next.updated&&data.today===local())return;
+ const res=await fetch('agenda.json',{cache:'no-cache'});if(!res.ok)throw Error();let next=await res.json();await updateFeed(next);
+ if(data?.updated===next.updated&&data.check===next.check&&data.today===local())return;
  data=next;data.today=local();const old=city.value;city.length=1;
  Object.entries(data.towns).filter(([k])=>k!=='mg').sort((a,b)=>a[1][0].localeCompare(b[1][0],'fr')).forEach(([k,[name]])=>city.add(new Option(name,k)));
  city.value=old;
- $('#stamp').innerHTML='Relevé en Guadeloupe<br><b>'+new Date(data.updated).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+'</b>';
- if(Date.now()-Date.parse(data.updated)>6*3600000)$('#stamp').innerHTML+='<br>À actualiser';
- render();
+ $('#stamp').innerHTML='Veille · Guadeloupe<br><b>'+new Date(data.check||data.updated).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+'</b>';
+ if(Date.now()-Date.parse(data.check||data.updated)>6*3600000)$('#stamp').innerHTML+='<br>À actualiser';
+ const previousId=selected?.id;render();
+ if(previousId){selected=rows.find(x=>x.id===previousId&&x.path);draw()}
 }
-base();refresh().then(()=>{
- const deep=()=>{const e=data.events.find(e=>e.id===location.hash.slice(1));if(e)openEvent(e)};deep();window.onhashchange=deep;
+$('#groups').onclick=directory;
+base();Promise.all([refresh(),fetch('groupes.json').then(r=>r.json()).then(g=>{groups=g.sort((a,b)=>a.name.localeCompare(b.name,'fr'))})]).then(()=>{
+ const deep=()=>{if(location.hash==='#groupes')return directory();const g=groups.find(g=>location.hash==='#g-'+g.id);if(g)return group(g);const e=data.events.find(e=>e.id===location.hash.slice(1));if(e)openEvent(e)};deep();window.onhashchange=deep;
  q.oninput=city.onchange=kind.onchange=render;
  day.onchange=()=>{when.value=day.value?'pick':'next';render()};
  when.onchange=()=>{day.value=when.value==='pick'?local():'';render();if(day.value)day.focus()};
  $('#reset').onclick=reset;
- setInterval(()=>{if(!dlg.open&&!selected)refresh().catch(()=>$('#stamp').textContent='Actualisation indisponible')},300000)
+ setInterval(()=>{if(!dlg.open)refresh().catch(()=>$('#stamp').textContent='Actualisation indisponible')},120000)
 }).catch(()=>{items.innerHTML='<p>Agenda inaccessible. Vérifiez la connexion.</p><button onclick="location.reload()">Réessayer</button>'});
 

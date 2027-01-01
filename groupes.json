@@ -1,0 +1,209 @@
+[
+  {
+    "id": "mas-ka-kle",
+    "name": "Mas Ka Klé",
+    "city": "Les Abymes",
+    "description": "Au Raizet, Mas Ka Klé réunit écoliers, musiciens et habitants pour son Wikenn Kiltirel. Le programme mêle ateliers, mas nocturne et léwòz.",
+    "links": {
+      "Programme du groupe": "https://www.lesilesdeguadeloupe.com/fete-manifestation/wikenn-kiltirel-2027-nou-an-kalpye/",
+      "Instagram": "https://www.instagram.com/maskakle/",
+      "Apple Music": "https://music.apple.com/fr/artist/mas-ka-kl%C3%A9/452335549"
+    },
+    "songs": [
+      "Lésé Yo Palé",
+      "DJOUK VIN VWÈ YO PA BARÉ YO"
+    ],
+    "aliases": [
+      "Mas Ka Kle"
+    ]
+  },
+  {
+    "id": "moun-ki-moun",
+    "name": "Moun Ki Moun",
+    "city": "Les Abymes",
+    "description": "Au Raizet, le groupe met les coiffes lumineuses à l’honneur. Son Klendenden Mas a Limyè accueille un concours consacré aux créations des carnavaliers.",
+    "links": {
+      "Agenda touristique": "https://www.lesilesdeguadeloupe.com/fete-manifestation/klendenden-mas-a-limye/",
+      "Instagram": "https://www.instagram.com/mounkimoun/",
+      "Facebook": "https://www.facebook.com/mounkimoun971/"
+    },
+    "songs": [],
+    "aliases": []
+  },
+  {
+    "id": "k-mawon",
+    "name": "K’MAWON",
+    "city": "Basse-Terre",
+    "description": "L’association rassemble les groupes à po autour du Mas a Senjan pour Brèk si Brèk. Chaque formation interprète le rythme commun à sa manière dans les rues de Basse-Terre.",
+    "links": {
+      "Agenda touristique": "https://www.lesilesdeguadeloupe.com/fete-manifestation/brek-si-brek/",
+      "Repères historiques": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe"
+    },
+    "songs": [],
+    "aliases": [
+      "K'Mawon"
+    ]
+  },
+  {
+    "id": "yon-de-mas",
+    "name": "Yon dé Mas",
+    "city": "Grand-Bourg",
+    "description": "À Marie-Galante, Yon dé Mas perpétue les bains collectifs et le mas a roucou sur la plage du 3e Pont. Le groupe anime également le Bik à Carnaval.",
+    "links": {
+      "Programme de Marie-Galante": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
+      "RCI": "https://rci.fm/guadeloupe/infos/Societe/Marie-Galante-la-tradition-du-Ben-Demare-respectee-par-les-membres-de-Yon-de-Mas"
+    },
+    "songs": [],
+    "aliases": [
+      "Yon de Mas",
+      "Yonn de Mas"
+    ]
+  },
+  {
+    "id": "otantik-mass",
+    "name": "Otantik Mass",
+    "city": "Grand-Bourg",
+    "description": "Originaire de Bambara, cette formation de ti mass participe au Bik à Carnaval de Grand-Bourg aux côtés de Samba.",
+    "links": {
+      "Programme de Marie-Galante": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
+      "Carnaval de Marie-Galante": "https://fr.wikipedia.org/wiki/Carnaval_de_Marie-Galante"
+    },
+    "songs": [],
+    "aliases": [
+      "Otantik Mas"
+    ]
+  },
+  {
+    "id": "samba",
+    "name": "Samba",
+    "city": "Grand-Bourg",
+    "description": "L’association de Grand-Bourg participe à l’animation culturelle de Marie-Galante. Elle partage le premier Bik à Carnaval de janvier avec Otantik Mass.",
+    "links": {
+      "Programme de Marie-Galante": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
+      "Annuaire associatif": "https://www.cerfapp.fr/associations/guadeloupe/guadeloupe/grand-bourg/samba-w9g2000742"
+    },
+    "songs": [],
+    "aliases": []
+  },
+  {
+    "id": "explosion",
+    "name": "Explosion",
+    "city": "Capesterre-de-Marie-Galante",
+    "description": "Groupe à caisses claires de Capesterre, Explosion anime aussi la foire du Bik à Carnaval de Grand-Bourg.",
+    "links": {
+      "Programme de Marie-Galante": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
+      "Carnaval de Marie-Galante": "https://fr.wikipedia.org/wiki/Carnaval_de_Marie-Galante"
+    },
+    "songs": [],
+    "aliases": []
+  },
+  {
+    "id": "flan-m",
+    "name": "Flan’M",
+    "city": "Saint-Louis",
+    "description": "Les caisses claires de Flan’M accompagnent la levée du pyjama à Saint-Louis dès l’aube du Mardi gras. Le groupe participe aussi au Bik à Carnaval à Grand-Bourg.",
+    "links": {
+      "Programme de Marie-Galante": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
+      "Carnaval de Marie-Galante": "https://fr.wikipedia.org/wiki/Carnaval_de_Marie-Galante"
+    },
+    "songs": [],
+    "aliases": [
+      "Flan'M",
+      "Flanm"
+    ]
+  },
+  {
+    "id": "syncopale",
+    "name": "La Syncopale",
+    "city": "Capesterre-de-Marie-Galante",
+    "description": "Cette fanfare à caisses claires de Capesterre organise un défilé nocturne le lundi gras à Tacy et un déjeuner champêtre à la Mi-Carême.",
+    "links": {
+      "Programme de Marie-Galante": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
+      "Carnaval de Marie-Galante": "https://fr.wikipedia.org/wiki/Carnaval_de_Marie-Galante"
+    },
+    "songs": [],
+    "aliases": [
+      "Syncopale",
+      "Syncopal"
+    ]
+  },
+  {
+    "id": "explosion-v",
+    "name": "Explosion V",
+    "city": "Le Moule",
+    "description": "Cette formation à caisses claires du Moule défile aussi hors des centres-villes. Pour la saison 2027, une sortie est annoncée dans les allées du Jardin de Valombreuse à Petit-Bourg.",
+    "links": {
+      "Annuaire associatif": "https://assoce.fr/waldec/W9G2001974/ASSOCIATION-EXPLOSION-V-",
+      "Programme du jardin": "https://www.zoodeguadeloupe.com/blog/carnaval-guadeloupe"
+    },
+    "songs": [],
+    "aliases": []
+  },
+  {
+    "id": "akiyo",
+    "name": "Akiyo",
+    "city": "Pointe-à-Pitre",
+    "description": "Né à la fin des années 1970, ce mouvement culturel a remis les tambours à peau et les masques traditionnels au cœur des déboulés. Le gwoka nourrit aussi ses albums et ses concerts.",
+    "links": {
+      "Histoire": "https://fr.wikipedia.org/wiki/Akiyo",
+      "Apple Music": "https://music.apple.com/fr/artist/akiyo/129144336"
+    },
+    "songs": [
+      "Aki yo la o la kale kon sa",
+      "Nou nèg",
+      "Eritaj",
+      "Pyè",
+      "Sanblé"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "voukoum",
+    "name": "Voukoum",
+    "city": "Basse-Terre",
+    "description": "Le mouvement culturel de Basse-Terre cultive le rythme du mas a gwo siwo, associé au sud de la Basse-Terre. Ses sorties associent costumes traditionnels et percussions à peau.",
+    "links": {
+      "Carnaval de Guadeloupe": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
+      "Apple Music": "https://music.apple.com/fr/artist/voukoum-mouvman-kiltir%C3%A8l-gwadloup/1796315613"
+    },
+    "songs": [
+      "Kominikasyon"
+    ],
+    "aliases": [
+      "Voukoum Mouvman Kiltirèl Gwadloup"
+    ]
+  },
+  {
+    "id": "kle-la",
+    "name": "Klé La",
+    "city": "Guadeloupe",
+    "description": "Klé La joue le rythme Senjan avec de brusques ruptures musicales dans le déboulé. Le groupe propose également des initiations à la musique du mas et des léwòz.",
+    "links": {
+      "Site du groupe": "https://www.klelamass.com/",
+      "Instagram": "https://www.instagram.com/klela_ofisyel/",
+      "Apple Music": "https://music.apple.com/fr/artist/kl%C3%A9-la/1447660563",
+      "Bandcamp": "https://klela.bandcamp.com/album/kl-la-mas-gwadloup"
+    },
+    "songs": [
+      "Mass an Lari La"
+    ],
+    "aliases": [
+      "Klé La Mass Gwadloup"
+    ]
+  },
+  {
+    "id": "kongo-karayib",
+    "name": "Kongo Karayib",
+    "city": "Les Abymes",
+    "description": "Ce grand déboulé collectif du samedi précédant les jours gras réunit des participants au gwo siwo et au roucou. Le départ des Abymes et l’arrivée au Gosier correspondent à l’édition 2026. Le parcours 2027 reste à confirmer.",
+    "links": {
+      "Édition 2026": "https://www.lesilesdeguadeloupe.com/fete-manifestation/kongo-karayib/",
+      "RCI": "https://rci.fm/guadeloupe/infos/Culture/Les-carnavaliers-repondent-une-nouvelle-fois-presents-pour-le-Mas-Kongo-Karayib"
+    },
+    "songs": [],
+    "aliases": [
+      "Mas Maten",
+      "Mas Kongo Karayib"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+name: Veille Guadeloupe
+on:
+  schedule:
+    - cron: '17 */4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['agenda.json','groupes.json','veille.py','parcours.json','.github/workflows/veille.yml']
+concurrency: veille-971
+permissions:
+  contents: write
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install requests==2.32.5 beautifulsoup4==4.14.3
+      - run: python veille.py
+      - name: Publier le relevé vérifié
+        run: |
+          git config user.name "Kannaval 971"
+          git config user.email "moipastoi971@users.noreply.github.com"
+          git add suivi.json
+          git commit -m "Relevé des sources et parcours" || exit 1
+          git push origin HEAD:main
