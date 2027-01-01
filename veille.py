@@ -287,5 +287,13 @@ if __name__=='__main__':
   except Exception:pass
  run_pdf(result)
  result['groups']=group_report(events.values(),good,result['changed'])
+ # Les relevés municipaux rapides conservent le dernier lot sans relancer les images.
+ try:
+  from medias import collect as collect_media
+  result['media']=collect_media(groups,read('visuels.json',{}),previous.get('media',{}),docs,urls,now)
+  print('Visuels :', {k:v for k,v in result['media'].items() if k!='items'})
+ except Exception as exc:
+  result['media']={**previous.get('media',{}),'stale':True}
+  print('::warning::Veille visuelle indisponible, dernier lot conservé :',type(exc).__name__)
  Path('suivi.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n',encoding='utf8')
  print('Sources lisibles',len(good),'sur',len(urls),'changements',result['changed'],'nouvelles annonces',len(result['extra']))

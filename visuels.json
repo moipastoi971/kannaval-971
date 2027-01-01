@@ -269,7 +269,16 @@
       "url": "https://cdn.helloasso.com/img/logos/croppedimage-a0474b22b716415191ce146ed72a1de7.jpg?height=140&img_format=webp&quality=80&resize=fill&width=140",
       "source": "https://www.helloasso.com/associations/vidim",
       "credit": "Fiche de l’association sur HelloAsso"
-    }
+    },
+    "photos": [
+      {
+        "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/263-DSC09247M-me.jpg",
+        "source": "https://tiracoon.fr/picture.php?/3603/category/carnaval2013-guadeloupe",
+        "credit": "Tiracoon · Carnaval 2013",
+        "type": "Photo",
+        "alt": "Vidim · Tiracoon · Carnaval 2013"
+      }
+    ]
   },
   "voukoum": {
     "logo": {
@@ -518,6 +527,13 @@
       "url": "https://www.laboutiqueducarnaval.com/wp-content/uploads/2025/11/guimbo_all_stars.jpg",
       "source": "https://www.laboutiqueducarnaval.com/guimbo-all-stars/",
       "credit": "La Boutique du Carnaval · fiche du groupe"
+    },
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/164-DSC09065M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3504",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Guimbo All Star · Tiracoon · Carnaval 2013"
     }
   },
   "yon-de-mas": {
@@ -560,6 +576,13 @@
       "url": "https://www.laboutiqueducarnaval.com/wp-content/uploads/2025/11/pikan.jpg",
       "source": "https://www.laboutiqueducarnaval.com/pikan/",
       "credit": "La Boutique du Carnaval · fiche du groupe"
+    },
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/211-DSC09149M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3551/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Pikan · Tiracoon · Carnaval 2013"
     }
   },
   "pirouli-band": {
@@ -647,6 +670,13 @@
     "gallery": {
       "url": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre",
       "title": "Photos de la parade de 2024 · RCI"
+    },
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/170-IMG_3719M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3510/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Senat all star · Tiracoon · Carnaval 2013"
     }
   },
   "aqua-band-star": {
@@ -670,18 +700,39 @@
       "url": "images/atout-band-profil.jpg",
       "source": "https://www.facebook.com/atoutband/",
       "credit": "Photo de profil · Facebook du groupe"
+    },
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2014/34-IMG_1813M1-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3440",
+      "credit": "Tiracoon · Carnaval 2014",
+      "type": "Photo",
+      "alt": "Atout band · Tiracoon · Carnaval 2014"
     }
   },
   "avan-van": {
     "gallery": {
       "url": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre",
       "title": "Photos de la parade de 2024 · RCI"
+    },
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/187-DSC09100M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3527",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Avan Van · Tiracoon · Carnaval 2013"
     }
   },
   "waka": {
     "gallery": {
       "url": "https://rci.fm/guadeloupe/infos/Culture/Revivez-la-Giga-parade-maestro-du-Mardi-Gras-Basse-Terre",
       "title": "Photos de la parade de 2024 · RCI"
+    },
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/285-IMG_4142M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3625/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Waka · Tiracoon · Carnaval 2013"
     }
   },
   "magistral": {
@@ -761,6 +812,150 @@
       "url": "https://cdn.helloasso.com/img/logos/croppedimage-b62baf82abe4418caac8b3f251133c33.png?height=140&img_format=webp&quality=80&resize=fill&width=140",
       "source": "https://www.helloasso.com/associations/sik-a-mas",
       "credit": "Sik A Mas · HelloAsso"
+    }
+  },
+  "bouyot-doree": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/280-DSC09323M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3620",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Bouyot dorée · Tiracoon · Carnaval 2013"
+    }
+  },
+  "la-couronne-verte": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/139-IMG_3613M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3479",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "La couronne verte · Tiracoon · Carnaval 2013"
+    }
+  },
+  "karmelo": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/197-DSC09114M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3537",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Karmelo · Tiracoon · Carnaval 2013"
+    }
+  },
+  "kalson-all-star": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/231-DSC09178M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3571",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Kalson all star · Tiracoon · Carnaval 2013"
+    }
+  },
+  "lakou-zaboka": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2014/12-DSC02413M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3418",
+      "credit": "Tiracoon · Carnaval 2014",
+      "type": "Photo",
+      "alt": "Lakou Zaboka · Tiracoon · Carnaval 2014"
+    }
+  },
+  "akwarel": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/235-IMG_3970M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3575",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Akwarel · Tiracoon · Carnaval 2013"
+    }
+  },
+  "golden-star-114": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/204-DSC09130M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3544",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Golden star 114 · Tiracoon · Carnaval 2013"
+    }
+  },
+  "foud-la": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/212-IMG_3855M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3552",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Foud-la · Tiracoon · Carnaval 2013"
+    }
+  },
+  "black-marbre": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/136-DSC09023M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3476",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Black marbré · Tiracoon · Carnaval 2013"
+    }
+  },
+  "arioka": {
+    "cover": {
+      "url": "https://rci.fm/sites/default/files/2025-01/0360f5d0-fa57-4fcb-a42a-473119974797.jpg",
+      "source": "https://rci.fm/guadeloupe/infos/Culture/EN-IMAGES-Arioka-de-Gourbeyre-grand-vainqueur-de-la-1ere-parade-du-Carnaval-2025",
+      "credit": "RCI Guadeloupe · Parade de Goyave 2025",
+      "type": "Photo",
+      "alt": "Arioka · RCI Guadeloupe · Parade de Goyave 2025"
+    }
+  },
+  "soleil-d-argent": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/250-DSC09222M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3590/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Soleil d'argent · Tiracoon · Carnaval 2013"
+    }
+  },
+  "vibration": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/275-DSC09298M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3615/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Vibration · Tiracoon · Carnaval 2013"
+    }
+  },
+  "pikanga": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2014/32-DSC02561M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3438/category/carnaval2014-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2014",
+      "type": "Photo",
+      "alt": "Pikanga · Tiracoon · Carnaval 2014"
+    }
+  },
+  "magma": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/289-IMG_4156M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3629/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Magma · Tiracoon · Carnaval 2013"
+    }
+  },
+  "ti-bwa": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/147-IMG_3639M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3487/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Ti-Bwa · Tiracoon · Carnaval 2013"
+    }
+  },
+  "toumblack-tns": {
+    "cover": {
+      "url": "https://tiracoon.fr/_data/i/galleries/Carnaval/Carnaval2013/272-DSC09286M-me.jpg",
+      "source": "https://tiracoon.fr/picture.php?/3612/category/carnaval2013-guadeloupe",
+      "credit": "Tiracoon · Carnaval 2013",
+      "type": "Photo",
+      "alt": "Toumblack TNS · Tiracoon · Carnaval 2013"
     }
   }
 }

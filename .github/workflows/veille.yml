@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['agenda.json','groupes.json','visuels.json','veille.py','arretes.py','municipal.py','communes.json','voirie/**','test_municipal.py','voirie-bt.json','test_arretes.py','parcours.json','.github/workflows/veille.yml']
+    paths: ['agenda.json','groupes.json','visuels.json','medias.py','test_medias.py','veille.py','arretes.py','municipal.py','communes.json','voirie/**','test_municipal.py','voirie-bt.json','test_arretes.py','parcours.json','.github/workflows/veille.yml']
 concurrency: veille-971
 permissions:
   contents: write
@@ -30,8 +30,8 @@ jobs:
             sudo apt-get update -qq
             sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-fra
           fi
-      - run: python -m unittest test_arretes test_municipal
-      - name: Veille des arrêtés et des programmes
+      - run: python -m unittest test_arretes test_municipal test_medias
+      - name: Veille des arrêtés, programmes et visuels
         env:
           SCHEDULE: ${{ github.event.schedule }}
         run: |

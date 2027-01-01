@@ -1,5 +1,24 @@
 'use strict';
-let visuals={},groups=[],watch={};
+let visuals={},baseVisuals={},groups=[],watch={};
+// Même fusion au démarrage et lors des mises à jour d'une fiche déjà ouverte.
+function mergeVisuals(){
+ const next={...baseVisuals};
+ for(const [id,extra] of Object.entries(watch.media?.items||{})){
+  if(!/^[a-z0-9-]+$/.test(id))continue;
+  const item={...(baseVisuals[id]||{})};
+  const valid=x=>x?.url?.startsWith('https://')&&x.source?.startsWith('https://');
+  if(!item.logo&&valid(extra.logo))item.logo=extra.logo;
+  const known=new Set([item.cover,...(item.photos||[])].filter(Boolean).map(x=>x.url));
+  for(const image of extra.photos||[]){
+   if(!valid(image)||known.has(image.url))continue;
+   known.add(image.url);
+   if(!item.cover)item.cover=image;
+   else item.photos=[...(item.photos||[]),image];
+  }
+  next[id]=item;
+ }
+ visuals=next;
+}
 const repo='moipastoi971/kannaval-971', hub='https://github.com/'+repo;
 const countEvents=n=>n+' événement'+(n>1?'s':'');
 function within(e,g){
@@ -52,6 +71,7 @@ async function updateFeed(next){
  const stamp=x=>Math.max(Date.parse(x?.at)||0,Date.parse(x?.pdfUpdated)||0);
  for(const feed of feeds)if(feed?.at&&stamp(feed)>stamp(watch))watch=feed;
  if(!watch.at)return;
+ mergeVisuals();
  next.events.push(...(watch.extra||[]).filter(e=>!next.events.some(x=>x.id===e.id||x.date===e.date&&x.city===e.city&&norm(x.title)===norm(e.title))));
  for(const doc of Object.values(watch.municipal?.byEvent||{})){
   if(doc.event&&!next.events.some(e=>e.id===doc.id||e.date===doc.event.date&&e.city===doc.event.city&&e.org===doc.event.org)){
@@ -84,7 +104,9 @@ async function updateFeed(next){
  next.check=watch.at
 }
 function watchInfo(){
- return coverage()+'<h3>Veille à distance</h3>'+(watch.at?'<p>'+safe(new Date(watch.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}))+' · '+watch.ok+' sur '+watch.total+' sources lisibles. Un contrôle automatique ne confirme pas chaque annonce.</p>'+watch.alerts.map(x=>link(x.url,x.title)).join(''):'Relevé distant indisponible.')+link(hub+'/actions/workflows/veille.yml','Journal des vérifications')
+ const m=watch.media;
+ const summary=m?.at?'<h3>Logos et photos</h3><p>'+ (m.stale?'Dernier contrôle indisponible. ':'')+'Relevé du '+safe(new Date(m.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}))+' · '+Number(m.groups)+' groupes suivis · '+Number(m.pages)+' pages examinées · '+Number(m.added)+' ajout(s). '+Number(m.unavailable)+' ressource(s) inaccessible(s).</p>':'';
+ return coverage()+summary+'<h3>Veille à distance</h3>'+(watch.at?'<p>'+safe(new Date(watch.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}))+' · '+watch.ok+' sur '+watch.total+' sources lisibles. Un contrôle automatique ne confirme pas chaque annonce.</p>'+watch.alerts.map(x=>link(x.url,x.title)).join(''):'Relevé distant indisponible.')+link(hub+'/actions/workflows/veille.yml','Journal des vérifications')
 }
 
 function drawMunicipal(map,layer,doc,pin){
