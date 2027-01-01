@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:46:54-04:00",
+ "updated": "2027-01-01T19:49:20-04:00",
  "sources": {
   "B": "https://rci.fm/guadeloupe/infos/Culture/Carnaval-2027-benediction-des-carnavaliers-et-parade-de-17-groupes-lancent-la-saison",
   "R": "https://rci.fm/guadeloupe/infos/Culture/Carnaval-2027-en-Guadeloupe-coup-denvoi-ce-dimanche-Pointe-Pitre-pour-une-edition",
@@ -21,7 +21,8 @@
   "KK9": "https://kkfet.com/event/mouvman-kalite-group-a-po-a-la-brasserie-lekouz/",
   "KK16": "https://kkfet.com/event/imperial-groupe-a-caisse-claire-en-live/",
   "KK23": "https://kkfet.com/event/guimbo-all-star-groupe-a-caisse-claire/",
-  "oGC": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement"
+  "oGC": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement",
+  "trace0103bt0": "https://www.ville-basseterre.fr/index.php/actualites/48-evenements/1257-coup-d-envoi-carnaval-2027"
  },
  "orgs": {
   "F": "FGC",
@@ -232,11 +233,12 @@
    "org": "LUBERC 3000",
    "theme": "",
    "refs": [
+    "trace0103bt0",
     "B",
     "oL",
     "oC"
    ],
-   "note": ""
+   "note": "La cérémonie met à l’honneur les bénévoles du carnaval."
   },
   {
    "id": "0102bm0",
@@ -265,12 +267,13 @@
    "org": "LUBERC 3000",
    "theme": "",
    "refs": [
+    "trace0103bt0",
     "oGC",
     "B",
     "oL",
     "oC"
    ],
-   "note": ""
+   "note": "Au programme avec le roi Vaval, Couleurs Caraïbes by Karmelo, Dasha et Krys."
   },
   {
    "id": "vou0102",
@@ -349,13 +352,259 @@
    "org": "LUBERC 3000 · Avec K’MAWON, Bouyot dorée, Karmelo, Arioka, Pikan, La-Yonn’s Mass, Goubè Ni Mass, Ginger Mass, Waka, Magma, Volcan, Waka Chiré Band, Phoénix et Tropik Vibes",
    "theme": "Ansanm nou pli fò",
    "refs": [
+    "trace0103bt0",
     "oGC",
     "B",
     "M",
     "oL",
     "oC"
    ],
-   "note": "17 groupes annoncés, dont Kalité, Impérial Machin’a Groov’la et Unity Mass. Le communiqué du 31 décembre relayé par le GCCRP indique un départ à 16 h. Un programme antérieur indiquait 15 h. Vérifier auprès de LUBERC 3000 avant le départ."
+   "note": "Arrivée prévue à 21 h au rond-point du Palais de Justice. La Ville annonce 17 groupes, dont Kalité, Unity Mass et Impérial Machin’a Groov’la. Carte partielle entre les carrefours identifiés. La Ville signale des interdictions de circulation et de stationnement et la mise en fourrière sur le circuit (arrêté 2026-721).",
+   "steps": [
+    "Champ d’Arbaud · départ à 16 h",
+    "Rue Ali-Tur",
+    "Rue du Galisbée",
+    "Rue Saint-François",
+    "Rue du Docteur-Cabre",
+    "Rue Maurice-Marie-Claire",
+    "Rue du Cours-Nolivos",
+    "Rue de la République",
+    "Rond-point du Palais de Justice · arrivée prévue à 21 h"
+   ],
+   "path": [
+    [
+     15.994976,
+     -61.72885
+    ],
+    [
+     15.994793,
+     -61.72919
+    ],
+    [
+     15.9947,
+     -61.729429
+    ],
+    [
+     15.994727,
+     -61.729468
+    ],
+    [
+     15.994921,
+     -61.729648
+    ],
+    [
+     15.995312,
+     -61.72998
+    ],
+    [
+     15.995475,
+     -61.730128
+    ],
+    [
+     15.99555,
+     -61.730194
+    ],
+    [
+     15.996249,
+     -61.730806
+    ],
+    [
+     15.995989,
+     -61.731129
+    ],
+    [
+     15.995536,
+     -61.730749
+    ],
+    [
+     15.995251,
+     -61.730508
+    ],
+    [
+     15.995053,
+     -61.730325
+    ],
+    [
+     15.99486,
+     -61.730175
+    ],
+    [
+     15.994672,
+     -61.73002
+    ],
+    [
+     15.994503,
+     -61.729869
+    ]
+   ],
+   "betweenJunctions": true,
+   "decree": {
+    "id": "0103bt0",
+    "kind": "ordered",
+    "url": "https://www.ville-basseterre.fr/index.php/actualites/48-evenements/1257-coup-d-envoi-carnaval-2027",
+    "lines": [
+     {
+      "name": "Rue du Galisbée",
+      "parts": [
+       [
+        [
+         15.994976,
+         -61.72885
+        ],
+        [
+         15.994793,
+         -61.72919
+        ],
+        [
+         15.9947,
+         -61.729429
+        ]
+       ]
+      ]
+     },
+     {
+      "name": "Rue Saint-François",
+      "parts": [
+       [
+        [
+         15.9947,
+         -61.729429
+        ],
+        [
+         15.994727,
+         -61.729468
+        ],
+        [
+         15.994921,
+         -61.729648
+        ],
+        [
+         15.995312,
+         -61.72998
+        ],
+        [
+         15.995475,
+         -61.730128
+        ],
+        [
+         15.99555,
+         -61.730194
+        ]
+       ]
+      ]
+     },
+     {
+      "name": "Rue du Docteur-Cabre",
+      "parts": [
+       [
+        [
+         15.99555,
+         -61.730194
+        ],
+        [
+         15.996249,
+         -61.730806
+        ]
+       ]
+      ]
+     },
+     {
+      "name": "Rue Maurice-Marie-Claire",
+      "parts": [
+       [
+        [
+         15.996249,
+         -61.730806
+        ],
+        [
+         15.995989,
+         -61.731129
+        ]
+       ]
+      ]
+     },
+     {
+      "name": "Rue du Cours-Nolivos",
+      "parts": [
+       [
+        [
+         15.995989,
+         -61.731129
+        ],
+        [
+         15.995536,
+         -61.730749
+        ],
+        [
+         15.995251,
+         -61.730508
+        ],
+        [
+         15.995053,
+         -61.730325
+        ],
+        [
+         15.99486,
+         -61.730175
+        ],
+        [
+         15.994672,
+         -61.73002
+        ],
+        [
+         15.994503,
+         -61.729869
+        ]
+       ]
+      ]
+     }
+    ],
+    "crossings": [
+     {
+      "name": "Rue du Galisbée / Rue Vincent Campenon",
+      "pt": [
+       15.994976,
+       -61.72885
+      ]
+     },
+     {
+      "name": "Rue du Galisbée / Rue Saint-François",
+      "pt": [
+       15.9947,
+       -61.729429
+      ]
+     },
+     {
+      "name": "Rue Saint-François / Rue du Docteur-Cabre",
+      "pt": [
+       15.99555,
+       -61.730194
+      ]
+     },
+     {
+      "name": "Rue du Docteur-Cabre / Rue Maurice-Marie-Claire",
+      "pt": [
+       15.996249,
+       -61.730806
+      ]
+     },
+     {
+      "name": "Rue Maurice-Marie-Claire / Rue du Cours-Nolivos",
+      "pt": [
+       15.995989,
+       -61.731129
+      ]
+     },
+     {
+      "name": "Rue du Cours-Nolivos / Place des Esclaves",
+      "pt": [
+       15.994503,
+       -61.729869
+      ]
+     }
+    ],
+    "total": 7
+   }
   },
   {
    "id": "0103moctm",
