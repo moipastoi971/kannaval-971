@@ -1,0 +1,1898 @@
+{
+ "updated": "2027-01-01T11:43:41-04:00",
+ "sources": {
+  "B": "https://rci.fm/guadeloupe/infos/Culture/Carnaval-2027-benediction-des-carnavaliers-et-parade-de-17-groupes-lancent-la-saison",
+  "R": "https://rci.fm/guadeloupe/infos/Culture/Carnaval-2027-en-Guadeloupe-coup-denvoi-ce-dimanche-Pointe-Pitre-pour-une-edition",
+  "T": "https://www.tiguadeloupe.com/agenda/2027-01-03-parade-des-rois-ouverture-du-carnaval/",
+  "E": "https://www.lesilesdeguadeloupe.com/fete-manifestation/election-carnaval-marie-galante/",
+  "W": "https://www.lesilesdeguadeloupe.com/fete-manifestation/wikenn-kiltirel-2027-nou-an-kalpye/",
+  "K": "https://www.lesilesdeguadeloupe.com/fete-manifestation/klendenden-mas-a-limye/",
+  "L": "https://www.lesilesdeguadeloupe.com/fete-manifestation/brek-si-brek/",
+  "M": "https://www.mediatac.fr/carnaval-guadeloupe/",
+  "A": "https://www.ville-sainteanne.fr/IMG/pdf/472_-_reglementant_le_stationnement_et_la_circulation_des_vehicules_carnaval_2027_-_masamblaj-2.pdf",
+  "oF": "https://www.lesilesdeguadeloupe.com/fete-manifestation/agenda-carnaval-saison-2027/",
+  "oL": "https://www.lesilesdeguadeloupe.com/fete-manifestation/programme-luberc-3000-saison-2027/",
+  "oC": "https://www.lesilesdeguadeloupe.com/fete-manifestation/programme-carnaval-2027-la-guadeloupe-en-fete/",
+  "oP": "https://www.lesilesdeguadeloupe.com/fete-manifestation/gwoup-a-po-kalandriye-mas-2027/",
+  "oI": "https://www.lesilesdeguadeloupe.com/fete-manifestation/programme-saison-carnavalesque-2027/",
+  "oG": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/"
+ },
+ "orgs": {
+  "F": "FGC",
+  "L": "LUBERC 3000",
+  "C": "FCEDIG",
+  "P": "Kolektif Mas Kiltirel",
+  "I": "GCCRP",
+  "G": "Carnaval de Marie-Galante"
+ },
+ "towns": {
+  "bt": [
+   "Basse-Terre",
+   15.996,
+   -61.731
+  ],
+  "pp": [
+   "Pointe-à-Pitre",
+   16.239,
+   -61.535
+  ],
+  "bm": [
+   "Baie-Mahault",
+   16.267,
+   -61.587
+  ],
+  "sa": [
+   "Sainte-Anne",
+   16.22684,
+   -61.3801
+  ],
+  "go": [
+   "Goyave",
+   16.13,
+   -61.574
+  ],
+  "ab": [
+   "Les Abymes",
+   16.27,
+   -61.504
+  ],
+  "gb": [
+   "Grand-Bourg",
+   15.883,
+   -61.315
+  ],
+  "mg": [
+   "Marie-Galante",
+   15.94,
+   -61.27
+  ],
+  "tb": [
+   "Terre-de-Bas",
+   15.854,
+   -61.634
+  ],
+  "sr": [
+   "Sainte-Rose",
+   16.333,
+   -61.697
+  ],
+  "an": [
+   "Anse-Bertrand",
+   16.472,
+   -61.508
+  ],
+  "th": [
+   "Terre-de-Haut",
+   15.87,
+   -61.582
+  ],
+  "sc": [
+   "Saint-Claude",
+   16.027,
+   -61.699
+  ],
+  "bo": [
+   "Bouillante",
+   16.131,
+   -61.77
+  ],
+  "de": [
+   "Deshaies",
+   16.306,
+   -61.794
+  ],
+  "cb": [
+   "Capesterre-Belle-Eau",
+   16.044,
+   -61.565
+  ],
+  "pb": [
+   "Petit-Bourg",
+   16.192,
+   -61.591
+  ],
+  "sf": [
+   "Saint-François",
+   16.253,
+   -61.274
+  ],
+  "mo": [
+   "Le Moule",
+   16.333,
+   -61.347
+  ],
+  "gp": [
+   "Plusieurs communes"
+  ],
+  "xx": [
+   "Lieu à préciser"
+  ],
+  "cm": [
+   "Capesterre-de-Marie-Galante",
+   15.893,
+   -61.222
+  ],
+  "sl": [
+   "Saint-Louis",
+   15.954,
+   -61.319
+  ],
+  "97104": [
+   "Baillif",
+   16.04979,
+   -61.71681
+  ],
+  "97109": [
+   "Gourbeyre",
+   16.00569,
+   -61.67881
+  ],
+  "97110": [
+   "La Désirade",
+   16.32002,
+   -61.04829
+  ],
+  "97113": [
+   "Le Gosier",
+   16.22731,
+   -61.47212
+  ],
+  "97115": [
+   "Lamentin",
+   16.24429,
+   -61.65578
+  ],
+  "97116": [
+   "Morne-à-l'Eau",
+   16.32117,
+   -61.46926
+  ],
+  "97119": [
+   "Petit-Canal",
+   16.39235,
+   -61.46034
+  ],
+  "97121": [
+   "Pointe-Noire",
+   16.22695,
+   -61.75512
+  ],
+  "97122": [
+   "Port-Louis",
+   16.42006,
+   -61.49524
+  ],
+  "97132": [
+   "Trois-Rivières",
+   15.99318,
+   -61.64537
+  ],
+  "97133": [
+   "Vieux-Fort",
+   15.96066,
+   -61.69508
+  ],
+  "97134": [
+   "Vieux-Habitants",
+   16.08471,
+   -61.72793
+  ]
+ },
+ "events": [
+  {
+   "id": "0101gp0",
+   "date": "2027-01-01",
+   "time": "",
+   "city": "gp",
+   "type": "Tradition",
+   "title": "Ben démaré",
+   "place": "",
+   "org": "Groupes carnavalesques",
+   "theme": "",
+   "refs": [
+    "M"
+   ],
+   "note": "Bain du nouvel an. Lieux et horaires propres à chaque groupe."
+  },
+  {
+   "id": "0102bt0",
+   "date": "2027-01-02",
+   "time": "15h30",
+   "city": "bt",
+   "type": "Tradition",
+   "title": "Bénédiction des carnavaliers",
+   "place": "Cathédrale Notre-Dame de Guadeloupe",
+   "org": "LUBERC 3000",
+   "theme": "",
+   "refs": [
+    "B",
+    "oL",
+    "oC"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0102bm0",
+   "date": "2027-01-02",
+   "time": "17h",
+   "city": "bm",
+   "type": "Animation",
+   "title": "Mas en Foli",
+   "place": "Vélodrome",
+   "org": "",
+   "theme": "",
+   "refs": [
+    "M",
+    "oF"
+   ],
+   "note": "Entrée 5 €."
+  },
+  {
+   "id": "0102bt1",
+   "date": "2027-01-02",
+   "time": "20h",
+   "city": "bt",
+   "type": "Tradition",
+   "title": "Présentation du roi Vaval",
+   "place": "Square Pichon, jardins de l’Artchipel",
+   "org": "LUBERC 3000",
+   "theme": "",
+   "refs": [
+    "B",
+    "oL",
+    "oC"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0103pp0",
+   "date": "2027-01-03",
+   "time": "14h ?",
+   "city": "pp",
+   "type": "Parade",
+   "title": "Parade des Rois",
+   "place": "Centre-ville",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "R",
+    "T",
+    "M",
+    "oI"
+   ],
+   "note": "Horaire indicatif, à vérifier auprès du GCCRP."
+  },
+  {
+   "id": "0103bt0",
+   "date": "2027-01-03",
+   "time": "15h",
+   "city": "bt",
+   "type": "Parade",
+   "title": "Parade d’ouverture",
+   "place": "Champ d’Arbaud",
+   "org": "LUBERC 3000",
+   "theme": "Ansanm nou pli fò",
+   "refs": [
+    "B",
+    "M",
+    "oL",
+    "oC"
+   ],
+   "note": "17 groupes annoncés."
+  },
+  {
+   "id": "0103pp2",
+   "date": "2027-01-03",
+   "time": "18h–19h env.",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Déboulés du dimanche soir",
+   "place": "",
+   "org": "Groupes à peau · Kolektif Mas Kiltirel",
+   "theme": "",
+   "refs": [
+    "M",
+    "oP"
+   ],
+   "note": "Départs variables selon les groupes."
+  },
+  {
+   "id": "0103pp1",
+   "date": "2027-01-03",
+   "time": "",
+   "city": "pp",
+   "type": "Animation",
+   "title": "Bik a Vaval et Mas an Fanmi",
+   "place": "Place de la Victoire",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "R",
+    "oI"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0108pp0",
+   "date": "2027-01-08",
+   "time": "",
+   "city": "pp",
+   "type": "Animation",
+   "title": "Mas Espo Val",
+   "place": "Centre Rémy Nainsouta",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "oI"
+   ],
+   "note": "Exposition jusqu’au 6 février. Horaires à vérifier.",
+   "end": "2027-02-06"
+  },
+  {
+   "id": "0109gb0",
+   "date": "2027-01-09",
+   "time": "08h–13h",
+   "city": "gb",
+   "type": "Animation",
+   "title": "Bik à Carnaval",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": "Otantik Mass et Samba."
+  },
+  {
+   "id": "0109cm0",
+   "date": "2027-01-09",
+   "time": "19h",
+   "city": "cm",
+   "type": "Animation",
+   "title": "Ouverture du carnaval de Marie-Galante",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0109bt0",
+   "date": "2027-01-09",
+   "time": "",
+   "city": "bt",
+   "type": "Animation",
+   "title": "FormN’VAL",
+   "place": "Champ d’Arbaud",
+   "org": "FCEDIG",
+   "theme": "",
+   "refs": [
+    "M",
+    "oC"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0110go0",
+   "date": "2027-01-10",
+   "time": "15h",
+   "city": "go",
+   "type": "Parade",
+   "title": "Grande parade de Goyave",
+   "place": "",
+   "org": "FCEDIG",
+   "theme": "",
+   "refs": [
+    "M",
+    "oC"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0110sa0",
+   "date": "2027-01-10",
+   "time": "15h–22h",
+   "city": "sa",
+   "type": "Parade",
+   "title": "Masanblaj",
+   "place": "Place Hermann Songeons",
+   "org": "Ville de Sainte-Anne",
+   "theme": "",
+   "refs": [
+    "A",
+    "oF"
+   ],
+   "note": "Circulation et stationnement interdits sur le circuit dès midi et à la plage du bourg dès 6 h. Navettes aux parkings du complexe de Ffrench et Écomax / Leader Price. Places PMR au Totem de Dupré et au centre administratif de Valette.",
+   "path": [
+    [
+     16.226841,
+     -61.380102
+    ],
+    [
+     16.227378,
+     -61.38028
+    ],
+    [
+     16.227256,
+     -61.380792
+    ],
+    [
+     16.227138,
+     -61.381255
+    ],
+    [
+     16.227129,
+     -61.38129
+    ],
+    [
+     16.227084,
+     -61.38128
+    ],
+    [
+     16.226617,
+     -61.381177
+    ],
+    [
+     16.226193,
+     -61.381084
+    ],
+    [
+     16.225713,
+     -61.380978
+    ],
+    [
+     16.225083,
+     -61.380867
+    ],
+    [
+     16.225166,
+     -61.380471
+    ],
+    [
+     16.225268,
+     -61.38015
+    ],
+    [
+     16.225279,
+     -61.380116
+    ],
+    [
+     16.225396,
+     -61.379774
+    ],
+    [
+     16.225497,
+     -61.379495
+    ],
+    [
+     16.225619,
+     -61.379168
+    ],
+    [
+     16.225796,
+     -61.378725
+    ],
+    [
+     16.226123,
+     -61.377863
+    ],
+    [
+     16.226153,
+     -61.377786
+    ],
+    [
+     16.226188,
+     -61.377662
+    ],
+    [
+     16.226211,
+     -61.377535
+    ],
+    [
+     16.226055,
+     -61.377189
+    ],
+    [
+     16.225908,
+     -61.377381
+    ],
+    [
+     16.225656,
+     -61.377718
+    ],
+    [
+     16.225276,
+     -61.378218
+    ],
+    [
+     16.224899,
+     -61.378794
+    ],
+    [
+     16.224638,
+     -61.379281
+    ],
+    [
+     16.224562,
+     -61.379474
+    ],
+    [
+     16.224535,
+     -61.379543
+    ],
+    [
+     16.224414,
+     -61.379881
+    ],
+    [
+     16.224296,
+     -61.380321
+    ],
+    [
+     16.224267,
+     -61.380429
+    ],
+    [
+     16.224224,
+     -61.380668
+    ],
+    [
+     16.224213,
+     -61.380732
+    ],
+    [
+     16.224144,
+     -61.381237
+    ],
+    [
+     16.224098,
+     -61.381861
+    ],
+    [
+     16.22407,
+     -61.38232
+    ],
+    [
+     16.224059,
+     -61.382517
+    ],
+    [
+     16.224031,
+     -61.383127
+    ],
+    [
+     16.224017,
+     -61.383418
+    ],
+    [
+     16.223986,
+     -61.384096
+    ],
+    [
+     16.223966,
+     -61.384454
+    ],
+    [
+     16.223961,
+     -61.384538
+    ],
+    [
+     16.223954,
+     -61.384696
+    ],
+    [
+     16.223935,
+     -61.385084
+    ],
+    [
+     16.223922,
+     -61.385341
+    ],
+    [
+     16.223919,
+     -61.385412
+    ],
+    [
+     16.223915,
+     -61.385519
+    ],
+    [
+     16.223903,
+     -61.385846
+    ],
+    [
+     16.223899,
+     -61.385963
+    ],
+    [
+     16.223896,
+     -61.386042
+    ],
+    [
+     16.223892,
+     -61.386136
+    ],
+    [
+     16.223869,
+     -61.386749
+    ],
+    [
+     16.223865,
+     -61.386848
+    ],
+    [
+     16.223862,
+     -61.386914
+    ],
+    [
+     16.22384,
+     -61.387418
+    ],
+    [
+     16.223837,
+     -61.387497
+    ],
+    [
+     16.223812,
+     -61.387989
+    ],
+    [
+     16.223776,
+     -61.388294
+    ],
+    [
+     16.223934,
+     -61.388073
+    ],
+    [
+     16.224215,
+     -61.387632
+    ],
+    [
+     16.224257,
+     -61.387541
+    ],
+    [
+     16.22429,
+     -61.387419
+    ],
+    [
+     16.224379,
+     -61.386925
+    ],
+    [
+     16.224485,
+     -61.386145
+    ],
+    [
+     16.224525,
+     -61.385896
+    ],
+    [
+     16.224576,
+     -61.385551
+    ],
+    [
+     16.224587,
+     -61.385428
+    ],
+    [
+     16.225552,
+     -61.385329
+    ],
+    [
+     16.226108,
+     -61.385309
+    ],
+    [
+     16.226288,
+     -61.38484
+    ],
+    [
+     16.226302,
+     -61.384795
+    ],
+    [
+     16.226423,
+     -61.384377
+    ],
+    [
+     16.226499,
+     -61.384061
+    ],
+    [
+     16.226587,
+     -61.383648
+    ],
+    [
+     16.22665,
+     -61.383289
+    ],
+    [
+     16.226826,
+     -61.38259
+    ],
+    [
+     16.2269,
+     -61.38228
+    ],
+    [
+     16.226936,
+     -61.382127
+    ],
+    [
+     16.227122,
+     -61.381322
+    ],
+    [
+     16.227129,
+     -61.38129
+    ],
+    [
+     16.227138,
+     -61.381255
+    ],
+    [
+     16.227256,
+     -61.380792
+    ],
+    [
+     16.227378,
+     -61.38028
+    ],
+    [
+     16.226841,
+     -61.380102
+    ]
+   ],
+   "steps": [
+    "Place Hermann Songeons",
+    "Rue Babylas Jacobin",
+    "Rue Abbé Grégoire",
+    "Avenue du Général de Gaulle",
+    "Rue Lethière, gendarmerie",
+    "Boulevard H. Ibéné, ancienne caserne des pompiers",
+    "Rue Lethière à contresens",
+    "Carrefour Lethière / Débarcadère",
+    "Rue du 17 Décembre",
+    "Rue Abbé Grégoire à contresens",
+    "Rue Babylas Jacobin",
+    "Place Hermann Songeons"
+   ]
+  },
+  {
+   "id": "0110gb0",
+   "date": "2027-01-10",
+   "time": "16h",
+   "city": "gb",
+   "type": "Parade",
+   "title": "Défilé des groupes",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0110pp0",
+   "date": "2027-01-10",
+   "time": "18h–19h env.",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Déboulés du dimanche soir",
+   "place": "",
+   "org": "Groupes à peau · Kolektif Mas Kiltirel",
+   "theme": "",
+   "refs": [
+    "M",
+    "oP"
+   ],
+   "note": "Départs variables selon les groupes."
+  },
+  {
+   "id": "0113ab0",
+   "date": "2027-01-13",
+   "time": "",
+   "city": "ab",
+   "type": "Animation",
+   "title": "Wikenn Kiltirel · Kouté Kozé",
+   "place": "Terrain Capou, Le Raizet",
+   "org": "Mas Ka Kle",
+   "theme": "Nou an Kalpyé",
+   "refs": [
+    "W"
+   ],
+   "note": "Gratuit."
+  },
+  {
+   "id": "0114ab0",
+   "date": "2027-01-14",
+   "time": "",
+   "city": "ab",
+   "type": "Animation",
+   "title": "Ateliers pour les scolaires",
+   "place": "Savann Tico",
+   "org": "Mas Ka Kle",
+   "theme": "Nou an Kalpyé",
+   "refs": [
+    "W"
+   ],
+   "note": "Les 14 et 15 janvier.",
+   "end": "2027-01-15"
+  },
+  {
+   "id": "0115gb0",
+   "date": "2027-01-15",
+   "time": "19h–23h",
+   "city": "gb",
+   "type": "Élection",
+   "title": "Élection Carnaval Marie-Galante",
+   "place": "Mairie, place Schœlcher",
+   "org": "Comité Carnaval Marie-Galante & Event Élégance Mrs Marie Galante",
+   "theme": "",
+   "refs": [
+    "E"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0115bt0",
+   "date": "2027-01-15",
+   "time": "20h",
+   "city": "bt",
+   "type": "Déboulé",
+   "title": "Volan an Lari La",
+   "place": "",
+   "org": "LUBERC 3000",
+   "theme": "",
+   "refs": [
+    "M",
+    "oL"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0115ab0",
+   "date": "2027-01-15",
+   "time": "",
+   "city": "ab",
+   "type": "Déboulé",
+   "title": "Mas a lannuit",
+   "place": "Lari Rézé Grankan",
+   "org": "Mas Ka Kle",
+   "theme": "Nou an Kalpyé",
+   "refs": [
+    "W"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0116gb0",
+   "date": "2027-01-16",
+   "time": "08h–11h",
+   "city": "gb",
+   "type": "Animation",
+   "title": "Village Woy Mi Mas",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0116gb1",
+   "date": "2027-01-16",
+   "time": "14h",
+   "city": "gb",
+   "type": "Parade",
+   "title": "Woy Mi Mas",
+   "place": "",
+   "org": "Ville de Grand-Bourg · Comité Carnaval Marie-Galante · FGC",
+   "theme": "",
+   "refs": [
+    "oG",
+    "M",
+    "oF"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0116tb0",
+   "date": "2027-01-16",
+   "time": "14h",
+   "city": "tb",
+   "type": "Parade",
+   "title": "Danmé Makadan",
+   "place": "",
+   "org": "FCEDIG",
+   "theme": "",
+   "refs": [
+    "M",
+    "oC"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0116ab0",
+   "date": "2027-01-16",
+   "time": "",
+   "city": "ab",
+   "type": "Animation",
+   "title": "Kous Rézé et Léwòz",
+   "place": "Le Raizet",
+   "org": "Mas Ka Kle",
+   "theme": "Nou an Kalpyé",
+   "refs": [
+    "W"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0117sr0",
+   "date": "2027-01-17",
+   "time": "15h",
+   "city": "sr",
+   "type": "Parade",
+   "title": "Kannaval Limas’s",
+   "place": "",
+   "org": "FCEDIG",
+   "theme": "",
+   "refs": [
+    "M",
+    "oC"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0117an0",
+   "date": "2027-01-17",
+   "time": "15h",
+   "city": "an",
+   "type": "Parade",
+   "title": "Défilé carnavalesque",
+   "place": "",
+   "org": "FGC",
+   "theme": "",
+   "refs": [
+    "M",
+    "oF"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0117cm0",
+   "date": "2027-01-17",
+   "time": "16h",
+   "city": "cm",
+   "type": "Parade",
+   "title": "Défilé des groupes",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0117pp0",
+   "date": "2027-01-17",
+   "time": "18h–19h env.",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Déboulés du dimanche soir",
+   "place": "",
+   "org": "Groupes à peau · Kolektif Mas Kiltirel",
+   "theme": "",
+   "refs": [
+    "M",
+    "oP"
+   ],
+   "note": "Départs variables selon les groupes."
+  },
+  {
+   "id": "0117ab0",
+   "date": "2027-01-17",
+   "time": "",
+   "city": "ab",
+   "type": "Animation",
+   "title": "Zoulou",
+   "place": "Le Raizet",
+   "org": "Mas Ka Kle",
+   "theme": "Nou an Kalpyé",
+   "refs": [
+    "W"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0120pp0",
+   "date": "2027-01-20",
+   "time": "",
+   "city": "pp",
+   "type": "Animation",
+   "title": "Tirage au sort",
+   "place": "Centre Rémy Nainsouta",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "oI"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0122ab0",
+   "date": "2027-01-22",
+   "time": "",
+   "city": "ab",
+   "type": "Animation",
+   "title": "Klendenden Mas a Limyè",
+   "place": "Le Raizet",
+   "org": "Moun Ki Moun",
+   "theme": "O Pi Bèl Kwaf a Limyè",
+   "refs": [
+    "K"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0123gb0",
+   "date": "2027-01-23",
+   "time": "08h–13h",
+   "city": "gb",
+   "type": "Animation",
+   "title": "Bik à Carnaval",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": "Yon de Mas."
+  },
+  {
+   "id": "0123th0",
+   "date": "2027-01-23",
+   "time": "14h",
+   "city": "th",
+   "type": "Parade",
+   "title": "Défilé de Terre-de-Haut",
+   "place": "",
+   "org": "LUBERC 3000",
+   "theme": "",
+   "refs": [
+    "M",
+    "oL"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0123sc0",
+   "date": "2027-01-23",
+   "time": "17h",
+   "city": "sc",
+   "type": "Élection",
+   "title": "Élection du roi et de la reine",
+   "place": "Hall des sports",
+   "org": "FCEDIG",
+   "theme": "",
+   "refs": [
+    "M",
+    "oC"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0123bt0",
+   "date": "2027-01-23",
+   "time": "20h",
+   "city": "bt",
+   "type": "Déboulé",
+   "title": "Brèk si Brèk",
+   "place": "Centre culturel, rue Ali Tur",
+   "org": "K’MAWON",
+   "theme": "Mas a Senjan",
+   "refs": [
+    "L"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0123pp0",
+   "date": "2027-01-23",
+   "time": "",
+   "city": "pp",
+   "type": "Animation",
+   "title": "Costume en Lumière",
+   "place": "Boulevard Légitimus, face au centre Rémy Nainsouta",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "oI"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0124ab0",
+   "date": "2027-01-24",
+   "time": "14h",
+   "city": "ab",
+   "type": "Parade",
+   "title": "Doubout Pou On Gwan Vidé",
+   "place": "",
+   "org": "FGC",
+   "theme": "",
+   "refs": [
+    "M",
+    "oF"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0124bo0",
+   "date": "2027-01-24",
+   "time": "15h",
+   "city": "bo",
+   "type": "Parade",
+   "title": "Cho Bouyant",
+   "place": "",
+   "org": "FCEDIG",
+   "theme": "",
+   "refs": [
+    "M",
+    "oC"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0124sl0",
+   "date": "2027-01-24",
+   "time": "16h",
+   "city": "sl",
+   "type": "Parade",
+   "title": "Défilé des groupes",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0124pp0",
+   "date": "2027-01-24",
+   "time": "18h–19h env.",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Déboulés du dimanche soir",
+   "place": "",
+   "org": "Groupes à peau",
+   "theme": "",
+   "refs": [
+    "M"
+   ],
+   "note": "Départs variables selon les groupes."
+  },
+  {
+   "id": "0129de0",
+   "date": "2027-01-29",
+   "time": "20h",
+   "city": "de",
+   "type": "Parade",
+   "title": "Parad’Haies",
+   "place": "",
+   "org": "FGC",
+   "theme": "",
+   "refs": [
+    "M",
+    "oF"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0130gb0",
+   "date": "2027-01-30",
+   "time": "08h–13h",
+   "city": "gb",
+   "type": "Animation",
+   "title": "Bik à Carnaval",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": "Explosion."
+  },
+  {
+   "id": "0130bt0",
+   "date": "2027-01-30",
+   "time": "15h",
+   "city": "bt",
+   "type": "Parade",
+   "title": "La Ronde des Écoles",
+   "place": "",
+   "org": "LUBERC 3000",
+   "theme": "Mon assiette fait son carnaval",
+   "refs": [
+    "M",
+    "oL"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0130pp0",
+   "date": "2027-01-30",
+   "time": "16h ?",
+   "city": "pp",
+   "type": "Élection",
+   "title": "Élections du carnaval",
+   "place": "Palais des sports Paul Chonchon",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "M",
+    "oI"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0130pp1",
+   "date": "2027-01-30",
+   "time": "",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Mas a Ti Moun",
+   "place": "",
+   "org": "Kolektif Mas Kiltirel",
+   "theme": "",
+   "refs": [
+    "oP"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0130bm0",
+   "date": "2027-01-30",
+   "time": "",
+   "city": "bm",
+   "type": "Déboulé",
+   "title": "Mas Bémao",
+   "place": "",
+   "org": "Kolektif Mas Kiltirel",
+   "theme": "",
+   "refs": [
+    "oP"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0131bm0",
+   "date": "2027-01-31",
+   "time": "13h",
+   "city": "bm",
+   "type": "Parade",
+   "title": "Bémao Mi Mas",
+   "place": "",
+   "org": "FGC",
+   "theme": "",
+   "refs": [
+    "M",
+    "oF"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0131cb0",
+   "date": "2027-01-31",
+   "time": "15h",
+   "city": "cb",
+   "type": "Parade",
+   "title": "Kapès Kannaval",
+   "place": "",
+   "org": "FCEDIG",
+   "theme": "",
+   "refs": [
+    "M",
+    "oC"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0131gb0",
+   "date": "2027-01-31",
+   "time": "16h",
+   "city": "gb",
+   "type": "Parade",
+   "title": "Défilé des groupes",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0131pp0",
+   "date": "2027-01-31",
+   "time": "18h–19h env.",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Déboulés du dimanche soir",
+   "place": "",
+   "org": "Groupes à peau · Kolektif Mas Kiltirel",
+   "theme": "",
+   "refs": [
+    "M",
+    "oP"
+   ],
+   "note": "Départs variables selon les groupes."
+  },
+  {
+   "id": "0205pp0",
+   "date": "2027-02-05",
+   "time": "",
+   "city": "pp",
+   "type": "Parade",
+   "title": "Parade à Timoun Lékol",
+   "place": "",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "oI"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0206gb0",
+   "date": "2027-02-06",
+   "time": "06h",
+   "city": "gb",
+   "type": "Tradition",
+   "title": "Mas a Roucou",
+   "place": "Plage du 3e Pont",
+   "org": "Yon de Mas",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0206gb1",
+   "date": "2027-02-06",
+   "time": "08h–13h",
+   "city": "gb",
+   "type": "Animation",
+   "title": "Bik à Carnaval",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": "Flan’M."
+  },
+  {
+   "id": "0206sr0",
+   "date": "2027-02-06",
+   "time": "09h",
+   "city": "sr",
+   "type": "Déboulé",
+   "title": "Mas Libèté",
+   "place": "",
+   "org": "",
+   "theme": "",
+   "refs": [
+    "M"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0206xx0",
+   "date": "2027-02-06",
+   "time": "10h ?",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Mas Maten",
+   "place": "",
+   "org": "Kongo Karayib",
+   "theme": "",
+   "refs": [
+    "M",
+    "oP"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0206pb0",
+   "date": "2027-02-06",
+   "time": "",
+   "city": "pb",
+   "type": "Parade",
+   "title": "Carnaval au jardin",
+   "place": "Jardin de Valombreuse",
+   "org": "Explosion V",
+   "theme": "",
+   "refs": [
+    "M"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0206pp0",
+   "date": "2027-02-06",
+   "time": "",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Mas Vyé Fò",
+   "place": "",
+   "org": "Kolektif Mas Kiltirel",
+   "theme": "",
+   "refs": [
+    "oP"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0206pp1",
+   "date": "2027-02-06",
+   "time": "",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Mas a Timoun",
+   "place": "",
+   "org": "Kolektif Mas Kiltirel",
+   "theme": "",
+   "refs": [
+    "oP"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0207pp0",
+   "date": "2027-02-07",
+   "time": "11h30",
+   "city": "pp",
+   "type": "Parade",
+   "title": "Grande parade du dimanche gras",
+   "place": "Lauricisque",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "M",
+    "oI"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0207cm0",
+   "date": "2027-02-07",
+   "time": "15h",
+   "city": "cm",
+   "type": "Parade",
+   "title": "Dimanche gras",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0207pp2",
+   "date": "2027-02-07",
+   "time": "18h–19h env.",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Déboulés du dimanche soir",
+   "place": "",
+   "org": "Groupes à peau",
+   "theme": "",
+   "refs": [
+    "M"
+   ],
+   "note": "Départs variables selon les groupes."
+  },
+  {
+   "id": "0207pp1",
+   "date": "2027-02-07",
+   "time": "",
+   "city": "pp",
+   "type": "Animation",
+   "title": "Mas Fanmi Sécurité",
+   "place": "",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "oI"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0208bt0",
+   "date": "2027-02-08",
+   "time": "09h",
+   "city": "bt",
+   "type": "Parade",
+   "title": "Défilé des marchandes",
+   "place": "",
+   "org": "LUBERC 3000",
+   "theme": "",
+   "refs": [
+    "M",
+    "oL"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0208bt1",
+   "date": "2027-02-08",
+   "time": "19h",
+   "city": "bt",
+   "type": "Parade",
+   "title": "Parade lumineuse",
+   "place": "",
+   "org": "LUBERC 3000",
+   "theme": "Les faces cachées de l’univers",
+   "refs": [
+    "M",
+    "oL",
+    "oC"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0208sf0",
+   "date": "2027-02-08",
+   "time": "19h",
+   "city": "sf",
+   "type": "Parade",
+   "title": "Lundi gras",
+   "place": "",
+   "org": "FGC",
+   "theme": "",
+   "refs": [
+    "M",
+    "oF"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0208cm0",
+   "date": "2027-02-08",
+   "time": "19h",
+   "city": "cm",
+   "type": "Parade",
+   "title": "Défilé nocturne · Syncopale",
+   "place": "Tacy",
+   "org": "Syncopale",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0208pp0",
+   "date": "2027-02-08",
+   "time": "",
+   "city": "pp",
+   "type": "Tradition",
+   "title": "Mariage burlesque",
+   "place": "Place de la Victoire",
+   "org": "Kolektif Mas Kiltirel",
+   "theme": "",
+   "refs": [
+    "oP"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0209sl0",
+   "date": "2027-02-09",
+   "time": "05h30",
+   "city": "sl",
+   "type": "Déboulé",
+   "title": "Levée du pyjama · Flan’M",
+   "place": "",
+   "org": "Flan’M",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0209bt0",
+   "date": "2027-02-09",
+   "time": "14h",
+   "city": "bt",
+   "type": "Parade",
+   "title": "Giga Parade du mardi gras",
+   "place": "",
+   "org": "LUBERC 3000",
+   "theme": "Cultures du Monde",
+   "refs": [
+    "M",
+    "oL",
+    "oC"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0209sl1",
+   "date": "2027-02-09",
+   "time": "15h",
+   "city": "sl",
+   "type": "Parade",
+   "title": "Mardi gras · Grande parade",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0209pp0",
+   "date": "2027-02-09",
+   "time": "",
+   "city": "pp",
+   "type": "Parade",
+   "title": "KAGWIMAS",
+   "place": "",
+   "org": "FGC",
+   "theme": "",
+   "refs": [
+    "M",
+    "oF"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0209pp1",
+   "date": "2027-02-09",
+   "time": "",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Fun Char et déboulé des groupes à po",
+   "place": "",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "oI"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0209xx0",
+   "date": "2027-02-09",
+   "time": "",
+   "city": "xx",
+   "type": "Déboulé",
+   "title": "Mas a Pijamas et Gloriyé Senjan",
+   "place": "",
+   "org": "Kolektif Mas Kiltirel",
+   "theme": "",
+   "refs": [
+    "oP"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0210gb0",
+   "date": "2027-02-10",
+   "time": "18h",
+   "city": "gb",
+   "type": "Tradition",
+   "title": "Les Cendres",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0210mo0",
+   "date": "2027-02-10",
+   "time": "18h ?",
+   "city": "mo",
+   "type": "Tradition",
+   "title": "Bwilé Vaval",
+   "place": "",
+   "org": "",
+   "theme": "",
+   "refs": [
+    "M"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0210pp0",
+   "date": "2027-02-10",
+   "time": "18h ?",
+   "city": "pp",
+   "type": "Tradition",
+   "title": "Bwilé Vaval",
+   "place": "La Darse",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "M",
+    "oI"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0210pp1",
+   "date": "2027-02-10",
+   "time": "",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Défilés du mercredi des Cendres",
+   "place": "",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "oI",
+    "oP"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0210xx0",
+   "date": "2027-02-10",
+   "time": "",
+   "city": "xx",
+   "type": "Tradition",
+   "title": "Mercredi des Cendres",
+   "place": "",
+   "org": "LUBERC 3000",
+   "theme": "",
+   "refs": [
+    "oL"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0303ab0",
+   "date": "2027-03-03",
+   "time": "",
+   "city": "ab",
+   "type": "Animation",
+   "title": "Remise des prix",
+   "place": "Gymnase Patrick Céligny",
+   "org": "FGC",
+   "theme": "",
+   "refs": [
+    "M",
+    "oF"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0304cm0",
+   "date": "2027-03-04",
+   "time": "12h",
+   "city": "cm",
+   "type": "Animation",
+   "title": "Déjeuner champêtre",
+   "place": "Tacy",
+   "org": "Syncopale",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0304gp0",
+   "date": "2027-03-04",
+   "time": "16h ?",
+   "city": "gp",
+   "type": "Déboulé",
+   "title": "Jeudi de la Mi-Carême",
+   "place": "",
+   "org": "",
+   "theme": "",
+   "refs": [
+    "M",
+    "oL"
+   ],
+   "note": "Horaires et lieux variables selon les groupes."
+  },
+  {
+   "id": "0304cm1",
+   "date": "2027-03-04",
+   "time": "17h",
+   "city": "cm",
+   "type": "Déboulé",
+   "title": "Mi-Carême",
+   "place": "",
+   "org": "Carnaval de Marie-Galante",
+   "theme": "",
+   "refs": [
+    "oG"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0304pp0",
+   "date": "2027-03-04",
+   "time": "",
+   "city": "pp",
+   "type": "Déboulé",
+   "title": "Mi-Carême à Pointe-à-Pitre",
+   "place": "",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "oI"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0306xx0",
+   "date": "2027-03-06",
+   "time": "",
+   "city": "xx",
+   "type": "Animation",
+   "title": "Bilan KMK",
+   "place": "",
+   "org": "Kolektif Mas Kiltirel",
+   "theme": "",
+   "refs": [
+    "oP"
+   ],
+   "note": ""
+  },
+  {
+   "id": "0409pp0",
+   "date": "2027-04-09",
+   "time": "",
+   "city": "pp",
+   "type": "Animation",
+   "title": "Remise des prix du GCCRP",
+   "place": "",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "oI"
+   ],
+   "note": ""
+  }
+ ]
+}
