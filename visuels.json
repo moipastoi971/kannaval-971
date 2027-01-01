@@ -112,6 +112,13 @@
         "source": "https://www.lesilesdeguadeloupe.com/fete-manifestation/wikenn-kiltirel-2027-nou-an-kalpye/",
         "credit": "Wikenn Kiltirel · CTIG",
         "type": "Bannière"
+      },
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2019/02/Carnaval-de-Guadeloupe-17B-768x1024.jpg",
+        "source": "https://www.kariculture.net/guadeloupe-carnaval-medicament-activite-economique/",
+        "credit": "Kariculture · Reportage",
+        "alt": "Groupe “Mas ka Klé”",
+        "type": "Photo"
       }
     ]
   },
@@ -133,6 +140,13 @@
         "url": "https://thelinkfwi.fr/wp-content/uploads/2024/06/omaj-velo-3-1-sur-1-1-scaled.jpg",
         "source": "https://thelinkfwi.fr/memorial-velo-2024-akiyo-rend-hommage-a-marcel-lollia-dit-velo/",
         "credit": "The Link FWI · Hommage à Vélo",
+        "type": "Photo"
+      },
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2022/01/Akiyo-0-678x381.png",
+        "source": "https://www.kariculture.net/carnaval-de-guadeloupe-2022-vers-interdiction-defiles-rues-couvre-feu-week-end/",
+        "credit": "Évelyne Chaville · Kariculture",
+        "alt": "Groupe AKIYO à Pointe-à-Pitre en 2019 - Photo: Évelyne Chaville",
         "type": "Photo"
       }
     ]
@@ -352,6 +366,12 @@
       "url": "https://www.villedugosier.fr/local/cache-vignettes/L1015xH1024/arton743-4e0fc.jpg?1787160440",
       "source": "https://www.villedugosier.fr/vivre-au-gosier/vie-associative-et-des-quartiers/actualites-associatives/article/ti-kanno-ni-on-nouvo-bik-l-association-ti-kanno-a-un-nouveau-local",
       "credit": "Ville du Gosier"
+    },
+    "cover": {
+      "url": "https://www.villedugosier.fr/IMG/jpg/476087438_1085473933616598_2613007546930137560_n.jpg",
+      "source": "https://www.villedugosier.fr/que-faire-au-gosier/culture-patrimoine-et-pratiques-artistiques/actualites/article/l-ouverture-officielle-du-gozieval-a-tenu-toutes-ses-promesses",
+      "credit": "Ville du Gosier · Trophée d’honneur remis à Ti Kanno, Goziéval 2025",
+      "type": "Photo"
     }
   },
   "kontak": {
@@ -412,6 +432,27 @@
         "url": "https://www.kariculture.net/wp-content/uploads/2018/01/Carnaval-Guadeloupe-2018-44-C-1024x584.jpg",
         "source": "https://www.kariculture.net/carnaval-groupes-a-peau-show-toujours/",
         "credit": "Kariculture",
+        "type": "Photo"
+      },
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2024/02/Parade-des-Rois-07-janvier-2020-75.jpg",
+        "source": "https://www.kariculture.net/rudy-benjamin-chef-de-mas-musicien-mort-meme-jour-vaval-roi-carnaval/",
+        "credit": "Évelyne Chaville · Kariculture",
+        "alt": "Rudy Benjamin avec son groupe VIM au défilé du 7 janvier 2020 à Pointe-à-Pitre – Photo: Évelyne Chaville",
+        "type": "Photo"
+      },
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2024/02/Rudy-Benjamin-3.jpg",
+        "source": "https://www.kariculture.net/rudy-benjamin-chef-de-mas-musicien-mort-meme-jour-vaval-roi-carnaval/",
+        "credit": "Évelyne Chaville · Kariculture",
+        "alt": "Rudy Benjamin avec son groupe VIM au défilé du 3 mars 2019 à Pointe-à-Pitre – Photo: Évelyne Chaville",
+        "type": "Photo"
+      },
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2022/02/Carnaval-de-Guadeloupe-2022-00-678x381.png",
+        "source": "https://www.kariculture.net/carnaval-de-guadeloupe-depart-premier-defile-officiel-a-ete-donne-covid-19-a-ete-oublie/",
+        "credit": "Kariculture · Reportage",
+        "alt": "Le groupe VIM portait des sous-vêtements originaux confectionnés avec des masques...",
         "type": "Photo"
       }
     ]
@@ -552,6 +593,13 @@
         "source": "https://www.kariculture.net/carnaval-de-guadeloupe-dimanche-gras-habituel-pointe-a-pitre-1ere-partie/",
         "credit": "Kariculture · Groupe \"Double Face\"",
         "type": "Photo"
+      },
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2019/02/Carnaval-de-Guadeloupe-26A-1024x768.jpg",
+        "source": "https://www.kariculture.net/guadeloupe-carnaval-medicament-activite-economique/",
+        "credit": "Kariculture · Reportage",
+        "alt": "Groupe “Double Face”",
+        "type": "Photo"
       }
     ]
   },
@@ -680,5 +728,39 @@
         "type": "Photo"
       }
     ]
+  },
+  "mas-a-wobe": {
+    "cover": {
+      "url": "https://www.kariculture.net/wp-content/uploads/2019/01/Carnaval-Guadeloupe-0-600x381.jpg",
+      "source": "https://www.kariculture.net/carnaval-guadeloupe-prend-vieux-defile/",
+      "credit": "Kariculture · Reportage",
+      "alt": "Groupe \"Mas a Wobè\"",
+      "type": "Photo"
+    },
+    "photos": [
+      {
+        "url": "https://www.kariculture.net/wp-content/uploads/2019/02/Carnaval-de-Guadeloupe-0-600x381.jpg",
+        "source": "https://www.kariculture.net/guadeloupe-carnaval-medicament-activite-economique/",
+        "credit": "Kariculture · Reportage",
+        "alt": "Dans le groupe de carnaval \"Mas a Wobè\", les gens se déguisent comme ils veulent...",
+        "type": "Photo"
+      }
+    ]
+  },
+  "ka-mass-ka": {
+    "cover": {
+      "url": "https://www.kariculture.net/wp-content/uploads/2018/03/Carnaval-de-Mi-Carême-44.jpg",
+      "source": "https://www.kariculture.net/carnaval-mi-careme-tradition-moitie-respectee/",
+      "credit": "Kariculture · Ka Mas Ka",
+      "alt": "Le groupe de carnaval KA MAS KA.",
+      "type": "Photo"
+    }
+  },
+  "sik-a-mas": {
+    "logo": {
+      "url": "https://cdn.helloasso.com/img/logos/croppedimage-b62baf82abe4418caac8b3f251133c33.png?height=140&img_format=webp&quality=80&resize=fill&width=140",
+      "source": "https://www.helloasso.com/associations/sik-a-mas",
+      "credit": "Sik A Mas · HelloAsso"
+    }
   }
 }
