@@ -100,3 +100,7 @@ dialog.vk #close{background:var(--deep);border:none;margin-top:calc(6px + env(sa
 .vk .reportage .vhero:focus{outline:none}
 .vk .group-banner{display:block;width:min(100%,760px);height:auto;margin:18px 0;border-radius:12px}
 .vk .vfeature:hover small{color:#08232d}
+.tiles img[src$="/oualiapa-profil.jpg"]{object-position:50% 1%}
+.tiles img[src$="/samba-profil.jpg"]{object-position:50% 24%}
+.vk .mosaic:has(.tiles>img:is([src$="/oualiapa-profil.jpg"],[src$="/samba-profil.jpg"]):only-child){margin-bottom:30px}
+.vk .tiles:has(>img:is([src$="/oualiapa-profil.jpg"],[src$="/samba-profil.jpg"]):only-child)~.gcredit{right:0;bottom:-26px;max-width:100%}
