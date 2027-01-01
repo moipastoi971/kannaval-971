@@ -1,24 +1,39 @@
 {
- "at": "2027-01-01T16:58:35-04:00",
+ "at": "2027-01-01T17:01:30-04:00",
  "total": 133,
- "ok": 117,
+ "ok": 102,
  "failed": [
+  "M",
   "oGC",
+  "linkRss",
+  "presseRss",
   "g/mas-ka-kle/1",
-  "g/mas-ka-kle/3",
   "g/mas-ka-kle/5",
   "g/moun-ki-moun/1",
-  "g/moun-ki-moun/2",
+  "g/moun-ki-moun/4",
+  "g/samba/1",
   "g/kle-la/1",
+  "g/kongo-karayib/2",
   "g/nasyon-a-neg-mawon/2",
+  "g/vim/2",
+  "g/vim/4",
+  "g/chenn-la/2",
   "g/inite-mas/2",
   "g/sonje-sa/2",
+  "g/mas-2-0/2",
+  "g/nukila/2",
   "g/mangrov-la/2",
+  "g/mas-ay/3",
   "g/yo-min-m/2",
   "g/kontak/3",
-  "g/kontak/4",
   "g/vidim/2",
-  "g/morne-bourg-mass/1"
+  "g/morne-bourg-mass/1",
+  "image/nukila/cover",
+  "image/mas-ay/cover",
+  "image/chenn-la/cover",
+  "image/mas-2-0/cover",
+  "image/vim/cover",
+  "image/kongo-karayib/cover"
  ],
  "hashes": {
   "B": "c072f065a4320b6b6ee267c5c28709855328ed472720c3f0f28a4f06d176db27",
@@ -36,8 +51,8 @@
   "oP": "08158cbd2444f685fd49e7c779389e9f1ad24b70db5f71b7d33a74937ecf065d",
   "oI": "0160999d46d9d4737dd1080970f0494e0d33cbd50d595d464abefc23e0199311",
   "oG": "a04e4a549e9c06d9e9cb47b0836122bc83eee60f14d308b22f535d79b2b32fcb",
-  "btRss": "f43e7500720dbf1e256e57c98143cb80a27e4dd90f37c28640c8b8e0929b457a",
-  "goRss": "692057fcfdcabea7998fc0b9561e555f6f803f0dc152b4cc8d0c737afffdb596",
+  "btRss": "9314293c6d98ad94e3639a39313afa9734308eea4c100c51eafb456867ee4ae5",
+  "goRss": "82e4e0f320c47bc50f9e9548dcf10b7ff6b35bc287ece5ae87e2cf3c54de89b4",
   "saRss": "bd88c3c14fae14d8a8d36f3e9de956bee2ceadb4facfbe33c94cb257135e2868",
   "btArretes": "5ea3193b384698e0a82e0a239ea529f80d1441c89caa9cce56851a07b23c0824",
   "g/mas-ka-kle/2": "2ee53703d162ad0430fc7474c12bc5b7af3aa733b388d942ef7abbc082f9229a",
@@ -68,9 +83,9 @@
   "g/kontak/2": "32e384f9e0f17c484fd605ffb8d8ff499d7bd6f89e7ffe6bad799ec397748907",
   "VOU": "d7f43f7a48621d5be591f37a839faa8443f34d07c226e399036d872c22c18b08",
   "g/voukoum/5": "5ff1068dfecac5020d9e624bc1f246b78abe4927651a98c68c379c74c562dcc0",
-  "g/mas-ka-kle/3": "721a3f65f99801386746f9573127fb2da5db61792b147e4c2d5526425ae191e3",
-  "g/moun-ki-moun/2": "c961f074e80897a33788e290aa216626bd299b5b4e9f3499e94c12fd23251ac1",
-  "g/kontak/4": "a3e572ec75d2412bea1207673dd1a101bcacf7ad405b3fcc4aed5932c8b4d979",
+  "g/mas-ka-kle/3": "87d2bba5563d675d528eba8c9cfcf1e63a74990a0c22ee42f7ce47843185cdd9",
+  "g/moun-ki-moun/2": "ecb9b3e7d85cd069efb7583c7252713abfda1cf87f9522b09cafb80912b2deee",
+  "g/kontak/4": "dc9cf0b7a6bc730e1b830d52a1b6b18ed06eeccd44de5f6fee386a131ebb5c46",
   "image/mangrov-la/logo": "9470e17584ac564a711320e69b776fbabfbe73ccdaac1d38b82aadd996003911",
   "image/inite-mas/logo": "97078370078d979b916e8eae384647b07322e60d3056094730e4a259d8b3d2f8",
   "image/sonje-sa/logo": "d5ade7e9e149fae147274d01c87f609c7a26ebc26fb9fe2047aa850de356d0f7",
@@ -98,10 +113,10 @@
   "image/kle-la/cover": "862f0db23d9a2d6e317d34647cc3ce137c9d078fdf9aa7e86471ae2f16b2b032",
   "image/ti-kanno/logo": "0ee079705d3b5b7bddd009bfec1aed6b4c4268e89c5f9764ef2d526695862390",
   "image/kontak/cover": "24468c82c03ecb0eec17bea3c1e85f3a722d56ed1f6091cf82c8c055e91ca262",
-  "KK": "f0a4f4b08f07217b6c480267a645a60d8e880ed030adc96ee5c53fe1bab004bc",
-  "KK9": "e0690dcbcdcf6e8332da6cc756dba71821e59333e292721860c2a7710a2365ca",
-  "KK16": "88f20cf71238c91e6086a159a364124508d14d0d1570d22e1528681cae10bbdd",
-  "KK23": "78f7a23f9fb6398c65b27f6b0fb247dc77dc567ff7b18c9dae8e7544cf66f132",
+  "KK": "b2c4e0c0b1d3989a8531ed823fc4056516ee1bb0f85a79bbea9a8115a9774cc2",
+  "KK9": "c23281d652cd966aaa3fa66f7311762c261fbb7177d70577610befb6c93771b5",
+  "KK16": "354b0cebaca4a84be95b64336b17e42619de40fa88a13f9fc3d9f24f6ba89639",
+  "KK23": "f52dc98f4a83fd9012d10bf649833b8bce33d524990c75fffcf8c3eb2b290571",
   "linkRss": "ce916489dce290e26c48c559586bc27c95b8062550c38a84576c46c6e1fc8510",
   "cultureRss": "ca9a069f156f27bc43963673160f10a5d1c93fa7e815760e3ab16d98e45ac01e",
   "presseRss": "ce4c2a9c86fcfa0280f0e1be1bb86f39f96efb6823e0c6714fe63b52335fc7db",
@@ -120,10 +135,10 @@
   "g/waka-chire-band/2": "ddb454b6a85eaf0e7f10bc0e6174479b5137fbf48dd9179c2f5fb1c410faf96c",
   "g/matamba/2": "4eee61c52a188a016d2f9cd971cedb1081991211e14e59d3af1a36f80f62713f",
   "g/kasika/3": "a94b6a236fb89fdeb367cab07685a04eba5ff6239dd74dcd2430b219e4a28f6d",
-  "g/pirouli-band/2": "b360077ba91cb291d6ecda1268055c265e45e42d4d774acc23da75689cdda5b8",
+  "g/pirouli-band/2": "693ef9914ab1197f7e10865439dbf778f706118f9cc9d16fb2fb744ad83e562e",
   "g/pikan/2": "bb8e753ecc3ac7fb60fb066bad14613bc257075a9d126048c4ecf5c3eb90a66b",
   "g/volcan/2": "5f73dff735ad9f37247ffcd3919d9d5a4fb225ddf7ea30ded5c5752e3f7736bb",
-  "g/kolektif-mas-kiltirel/1": "305b6527894195f480ba0ac2adb82d77ac13ff1aa6091d3d1b6722b38fef06f9",
+  "g/kolektif-mas-kiltirel/1": "6920bc396370173a269a882dd2096d4c62cde54ec378f0037ede2b1dde4a870a",
   "image/moun-ki-moun/cover": "68288f9764babf78bf0514356bf6820bb0d3bdf18cde0e7eb9c3bcbb0eb45687",
   "image/mas-2-0/cover": "5adfa81d7dcede4e3e3b7900927c2f624fa399d4abd66f8b1cef3ba870b2ddc6",
   "image/vim/cover": "c10fb4f913c7ab3ad55079e54bc75e2e5b7287b13a42e679d2e97d25cfc08385",
@@ -144,18 +159,15 @@
   "vouProgramme": "d749794e7963a8d1b50c7623a6d584309bf05bb52ad1a4b6763a8964bcdbced7"
  },
  "changed": [
-  "M",
   "KK",
   "KK9",
   "KK16",
   "KK23",
   "btRss",
   "goRss",
-  "presseRss",
-  "g/akiyo/1",
-  "g/voukoum/1",
-  "g/ti-kanno/2",
-  "g/kasika/2",
+  "g/mas-ka-kle/3",
+  "g/moun-ki-moun/2",
+  "g/kontak/4",
   "g/pirouli-band/2",
   "g/kolektif-mas-kiltirel/1"
  ],
@@ -190,25 +202,12 @@
    "Déboulé Thème": "https://www.voukoum.com/copie-de-mas-boukliye"
   }
  },
- "press": {
-  "arioka": [
-   {
-    "title": "Gourbeyre : un membre du groupe carnavalesque Arioka décède en pleine répétition - Outre-mer La 1ère",
-    "date": "23/12/2026",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDloamROVVdHWWpxLVhEZ0JESGxkVElkS192UlRXclc4bEhrZE10ZWE4SkRtWU5PNXBnS1NOVm85THh5NDNXNFpqM2MyWWE0ZUNsUlQzWmI4U3ZoQllnWFV2TFhIYkgyNUUzT05PUllvVUh5bVppQ0JoNUx1VTN3NFVXcEt4aHQ1VmRfX1lpYXp2MkR3ODdwMWpHWDdaWEZody1lNzBCNmhlN20zb25fV196WkZaY0c0cXJWVm1mdk5zU2NDUl9DZlhzaw?oc=5"
-   },
-   {
-    "title": "Fabrice Défaut, 40 ans, figure du monde sportif, est décédé lors d’un entraînement du groupe de carnaval Arioka - RCI",
-    "date": "23/12/2026",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORHFCTEdnOEhzTE5nMXVDY29pdHlQQVhDbWNya0NFUHNOM2xBeXRzSFN0RlFwckdoeVR0TVlYY1M3SFJZaHFtS21kWGNpemdrUXM2Y2Q3d2xUQm5rcFJaSjkwZElmMk5jNHVfVFo1Vi1UMFRNN1E0RTVfYXVPS3hXTmFNalRtLVp3OTRmLXU2cjBxeklXZGdOR2RYc1FITGgtM1ZRYXduYTgyS0M2c1JZWHVhR0M0YUF1N1hCQkxQeHY?oc=5"
-   }
-  ]
- },
+ "press": {},
  "extra": [],
  "base": "d1b8da58b5883e449f4431458b99d4e775ee0eb1a3ba5dc49d8bac86a0aed105",
  "times": {},
  "municipal": {
-  "signature": "ac158e022f8b85d55200109a2683ddd2bd934bca6c66f8bb27c2de99608d89bb",
+  "signature": "9e6c29eab14dfcaa21a5c0d3deddab6b2cb1ac22d440d8f5e29535c19643361b",
   "status": "ok",
   "docs": {
    "https://www.villedugosier.fr/IMG/pdf/arrete_no2026-20_daj_1_.pdf": {
@@ -4046,7 +4045,7 @@
    "97106": {
     "name": "Bouillante",
     "city": "bo",
-    "status": "ok",
+    "status": "offline",
     "urls": [
      "https://www.ville-bouillante.fr/ma-mairie/publications/",
      "https://www.ville-bouillante.fr/"
@@ -4238,7 +4237,7 @@
     "city": "97121",
     "status": "offline",
     "urls": [
-     "https://villepointenoire.fr/la-mairie",
+     "https://villepointenoire.fr/arretes-municipaux",
      "https://villepointenoire.fr/"
     ],
     "register": false,
@@ -4389,7 +4388,7 @@
    }
   }
  },
- "pdfUpdated": "2027-01-01T16:58:35-04:00",
+ "pdfUpdated": "2027-01-01T17:01:30-04:00",
  "groups": {
   "mas-ka-kle": {
    "events": [
@@ -4400,9 +4399,14 @@
     "0117ab0"
    ],
    "total": 6,
-   "ok": 3,
+   "ok": 4,
    "direct": 3,
-   "changed": []
+   "changed": [
+    {
+     "title": "Facebook",
+     "url": "https://www.facebook.com/p/Mas-Ka-Kl%C3%A9-Ofisy%C3%A8l-100063127576007/"
+    }
+   ]
   },
   "moun-ki-moun": {
    "events": [
@@ -4411,7 +4415,12 @@
    "total": 5,
    "ok": 3,
    "direct": 2,
-   "changed": []
+   "changed": [
+    {
+     "title": "Facebook",
+     "url": "https://www.facebook.com/mounkimoun971/"
+    }
+   ]
   },
   "k-mawon": {
    "events": [
@@ -4419,14 +4428,9 @@
     "0123bt0"
    ],
    "total": 9,
-   "ok": 8,
+   "ok": 7,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "yon-de-mas": {
    "events": [
@@ -4452,7 +4456,7 @@
     "0109gb0"
    ],
    "total": 2,
-   "ok": 2,
+   "ok": 1,
    "direct": 0,
    "changed": []
   },
@@ -4490,26 +4494,16 @@
     "0206pb0"
    ],
    "total": 3,
-   "ok": 3,
+   "ok": 2,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Carnaval au jardin",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "akiyo": {
    "events": [],
    "total": 4,
    "ok": 4,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/fr/artist/akiyo/129144336"
-    }
-   ]
+   "changed": []
   },
   "voukoum": {
    "events": [
@@ -4535,12 +4529,7 @@
    "total": 6,
    "ok": 6,
    "direct": 2,
-   "changed": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/fr/artist/voukoum-mouvman-kiltir%C3%A8l-gwadloup/1796315613"
-    }
-   ]
+   "changed": []
   },
   "kle-la": {
    "events": [],
@@ -4554,14 +4543,9 @@
     "0206xx0"
    ],
    "total": 5,
-   "ok": 5,
+   "ok": 3,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Mas Maten",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "mas-an-nou": {
    "events": [],
@@ -4594,7 +4578,7 @@
   "vim": {
    "events": [],
    "total": 5,
-   "ok": 5,
+   "ok": 3,
    "direct": 0,
    "changed": []
   },
@@ -4603,7 +4587,7 @@
     "0130gochenn"
    ],
    "total": 4,
-   "ok": 4,
+   "ok": 3,
    "direct": 0,
    "changed": [
     {
@@ -4650,7 +4634,7 @@
   "mas-2-0": {
    "events": [],
    "total": 3,
-   "ok": 3,
+   "ok": 2,
    "direct": 0,
    "changed": []
   },
@@ -4671,7 +4655,7 @@
   "nukila": {
    "events": [],
    "total": 5,
-   "ok": 5,
+   "ok": 4,
    "direct": 0,
    "changed": []
   },
@@ -4685,7 +4669,7 @@
   "mas-ay": {
    "events": [],
    "total": 4,
-   "ok": 4,
+   "ok": 3,
    "direct": 0,
    "changed": []
   },
@@ -4694,12 +4678,7 @@
    "total": 3,
    "ok": 3,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Repère documentaire",
-     "url": "https://www.villedugosier.fr/vivre-au-gosier/vie-associative-et-des-quartiers/actualites-associatives/article/ti-kanno-ni-on-nouvo-bik-l-association-ti-kanno-a-un-nouveau-local"
-    }
-   ]
+   "changed": []
   },
   "yo-min-m": {
    "events": [],
@@ -4776,14 +4755,9 @@
     "0103bt0"
    ],
    "total": 7,
-   "ok": 6,
+   "ok": 5,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "avan-van": {
    "events": [
@@ -4799,28 +4773,18 @@
     "0103bt0"
    ],
    "total": 7,
-   "ok": 6,
+   "ok": 5,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "waka": {
    "events": [
     "0103bt0"
    ],
    "total": 8,
-   "ok": 7,
+   "ok": 6,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "double-face": {
    "events": [],
@@ -4849,14 +4813,9 @@
     "0103bt0"
    ],
    "total": 8,
-   "ok": 7,
+   "ok": 6,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "van-leve-super-star": {
    "events": [],
@@ -4884,12 +4843,7 @@
    "total": 4,
    "ok": 4,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Apple Music",
-     "url": "https://music.apple.com/fr/artist/kasika/313938638"
-    }
-   ]
+   "changed": []
   },
   "senna-all-star": {
    "events": [],
@@ -4901,23 +4855,23 @@
   "kontak": {
    "events": [],
    "total": 5,
-   "ok": 3,
+   "ok": 4,
    "direct": 2,
-   "changed": []
+   "changed": [
+    {
+     "title": "Facebook",
+     "url": "https://www.facebook.com/GuadeloupeKontak/"
+    }
+   ]
   },
   "karmelo": {
    "events": [
     "0103bt0"
    ],
    "total": 7,
-   "ok": 6,
+   "ok": 5,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "kiss": {
    "events": [],
@@ -5050,14 +5004,9 @@
     "0103bt0"
    ],
    "total": 7,
-   "ok": 6,
+   "ok": 5,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "excellence": {
    "events": [
@@ -5080,28 +5029,18 @@
     "0103bt0"
    ],
    "total": 7,
-   "ok": 6,
+   "ok": 5,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "pikan": {
    "events": [
     "0103bt0"
    ],
    "total": 8,
-   "ok": 7,
+   "ok": 6,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "foud-la": {
    "events": [],
@@ -5122,14 +5061,9 @@
     "0103bt0"
    ],
    "total": 8,
-   "ok": 7,
+   "ok": 6,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "explosion-des-saintes": {
    "events": [],
@@ -5209,16 +5143,12 @@
     "0306xx0"
    ],
    "total": 3,
-   "ok": 3,
+   "ok": 2,
    "direct": 1,
    "changed": [
     {
      "title": "Repère documentaire",
      "url": "https://www.kariculture.net/kolektif-mas-kiltirel-presente-larel-an-nou/"
-    },
-    {
-     "title": "Déboulés du dimanche soir",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
     }
    ]
   },
@@ -5282,56 +5212,36 @@
     "0103bt0"
    ],
    "total": 5,
-   "ok": 4,
+   "ok": 3,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "goube-ni-mass": {
    "events": [
     "0103bt0"
    ],
    "total": 6,
-   "ok": 5,
+   "ok": 4,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "ginger-mass": {
    "events": [
     "0103bt0"
    ],
    "total": 6,
-   "ok": 5,
+   "ok": 4,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   },
   "tropik-vibes": {
    "events": [
     "0103bt0"
    ],
    "total": 6,
-   "ok": 5,
+   "ok": 4,
    "direct": 0,
-   "changed": [
-    {
-     "title": "Parade d’ouverture",
-     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    }
-   ]
+   "changed": []
   }
  }
 }
