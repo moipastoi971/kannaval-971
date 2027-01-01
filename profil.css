@@ -1,0 +1,190 @@
+body:has(dialog.profile[open]) { overflow:hidden }
+dialog.profile {
+  margin:0;
+  padding:0;
+  max-width:100%;
+  width:100%;
+  height:100dvh;
+  max-height:100dvh;
+  border-radius:0;
+  overscroll-behavior:contain;
+  --gutter:max(18px, (100% - 1080px)/2);
+  --nav:calc(58px + env(safe-area-inset-top,0px));
+}
+dialog.profile[open] {
+  display:grid;
+  grid-template-columns:minmax(0, 1fr);
+  grid-template-rows:max-content;
+}
+dialog.profile #close {
+  grid-area:1/1;
+  justify-self:end;
+  align-self:start;
+  z-index:6;
+  margin:calc(7px + env(safe-area-inset-top,0px)) max(12px, var(--gutter)) 0 0;
+  top:calc(7px + env(safe-area-inset-top,0px));
+  width:44px;
+  height:44px;
+}
+.profile article {grid-area:1/1;min-width:0}
+.profile .pf-top {
+  position:sticky;
+  z-index:5;
+  top:0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  height:var(--nav);
+  padding:env(safe-area-inset-top,0px) calc(var(--gutter) + 52px) 0 var(--gutter);
+  background:#fff9ed;
+}
+.profile .pf-top button, .profile .pf-tabs button {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  background:transparent;
+  margin:0;
+  padding:0 10px;
+  gap:7px;
+}
+.profile .pf-top span {font:25px/1 Arial}
+.profile #allgroups {padding-left:0}
+.profile #copygroup {font-size:13px;border:1px solid #d5c9b8;border-radius:26px;padding:0 16px}
+.pf-tone-0 {--ground:#39215a;--pulse:#f54b78;--flare:#ffc83d}
+.pf-tone-1 {--ground:#052e35;--pulse:#04b893;--flare:#fcb736}
+.pf-tone-2 {--ground:#551336;--pulse:#fa663a;--flare:#ffde71}
+.pf-tone-3 {--ground:#182252;--pulse:#6563ed;--flare:#58e2ec}
+.pf-tone-4 {--ground:#451638;--pulse:#df2250;--flare:#ffae37}
+.pf-tone-5 {--ground:#142f49;--pulse:#00889a;--flare:#fcca3b}
+.pf-hero {
+  isolation:isolate;
+  position:relative;
+  display:flex;
+  align-items:flex-end;
+  min-height:clamp(210px,30vh,355px);
+  overflow:hidden;
+  color:#fff;
+  background:var(--ground);
+  padding:32px var(--gutter);
+}
+.pf-hero::before, .pf-hero::after {
+  content:"";
+  position:absolute;
+  pointer-events:none;
+  z-index:-4;
+}
+.pf-hero::before {
+  width:clamp(400px,65vw,1120px);
+  aspect-ratio:1;
+  top:45%;
+  left:75%;
+  transform:translate(-50%,-50%) rotate(var(--spin));
+  border-radius:50%;
+  background:radial-gradient(circle,var(--flare) 0 13%,var(--ground) 13.2% 16%,transparent 16.3%),
+    repeating-conic-gradient(var(--pulse) 0 calc(var(--step) * .46),var(--ground) calc(var(--step) * .46) var(--step));
+  mask-image:radial-gradient(circle,#000 0 31%,transparent 31.3% 33%,#000 33.3% 37%,transparent 37.2% 39%,#000 39.3%);
+}
+.pf-hero::after {
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(90deg,rgba(13,5,31,.74),rgba(17,7,30,.28) 55%,transparent 85%),
+             linear-gradient(0deg,rgba(19,5,33,.72),transparent 82%);
+}
+.pf-cover {
+  position:absolute;
+  z-index:-2;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:50% 40%;
+  inset:0;
+}
+.pf-cover:not([src]),.pf-cover[src=""] {display:none}
+.pf-title {max-width:100%;text-shadow:0 1px 5px #13072459}
+.pf-title p {font:bold 12px/1.5 Arial;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 6px}
+#pf-name {font:clamp(60px,8vw,130px)/.98 B,Arial,sans-serif;letter-spacing:-.025em;margin:0;text-wrap:balance;overflow-wrap:anywhere}
+#pf-name:focus {outline:none}
+.pf-tabs {
+  display:flex;
+  align-items:center;
+  overflow-x:auto;
+  padding:0 var(--gutter);
+  gap:14px;
+  border-bottom:1px solid #ded2c2;
+  background:white;
+}
+.profile .pf-tabs button {
+  flex:none;
+  padding:0 2px;
+  font-size:14px;
+  min-height:51px;
+  border-radius:0;
+  border-bottom:3px solid transparent;
+}
+.profile .pf-tabs button:first-child {color:var(--pink)}
+.profile .pf-tabs button:hover {border-color:var(--pink)}
+.pf-content {
+  display:grid;
+  grid-template-columns:minmax(0, 38fr) minmax(0, 62fr);
+  grid-template-areas:'bio feed' 'details feed' '. feed';
+  grid-template-rows:auto auto 1fr;
+  gap:24px 44px;
+  padding:24px var(--gutter) calc(56px + env(safe-area-inset-bottom,0px));
+  align-items:start;
+}
+.pf-about {grid-area:bio;font-size:16px;line-height:1.58}
+.pf-about p {margin:0 0 12px}
+.pf-details {grid-area:details}
+.profile [id^="pf-"] {scroll-margin-top:calc(var(--nav) + 12px)}
+.profile .pf-content h3 {font:28px/1.05 B;margin:0 0 12px;padding:0;border:none;text-transform:none}
+.profile .pf-content a, .profile button.pf-date {min-height:44px;max-width:100%}
+.profile .pf-content a:hover {background:#f9deb4}
+.pf-details>div+div {border-top:1px solid #ded2c2;padding-top:22px;margin-top:22px}
+#pf-feed {grid-area:feed;background:white;padding:22px;border:1px solid #eadfd1;border-radius:18px;min-width:0}
+#pf-feed .social {height:auto}
+#group-wall {min-width:0}
+#group-wall img {max-width:100%}
+#group-wall textarea, #group-wall input {font-size:16px}
+.profile button.pf-date {
+  display:block;
+  margin:8px 0;
+  position:relative;
+  text-align:left;
+  padding:14px 28px 14px 16px;
+  border:1px solid #e8dccb;
+  background:white;
+  border-radius:14px;
+  font:14px/1.45 Arial;
+  width:100%;
+}
+.profile button.pf-date:hover {border-color:var(--pink)}
+.pf-date span {display:block;font:bold 13px/1.4 Arial;color:#941242}
+.pf-date strong {display:block;font:23px/1.1 B;margin:5px 0}
+.pf-date::after {content:'›';position:absolute;top:calc(50% - 14px);right:12px;font:24px/1 Arial}
+.pf-details summary {cursor:pointer;font-weight:bold;padding:10px 0}
+#pf-songs ul {list-style:none;padding:0;margin:0 0 10px}
+#pf-songs li {display:flex;align-items:center;gap:12px;padding:8px 0}
+#pf-songs li::before {content:'♫';color:var(--pink);font-size:21px}
+.profile :is(button,a,summary):focus-visible {outline:3px solid #bd1454;outline-offset:1px}
+@media (max-width:780px) {
+  dialog.profile {--gutter:16px}
+  .pf-hero {min-height:188px;padding-block:22px}
+  .pf-hero::before {left:82%;top:38%;width:380px}
+  .pf-title p {font-size:11px;letter-spacing:1.2px}
+  #pf-name {font-size:clamp(47px,13.7vw,72px)}
+  .pf-tabs {gap:14px}
+  .profile .pf-tabs button {font-size:13px;min-height:48px}
+  .pf-content {display:flex;flex-direction:column;gap:18px;align-items:stretch;padding-top:16px}
+  #pf-feed {padding:16px}
+  .pf-about {font-size:15px;line-height:1.45}
+  .pf-about p {margin-bottom:8px}
+  .pf-about a {font-size:13px;padding:11px 10px;line-height:1.55}
+  .profile .pf-content h3 {font-size:26px}
+}
+@media (max-width:360px) {
+  dialog.profile {--gutter:12px}
+  .profile #copygroup {padding:0 10px}
+  .pf-tabs {gap:9px}
+  .profile .pf-tabs button {font-size:12px}
+}

@@ -54,7 +54,7 @@ function render(){
 function reset(){q.value=city.value=kind.value=day.value='';when.value='next';render()}
 const link=(url,txt)=>'<a target="_blank" rel="noopener noreferrer" href="'+safe(url)+'">'+safe(txt)+' ↗</a>';
 const source=k=>link(data.sources[k],data.orgs[k.slice(1)]||({VOU:'Voukoum · Programme 2027',M:'Mediatac',A:'Arrêté municipal',T:'Ti Guadeloupe',R:'RCI',B:'RCI'}[k]||'Îles de Guadeloupe'));
-function openEvent(e){
+function openEvent(e){leaveProfile();
  history.replaceState(null,'','#'+e.id);
  const name=data.towns[e.city][0];
  panel.innerHTML='<span class="label">'+safe(e.status||e.type)+'</span><h2>'+safe(e.title)+'</h2><b>'+fmt(e.date)+(e.end?' au '+fmt(e.end):'')+' · '+safe(e.time||'Horaire à préciser')+'</b><p>'+safe(name)+'<br>'+safe(e.place||'Lieu précis à confirmer')+'</p>'+(e.theme?'<p>Thème · <b>'+safe(e.theme)+'</b></p>':'')+(e.org?'<p>Groupe ou programme · '+safe(e.org)+'</p>':'')+(e.note?'<p>'+safe(e.note)+'</p>':'')+(e.path?'<button id="route">Voir le tracé</button><ol>'+e.steps.map(s=>'<li>'+safe(s)+'</li>').join('')+'</ol>':['Parade','Déboulé'].includes(e.type)?'<p>Parcours détaillé à confirmer.</p>':'')+(e.place?link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.place+', '+name+', Guadeloupe'),'Rechercher le lieu'):'')+'<button id="share">Partager</button><h3>Sources</h3>'+e.refs.map(source).join('');
@@ -64,7 +64,7 @@ function openEvent(e){
  $('#share').onclick=async()=>{try{if(navigator.share)await navigator.share({title:e.title,url:location.href});else{await navigator.clipboard.writeText(location.href);$('#share').textContent='Lien copié'}}catch(err){if(err.name!=='AbortError')window.prompt('Lien à copier',location.href)}};
  dlg.showModal();dlg.scrollTop=0
 }
-$('#close').onclick=()=>dlg.close();dlg.onclose=()=>history.replaceState(null,'',location.pathname+location.search);
+$('#close').onclick=()=>dlg.close();dlg.onclose=()=>{leaveProfile();history.replaceState(null,'',location.pathname+location.search);panel.replaceChildren()};
 $('#info').onclick=()=>{
  panel.innerHTML=watchInfo()+'<h2>Veille carnaval</h2><p>Guide indépendant et évolutif. Heures de Guadeloupe (UTC−4). Les annonces peuvent changer. Vérifiez la source avant de partir.</p><p>Veille programmée toutes les 4 h. Le relevé affiché indique la dernière édition disponible. Les annonces privées ou non publiées peuvent manquer.</p><h3>Programmes suivis</h3>'+Object.keys(data.orgs).map(k=>source('o'+k)).join('')+'<h3>Autres sources</h3>'+['M','A','B','R','W','E','K','L'].map(source).join('')+'<p>Les chiffres sur la carte regroupent les sorties par commune. Les tracés sont des reconstitutions indicatives. Les arrêtés municipaux font foi.</p><small>Fond et géométrie © contributeurs OpenStreetMap, ODbL. La carte charge des tuiles depuis OpenStreetMap. Centres indicatifs des communes complémentaires issus de geo.api.gouv.fr. Aucune géolocalisation demandée.</small>';
  dlg.showModal();dlg.scrollTop=0
@@ -91,4 +91,3 @@ base();Promise.all([refresh(),fetch('groupes.json').then(r=>r.json()).then(g=>{g
  $('#reset').onclick=reset;
  setInterval(()=>{if(!dlg.open)refresh().catch(()=>$('#stamp').textContent='Actualisation indisponible')},120000)
 }).catch(()=>{items.innerHTML='<p>Agenda inaccessible. Vérifiez la connexion.</p><button onclick="location.reload()">Réessayer</button>'});
-
