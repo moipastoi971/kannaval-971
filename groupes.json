@@ -156,10 +156,13 @@
     "links": {
       "Programme de Marie-Galante": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
       "Carnaval de Marie-Galante": "https://fr.wikipedia.org/wiki/Carnaval_de_Marie-Galante",
-      "Agenda de l’île": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/"
+      "Agenda de l’île": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
+      "Facebook": "https://www.facebook.com/explosionmg/"
     },
     "songs": [],
-    "aliases": [],
+    "aliases": [
+      "MG Explosion"
+    ],
     "category": "Groupe",
     "palette": {
       "bg": "#120b19",
@@ -1444,7 +1447,8 @@
     "description": "Lyannaj appartient aux formations à caisses claires du carnaval aux Abymes. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Facebook": "https://www.facebook.com/284240746089/"
     },
     "songs": [],
     "aliases": [],

@@ -102,5 +102,7 @@ dialog.vk #close{background:var(--deep);border:none;margin-top:calc(6px + env(sa
 .vk .vfeature:hover small{color:#08232d}
 .tiles img[src$="/oualiapa-profil.jpg"]{object-position:50% 1%}
 .tiles img[src$="/samba-profil.jpg"]{object-position:50% 24%}
-.vk .mosaic:has(.tiles>img:is([src$="/oualiapa-profil.jpg"],[src$="/samba-profil.jpg"]):only-child){margin-bottom:30px}
-.vk .tiles:has(>img:is([src$="/oualiapa-profil.jpg"],[src$="/samba-profil.jpg"]):only-child)~.gcredit{right:0;bottom:-26px;max-width:100%}
+.vk .mosaic:has(.tiles>img:is([src$="/oualiapa-profil.jpg"],[src$="/samba-profil.jpg"],[src$="/explosion-mg-profil.jpg"]):only-child){margin-bottom:30px}
+.vk .tiles:has(>img:is([src$="/oualiapa-profil.jpg"],[src$="/samba-profil.jpg"],[src$="/explosion-mg-profil.jpg"]):only-child)~.gcredit{right:0;bottom:-26px;max-width:100%}
+.vk .mosaic:has(.tiles>img[src$="/explosion-mg-profil.jpg"]:only-child){height:auto;aspect-ratio:1;align-self:start;width:100%;min-height:0}
+.vk .tiles img[src$="/explosion-mg-profil.jpg"]{object-fit:contain}

@@ -1178,6 +1178,12 @@
       "url": "https://cdn.helloasso.com/img/logos/cropped-image-3eb870ca230f41c78cc9c3e1b23caadf.png",
       "source": "https://www.helloasso.com/associations/mouvman-kiltirel-kalite/adhesions/adhesion-kal-te",
       "credit": "Mouvman Kiltirèl Kalité · HelloAsso"
+    },
+    "cover": {
+      "url": "https://cdn.helloasso.com/img/photos/adhesions/cropped-image-4602c25fddb24206a291848eaf0ad87c.png?img_format=webp&quality=80&width=900",
+      "source": "https://www.helloasso.com/associations/mouvman-kiltirel-kalite/adhesions/adhesion-kal-te",
+      "credit": "Bannière d’adhésion · Mouvman Kiltirèl Kalité",
+      "type": "Bannière"
     }
   },
   "tout-generation-mass": {
@@ -1185,6 +1191,15 @@
       "url": "images/tgm-profil.jpg",
       "source": "https://www.facebook.com/toutesgenerationsmass/",
       "credit": "Image de profil · Tgm Moule · Toutes Générations Mass"
+    }
+  },
+  "explosion": {
+    "cover": {
+      "url": "images/explosion-mg-profil.jpg",
+      "source": "https://www.facebook.com/explosionmg/",
+      "credit": "Photo de profil · MG Explosion",
+      "type": "Photo",
+      "alt": "MG Explosion · Défilé de nuit"
     }
   }
 }
