@@ -59,7 +59,7 @@ function profilePage(g,pick,live=false){
   let index=0;
   function showImage(i,tries=0){
    const item=slides[i];index=i;
-   img.onerror=()=>{if(tries+1<slides.length)showImage((i+1)%slides.length,tries+1);else{img.hidden=true;$('.gcredit').textContent='Photo indisponible'}};
+   img.onerror=()=>{if(!img.isConnected)return;if(tries+1<slides.length)showImage((i+1)%slides.length,tries+1);else{img.hidden=true;$('.gcredit').textContent='Photo indisponible'}};
    img.hidden=false;img.classList.toggle('banner',item.type==='Bannière');img.alt=item.alt||((item.type||'Photo')+' · '+g.name);
    img.src=item.url;$('.gcredit').innerHTML=link(item.source,item.credit);
    if($('.gnum'))$('.gnum').textContent=(i+1)+' / '+slides.length;

@@ -76,6 +76,7 @@ function renderVoukoum(g,pick,live=false){
  const displaySlide=(index,tries=0)=>{
   slide=index;
   photo.onerror=()=>{
+   if(!photo.isConnected)return;
    if(tries+1<slides.length)displaySlide((index+1)%slides.length,tries+1);
    else{photo.hidden=true;$('.vgallery span').textContent='Photos indisponibles'}
   };
