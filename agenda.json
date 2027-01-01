@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:43:41-04:00",
+ "updated": "2027-01-01T12:14:45-04:00",
  "sources": {
   "B": "https://rci.fm/guadeloupe/infos/Culture/Carnaval-2027-benediction-des-carnavaliers-et-parade-de-17-groupes-lancent-la-saison",
   "R": "https://rci.fm/guadeloupe/infos/Culture/Carnaval-2027-en-Guadeloupe-coup-denvoi-ce-dimanche-Pointe-Pitre-pour-une-edition",
@@ -15,7 +15,8 @@
   "oC": "https://www.lesilesdeguadeloupe.com/fete-manifestation/programme-carnaval-2027-la-guadeloupe-en-fete/",
   "oP": "https://www.lesilesdeguadeloupe.com/fete-manifestation/gwoup-a-po-kalandriye-mas-2027/",
   "oI": "https://www.lesilesdeguadeloupe.com/fete-manifestation/programme-saison-carnavalesque-2027/",
-  "oG": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/"
+  "oG": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
+  "VOU": "https://www.voukoum.com/_files/ugd/f2e19d_2957baf7e0e74dfcaea2c46f3045d4f3.pdf"
  },
  "orgs": {
   "F": "FGC",
@@ -265,6 +266,21 @@
    "note": ""
   },
   {
+   "id": "vou0102",
+   "date": "2027-01-02",
+   "time": "20h",
+   "city": "bt",
+   "type": "Tradition",
+   "title": "Libation et purification des tambours",
+   "place": "Lakou Voukoum",
+   "org": "Voukoum",
+   "theme": "Hommage aux ancêtres",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Répétition Mizik Dérénal."
+  },
+  {
    "id": "0103pp0",
    "date": "2027-01-03",
    "time": "14h ?",
@@ -299,6 +315,21 @@
     "oC"
    ],
    "note": "17 groupes annoncés."
+  },
+  {
+   "id": "vou0103",
+   "date": "2027-01-03",
+   "time": "17h",
+   "city": "bt",
+   "type": "Déboulé",
+   "title": "Konvwa Laréprésyon-Képi-Wouj",
+   "place": "Lakou Voukoum",
+   "org": "Voukoum",
+   "theme": "Mémoire de mars et mai 1967",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement dès 16 h."
   },
   {
    "id": "0103pp2",
@@ -379,6 +410,21 @@
    "note": ""
   },
   {
+   "id": "vou0109",
+   "date": "2027-01-09",
+   "time": "19h",
+   "city": "bt",
+   "type": "Animation",
+   "title": "Dékatman-Mas 2027",
+   "place": "Distillerie Bologne",
+   "org": "Voukoum",
+   "theme": "Mas traditionnels",
+   "refs": [
+    "VOU"
+   ],
+   "note": ""
+  },
+  {
    "id": "0109bt0",
    "date": "2027-01-09",
    "time": "",
@@ -409,6 +455,21 @@
     "oC"
    ],
    "note": ""
+  },
+  {
+   "id": "vou0110",
+   "date": "2027-01-10",
+   "time": "15h",
+   "city": "bt",
+   "type": "Déboulé",
+   "title": "Mas-a-Kongo",
+   "place": "Lakou Voukoum",
+   "org": "Voukoum",
+   "theme": "Guy Pommier",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement dès 14 h."
   },
   {
    "id": "0110sa0",
@@ -876,6 +937,21 @@
    "note": ""
   },
   {
+   "id": "vou0115",
+   "date": "2027-01-15",
+   "time": "20h",
+   "city": "bt",
+   "type": "Déboulé",
+   "title": "La nuit des Mofwazé",
+   "place": "Lakou Voukoum",
+   "org": "Voukoum",
+   "theme": "Mas-a-Zonbi et Mas-a-Lanmò",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement à 18 h 30. Basse-Terre, Baillif, retour à Basse-Terre."
+  },
+  {
    "id": "0115ab0",
    "date": "2027-01-15",
    "time": "",
@@ -986,6 +1062,21 @@
    "note": ""
   },
   {
+   "id": "vou0117",
+   "date": "2027-01-17",
+   "time": "15h",
+   "city": "bt",
+   "type": "Déboulé",
+   "title": "Mas-a-Té-é-Féyaj-Gwadloup",
+   "place": "Lakou Voukoum",
+   "org": "Voukoum",
+   "theme": "Terre et feuillages",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement dès 14 h."
+  },
+  {
    "id": "0117cm0",
    "date": "2027-01-17",
    "time": "16h",
@@ -1047,6 +1138,21 @@
    "note": ""
   },
   {
+   "id": "vou0122",
+   "date": "2027-01-22",
+   "time": "20h",
+   "city": "bt",
+   "type": "Déboulé",
+   "title": "Mas-a-Man-Ibè",
+   "place": "Lakou Voukoum",
+   "org": "Voukoum",
+   "theme": "Mas-a-Man-Ibè",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement à 18 h 30."
+  },
+  {
    "id": "0122ab0",
    "date": "2027-01-22",
    "time": "",
@@ -1105,6 +1211,21 @@
    "refs": [
     "M",
     "oC"
+   ],
+   "note": ""
+  },
+  {
+   "id": "vou0123",
+   "date": "2027-01-23",
+   "time": "19h30",
+   "city": "bt",
+   "type": "Animation",
+   "title": "Banm · 22e édition",
+   "place": "Badibou, Bas-du-Bourg",
+   "org": "Voukoum",
+   "theme": "",
+   "refs": [
+    "VOU"
    ],
    "note": ""
   },
@@ -1171,6 +1292,21 @@
    "note": ""
   },
   {
+   "id": "vou0124",
+   "date": "2027-01-24",
+   "time": "15h",
+   "city": "bt",
+   "type": "Déboulé",
+   "title": "Mas-a-Woukou",
+   "place": "Lakou Voukoum",
+   "org": "Voukoum",
+   "theme": "Roucou",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement dès 14 h à confirmer."
+  },
+  {
    "id": "0124sl0",
    "date": "2027-01-24",
    "time": "16h",
@@ -1215,6 +1351,21 @@
     "oF"
    ],
    "note": ""
+  },
+  {
+   "id": "vou0129",
+   "date": "2027-01-29",
+   "time": "20h",
+   "city": "sc",
+   "type": "Déboulé",
+   "title": "Konvwa Voukoum-an-Tchou-a-Yo",
+   "place": "Mairie de Saint-Claude",
+   "org": "Voukoum",
+   "theme": "Heureux et fiers d’être Voukoum",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement dès 19 h. Direction Basse-Terre."
   },
   {
    "id": "0130gb0",
@@ -1341,6 +1492,21 @@
    "note": ""
   },
   {
+   "id": "vou0131",
+   "date": "2027-01-31",
+   "time": "16h",
+   "city": "bt",
+   "type": "Déboulé",
+   "title": "Mas-a-Banblèt et Mas-a-Rannyon",
+   "place": "Rues de Basse-Terre",
+   "org": "Voukoum",
+   "theme": "Banblèt et Rannyon",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement dès midi."
+  },
+  {
    "id": "0131pp0",
    "date": "2027-01-31",
    "time": "18h–19h env.",
@@ -1355,6 +1521,21 @@
     "oP"
    ],
    "note": "Départs variables selon les groupes."
+  },
+  {
+   "id": "vou0205",
+   "date": "2027-02-05",
+   "time": "20h",
+   "city": "97109",
+   "type": "Déboulé",
+   "title": "Konvwa An-Tan-Révolisyon",
+   "place": "",
+   "org": "Voukoum",
+   "theme": "An-Tan-Révolisyon",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement dès 19 h à Gourbeyre. Direction Basse-Terre."
   },
   {
    "id": "0205pp0",
@@ -1603,6 +1784,21 @@
    "note": ""
   },
   {
+   "id": "vou0208",
+   "date": "2027-02-08",
+   "time": "19h30",
+   "city": "bt",
+   "type": "Déboulé",
+   "title": "Une nuit spirituelle",
+   "place": "Rues de Basse-Terre",
+   "org": "Voukoum",
+   "theme": "Mas-a-Lous, Mas-Boukliyé et Lèspri-Virjilan",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement dès 18 h."
+  },
+  {
    "id": "0208pp0",
    "date": "2027-02-08",
    "time": "",
@@ -1631,6 +1827,21 @@
     "oG"
    ],
    "note": ""
+  },
+  {
+   "id": "vou0209",
+   "date": "2027-02-09",
+   "time": "08h30",
+   "city": "97109",
+   "type": "Déboulé",
+   "title": "Vyé-Nèg-a-Mas",
+   "place": "Plage de Rivière-Sens, Point Bleu",
+   "org": "Voukoum",
+   "theme": "Vyé-Nèg-a-Mas",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement dès 7 h. Direction Basse-Terre."
   },
   {
    "id": "0209bt0",
@@ -1711,6 +1922,21 @@
    "note": ""
   },
   {
+   "id": "vou0210",
+   "date": "2027-02-10",
+   "time": "17h",
+   "city": "bt",
+   "type": "Déboulé",
+   "title": "Vidé Lantèwman Vaval",
+   "place": "Espace Kiltirèl Voukoum, Bas-du-Bourg",
+   "org": "Voukoum",
+   "theme": "Noir et blanc",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement dès 16 h."
+  },
+  {
    "id": "0210gb0",
    "date": "2027-02-10",
    "time": "18h",
@@ -1788,6 +2014,36 @@
    "note": ""
   },
   {
+   "id": "vou0219",
+   "date": "2027-02-19",
+   "time": "16h",
+   "city": "bt",
+   "type": "Tradition",
+   "title": "Nou ka sonjé Aksidan",
+   "place": "",
+   "org": "Voukoum",
+   "theme": "Hommage à Aksidan",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Konvwa vers le cimetière puis rencontre à 17 h 30 au local de Voukoum."
+  },
+  {
+   "id": "vou0303",
+   "date": "2027-03-03",
+   "time": "20h",
+   "city": "bt",
+   "type": "Animation",
+   "title": "Swaré Moun a Voukoum",
+   "place": "Lakou Voukoum",
+   "org": "Voukoum",
+   "theme": "Retour sur le carnaval 2027",
+   "refs": [
+    "VOU"
+   ],
+   "note": ""
+  },
+  {
    "id": "0303ab0",
    "date": "2027-03-03",
    "time": "",
@@ -1848,6 +2104,21 @@
     "oG"
    ],
    "note": ""
+  },
+  {
+   "id": "vou0304",
+   "date": "2027-03-04",
+   "time": "17h",
+   "city": "bt",
+   "type": "Déboulé",
+   "title": "Konvwa Laréprésyon-Képi-Wouj",
+   "place": "Lakou Voukoum",
+   "org": "Voukoum",
+   "theme": "Mémoire de mars et mai 1967",
+   "refs": [
+    "VOU"
+   ],
+   "note": "Rassemblement à 16 h pour la Mi-Carême."
   },
   {
    "id": "0304pp0",

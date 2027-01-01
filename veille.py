@@ -52,6 +52,12 @@ for g in groups:
 def inspect(pair):
  k,u=pair
  try:
+  if k=='VOU':
+   r=requests.head(u,timeout=12,allow_redirects=True)
+   r.raise_for_status()
+   tag=r.headers.get('etag') or r.headers.get('last-modified')
+   if not tag:raise ValueError()
+   return k,(digest(tag.encode()),b'',None)
   raw=get(u)
   if raw.startswith(b'%PDF'):return k,(digest(raw),raw,None)
   if k.endswith('Rss'):

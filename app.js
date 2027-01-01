@@ -53,7 +53,7 @@ function render(){
 }
 function reset(){q.value=city.value=kind.value=day.value='';when.value='next';render()}
 const link=(url,txt)=>'<a target="_blank" rel="noopener noreferrer" href="'+safe(url)+'">'+safe(txt)+' ↗</a>';
-const source=k=>link(data.sources[k],data.orgs[k.slice(1)]||({M:'Mediatac',A:'Arrêté municipal',T:'Ti Guadeloupe',R:'RCI',B:'RCI'}[k]||'Îles de Guadeloupe'));
+const source=k=>link(data.sources[k],data.orgs[k.slice(1)]||({VOU:'Voukoum · Programme 2027',M:'Mediatac',A:'Arrêté municipal',T:'Ti Guadeloupe',R:'RCI',B:'RCI'}[k]||'Îles de Guadeloupe'));
 function openEvent(e){
  history.replaceState(null,'','#'+e.id);
  const name=data.towns[e.city][0];
