@@ -1,27 +1,58 @@
 'use strict';
 let groupMap,groupLife,groupReturn;
-// Tons relevés sur les emblèmes, éclaircis pour la lecture sur fond sombre.
-const emblemes={
- 'chenn-la':['cf2820','ff8975','d2b355'],'mas-ka-kle':['aa1d21','ffdf54','e8c63c'],
- 'moun-ki-moun':['0d8141','f6e45a','ce3842'],'mangrov-la':['43822e','e2ef60','209fc1'],
- 'inite-mas':['b53909','ffbd21','f71001'],'waka-chire-band':['562e64','ff9cce','a62e68'],
- 'kontak':['353a8c','ffda65','c14c8f'],'guimbo-all-star':['191919','f8eb04','f8eb04'],
- 'pirouli-band':['2f5271','b1dc6c','368bad'],'pikan':['4e9031','ffe83b','e01816'],
- 'ti-kanno':['24553c','e6e04e','a13926'],'akiyo':['942e22','e5dc65','a64139'],
- 'nukila':['6b241f','efc271','a5794d'],'sonje-sa':['3a6291','f9d362','b29239'],
- 'vidim':['96364e','ffbc73','b77236'],'mas-ay':['6c402b','f2bd85','9d6c3b'],
- 'kle-la':['242424','ffffff','bdbdbd'],'nasyon-a-neg-mawon':['594122','ebc780','735e30']
-};
-function groupPalette(g){
- const tones=emblemes[g.id];
- if(tones){
-  const [base,accent,trim]=tones;
-  return `--deep:color-mix(in srgb,#${base} 20%,#080709);--sea:color-mix(in srgb,#${base} 35%,#110f12);--mint:#${accent};--sand:color-mix(in srgb,#${accent} 20%,white);--trim:#${trim};--base:#${base}`;
+function groupHeading(g,logo,menu){
+ return `<div class="vbar"><button id="vback" aria-label="Retour aux groupes">←</button><b>Kannaval <em>971</em></b></div>
+ <div class="identity">${logo?`<img class="vemblem" referrerpolicy="no-referrer" src="${safe(logo.url)}" alt="Logo de ${safe(g.name)}">`:''}<div><h1 id="v-title">${safe(g.name)}</h1><span>${g.id==='voukoum'?'Bas-du-Bourg · Basse-Terre':safe(g.city)}</span></div></div>
+ <nav class="tabs" aria-label="Rubriques du groupe">${menu.map(([id,t])=>`<button data-j="${id}">${t}</button>`).join('')}</nav>
+ <div class="vshell reportage"><div class="vhero" id="v-actus"><div class="mosaic" hidden></div><div class="vintro">`;
+}
+function nextDate(e,label,hour,locationText){
+ const day=new Date(e.date+'T12:00Z'),time=hour.replace(/(\d)h(\d{2})?/g,(_,n,m)=>n+' h'+(m&&m!=='00'?' '+m:''));
+ const meet=e.note?.match(/Rassemblement (?:dès|à) (\d+ h(?: \d+)?|midi)( à confirmer)?/)?.slice(1).join('');
+ return `<div class="datehead"><time datetime="${e.date}">${e.date.slice(-2)}<span>${day.toLocaleDateString('fr',{month:'short'})}</span></time><div><div class="vcap">${safe(day.toLocaleDateString('fr',{weekday:'long'}))} · ${safe(label)}${e.end?' · au '+fmt(e.end):''}</div><h2>${safe(e.title)}</h2></div></div>
+ <div class="mainhour"><b>${safe(time)}</b><div>${e.window?'Créneau autorisé':e.type==='Déboulé'&&e.time?'Départ annoncé':'Horaire'}${meet?`<span>Rassemblement à ${safe(meet)}</span>`:''}</div></div>
+ <div class="where"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg><div>${locationText}</div></div>`;
+}
+function following(events,current,images,key){
+ const dates=events.filter(e=>e!==current&&e.date>=current.date).slice(0,2);
+ if(!dates.length)return '';
+ return `<section class="following"><h3>À suivre</h3><div>${dates.map((e,i)=>`<button data-${key}="${safe(e.id)}">${images[i]?`<img loading="lazy" src="${safe(images[i])}" alt="" referrerpolicy="no-referrer" onerror="this.hidden=true">`:''}<span><small>${fmt(e.date)} · ${safe(eventHours(e)||'Heure à préciser')}</small>${safe(e.title)}</span><i>›</i></button>`).join('')}</div></section>`;
+}
+function mountMosaic(items,start=0){
+ const box=$('.mosaic'),badge=$('.vemblem');
+ if(badge){
+  const show=()=>{badge.hidden=!badge.naturalWidth;badge.style.visibility='visible'};
+  badge.onload=badge.onerror=show;if(badge.complete)show();
  }
- if(g.id==='aqua-band-star')return '--deep:#19130c;--sea:#302315;--mint:#f5c557;--sand:#fff5da;--trim:#cc9131';
- const p=g.palette;
- return p&&[p.bg,p.paper,p.accent,p.heading].every(s=>/^#[0-9a-f]{6}$/i.test(s))
-  ?`--deep:${p.bg};--sea:${p.paper};--mint:${p.accent};--sand:${p.heading}`:'';
+ const tabs=$('.tabs');
+ const highlight=id=>tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.j===id?'location':'false'));
+ highlight('actus');
+ tabs.parentElement.addEventListener('focusin',ev=>{
+  const section=ev.target.closest('.vblock,.vhero');
+  if(section?.id)highlight(section.id==='v-annonces'?'actus':section.id.slice(2));
+ },{signal:(dlg.classList.contains('gp')?groupLife:vouLife).signal});
+ if(!items.length)return;
+ let index=start;
+ box.innerHTML='<div class="tiles"></div><div class="vgallery"><button aria-label="Photo précédente">‹</button><span class="gnum" aria-live="polite"></span><button aria-label="Photo suivante">›</button></div><div class="gcredit"></div>';
+ const [prev,next]=box.querySelectorAll('.vgallery button'),tiles=box.firstElementChild;
+ function draw(n){
+  box.hidden=!items.length;if(!items.length)return;
+  index=(n+items.length)%items.length;
+  const active=items[index];
+  box.querySelector('.vgallery').hidden=items.length<2;
+  box.querySelector('.gnum').textContent=(index+1)+' / '+items.length;
+  box.querySelector('.gcredit').innerHTML=active.source?link(active.source,active.credit):'';
+  tiles.replaceChildren();
+  for(let j=0;j<Math.min(3,items.length);j++){
+   const k=(index+j)%items.length,item=items[k],img=new Image();
+   img.alt=item.alt||'Photo du groupe';img.referrerPolicy='no-referrer';
+   img.onerror=()=>{if(!img.isConnected)return;items.splice(k,1);draw(Math.max(0,items.indexOf(active)))};
+   if(j){const btn=document.createElement('button');btn.setAttribute('aria-label','Afficher la photo '+(k+1));btn.onclick=()=>{draw(k);next.focus({preventScroll:true})};btn.append(img);tiles.append(btn)}
+   else tiles.append(img);
+   img.src=item.url;
+  }
+ }
+ prev.onclick=()=>draw(index-1);next.onclick=()=>draw(index+1);draw(start);
 }
 function profilePage(g,pick,live=false){
  const wall=live&&$('#group-wall'),top=dlg.scrollTop,focus=document.activeElement,hash=location.hash;
@@ -29,7 +60,8 @@ function profilePage(g,pick,live=false){
  leaveProfile();
  groupLife=new AbortController();
  const thread='g-'+g.id, info=watch.groups?.[g.id], media=visuals[g.id]||{};
- const {logo,cover,gallery}=media,slides=[cover,...(media.photos||[])].filter(Boolean);
+ const {logo,cover,gallery}=media,assets=[cover,...(media.photos||[])].filter(Boolean);
+ const slides=assets.filter(x=>x.type!=='Bannière'),banners=assets.filter(x=>x.type==='Bannière');
  const name=safe(g.name),town=safe(g.city);
  const events=data.events.filter(e=>within(e,g)).sort((a,b)=>a.date.localeCompare(b.date));
  const upcoming=events.filter(e=>(e.end||e.date)>=local()),past=events.filter(e=>(e.end||e.date)<local()).reverse();
@@ -43,28 +75,16 @@ function profilePage(g,pick,live=false){
  const dateCard=(e,other=false)=>`<button class="vfeature" ${other===true?'data-event':'data-pick'}="${safe(e.id)}"><span class="vday"><strong>${e.date.slice(-2)}</strong>${new Date(e.date+'T12:00Z').toLocaleString('fr',{month:'short'})}</span><span><span class="vtag">${safe(e.type)} · ${hour(e)}</span><b>${safe(e.title)}</b><small>${place(e)}</small></span><i>→</i></button>`;
  const linksNews=visit(watch.news?.[g.id]);
  const changed=(info?.changed||[]).filter(x=>x.url?.startsWith('https://')).map(x=>link(x.url,x.title)).join('');
- const seed=Array.from(g.id).reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,1);
  dlg.classList.add('profile','vk','gp');dlg.dataset.gid=g.id;
  dlg.setAttribute('aria-labelledby','v-title');
- dlg.style.cssText=groupPalette(g);
  const nearby=data.events.filter(e=>!events.includes(e)&&norm(data.towns[e.city]?.[0]||'')===norm(g.city)&&(e.end||e.date)>=local()).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,4);
  const press=pressLinks(g);
 
- const creditText=g.id==='aqua-band-star'?'Or des costumes du dimanche gras 2024 · RCI.':emblemes[g.id]?'Couleurs inspirées de l’emblème du groupe.':g.palette?.source==='visuel'?'Palette inspirée du visuel du groupe.':'Palette éditoriale de Kannaval 971.';
  const menu=[['actus','Actus'],['route','Parcours'],['agenda','Agenda'],['portrait','Portrait'],...(g.songs?.length?[['culture','Chants']]:[]),['mur','Photos']];
- panel.innerHTML=`<div class="vbar"><button id="vback" aria-label="Retour aux groupes"><span>←</span> Groupes</button><div>${menu.map(([id,t])=>`<button data-j="${id}">${t}</button>`).join('')}</div></div>
- <div class="vshell reportage"><div class="vhero" id="v-actus">
- <div class="vphoto mot${seed%4}" style="--angle:${seed%130}deg;--step:${16+seed%22}px">
- <div class="gposter" aria-hidden="true"></div>
- ${slides.length?'<img referrerpolicy="no-referrer" fetchpriority="high" alt="">':''}</div>
- <div class="vbrand"><div class="vid">${logo?`<img class="vemblem" referrerpolicy="no-referrer" src="${safe(logo.url)}" alt="Logo de ${name}">`:''}
- <div class="vsub">Carnaval 2027 · ${town}</div></div><h1 id="v-title">${name}</h1>
- <div class="vintro">${first?`<div class="vcap">${safe(first.type)} · ${date(first)}</div><h2>${safe(first.title)}</h2>
- <div class="vtimes"><div>${first.window?'Créneau autorisé':first.type==='Déboulé'?'Départ annoncé':'Horaire'}<b>${hour(first)}</b></div></div>
- <p>${place(first)}</p><div class="vactions"><button class="vact" data-pick="${safe(first.id)}">${available(first)?'Voir le parcours':first.point?'Voir la carte':'Voir le secteur'}</button><button data-event="${safe(first.id)}">Détails et photos</button></div>
+ panel.innerHTML=`${groupHeading(g,logo,menu)}${first?`${nextDate(first,first.type,eventHours(first)||'À préciser',place(first))}<div class="vactions"><button class="vact" data-pick="${safe(first.id)}">${available(first)?'Voir le parcours':first.point?'Voir la carte':'Voir le secteur'}</button><button data-event="${safe(first.id)}">Détails et photos</button></div>
  <small>${first.window?'Départ à confirmer. ':''}${!available(first)&&['Déboulé','Parade'].includes(first.type)?'Rues de passage à confirmer. ':''}Heure de Guadeloupe.</small>`:
  `<div class="vcap">Prochaine sortie</div><h2>Date à confirmer</h2><div class="vactions"><button class="vact" data-j="${nearby.length?'agenda':'portrait'}">${nearby.length?'Sorties à '+town:'Découvrir le groupe'}</button><button data-j="mur">Publier une photo</button></div>`}</div></div>
- ${slides.length?`<div class="vgallery"><span class="gcredit"></span>${slides.length>1?'<button aria-label="Photo précédente">‹</button><span class="gnum" aria-live="polite"></span><button aria-label="Photo suivante">›</button>':''}</div>`:''}</div>
+ ${first?following(upcoming,first,slides.map(x=>x.url),'pick'):''}
  ${upcoming.length||press||linksNews||changed?`<div id="v-annonces" class="vblock"><div class="vcap">Carnaval 2027</div><h2>Les actus de ${name}</h2>
  ${upcoming.length?`${slides.length?`<p class="vcredit">Photos d’archives</p>`:''}<div class="vnews">${upcoming.slice(0,3).map((e,i)=>`<div>${slides[i]?`<img loading="lazy" src="${safe(slides[i].url)}" alt="" referrerpolicy="no-referrer" onerror="this.hidden=true">`:''}<div class="vcap">${date(e)} · ${hour(e)}</div><h3>${safe(e.title)}</h3><p>${[place(e),safe(e.theme),safe(e.note)].filter(Boolean).join(' · ')}</p><button class="vact" data-pick="${safe(e.id)}">${available(e)?'Voir le parcours':'Situer le rendez-vous'} →</button></div>`).join('')}</div>`:''}
  ${press}${linksNews?`<div class="gnet">${linksNews}</div>`:''}${changed?`<details><summary>Pages modifiées à vérifier</summary>${changed}</details>`:''}</div>`:''}
@@ -75,27 +95,13 @@ function profilePage(g,pick,live=false){
  ${upcoming.length?`<div class="vlead">${upcoming.map(e=>dateCard(e)).join('')}</div>`:events.length?'<p>Aucune prochaine date confirmée.</p>':'<p>Les horaires et le parcours seront affichés ici dès leur confirmation.</p>'}
  ${past.length?`<details><summary>Sorties passées (${past.length})</summary><div class="vlead">${past.map(e=>dateCard(e)).join('')}</div></details>`:''}
  ${!first&&nearby.length?`<h3>Autres sorties à ${town}</h3><small>La participation de ${name} n’est pas annoncée.</small><div class="vlead">${nearby.map(e=>dateCard(e,true)).join('')}</div>`:''}</div>
- <div id="v-portrait" class="vblock"><div class="vcap">Portrait · ${town}</div><h2>${name}</h2><p>${safe(g.description)}</p>
+ <div id="v-portrait" class="vblock"><div class="vcap">Portrait · ${town}</div><h2>${name}</h2>${banners.map(x=>`<img class="group-banner" loading="lazy" referrerpolicy="no-referrer" src="${safe(x.url)}" alt="Bannière de ${name}" onerror="this.hidden=true">`).join('')}<p>${safe(g.description)}</p>
  ${g.id==='aqua-band-star'?'<p>Le dimanche gras 2024, à Pointe-à-Pitre, les costumes dorés d’Aqua Band Star ont illuminé le défilé.</p>':''}
  <div class="gnet">${gallery?link(gallery.url,gallery.title):''}${visit(links)}<button id="copygroup">Partager ↗</button></div></div>
  ${g.songs?.length?`<div class="vblock" id="v-culture"><h2>Chants et enregistrements</h2><ul>${g.songs.map(t=>`<li>${safe(t)}</li>`).join('')}</ul>${visit(Object.fromEntries(Object.entries(links).filter(([k])=>/Apple Music|YouTube/.test(k))))}</div>`:''}
  <div id="v-mur" class="vblock"><div class="vcap">Avec ${name}</div><h2>Vos photos et commentaires</h2><div id="group-wall"></div></div>
- <div class="vblock vcredits"><details><summary>Sources et crédits</summary><p>${creditText} ${logo?'':'Logo non vérifié.'}</p><p>Veille toutes les 4 h${stamp?' · Dernier passage le '+stamp:''}${info?' · '+info.ok+' / '+info.total+' sources consultables':''}. ${!info||info.direct?'':'Aucune source directe suivie lors de ce relevé.'}</p>${credit(logo)}${slides.map(credit).join('')}${visit(refs)}</details></div></div>`;
- const badge=$('.vemblem');
- if(badge){badge.onload=()=>badge.style.visibility='visible';badge.onerror=()=>badge.hidden=true;if(badge.naturalWidth)badge.onload()}
- const img=$('.vphoto img');
- if(img){
-  let index=0;
-  function showImage(i,tries=0){
-   const item=slides[i];index=i;
-   img.onerror=()=>{if(!img.isConnected)return;if(tries+1<slides.length)showImage((i+1)%slides.length,tries+1);else{img.hidden=true;$('.gcredit').textContent='Photo indisponible'}};
-   img.hidden=false;img.classList.toggle('banner',item.type==='Bannière');img.alt=item.alt||((item.type||'Photo')+' · '+g.name);
-   img.src=item.url;$('.gcredit').innerHTML=link(item.source,item.credit);
-   if($('.gnum'))$('.gnum').textContent=(i+1)+' / '+slides.length;
-  }
-  showImage(0);
-  $('.vgallery').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>showImage((index+(i?1:-1)+slides.length)%slides.length));
- }
+ <div class="vblock vcredits"><details><summary>Sources et crédits</summary><p>${logo?'':'Logo non vérifié.'}</p><p>Veille toutes les 4 h${stamp?' · Dernier passage le '+stamp:''}${info?' · '+info.ok+' / '+info.total+' sources consultables':''}. ${!info||info.direct?'':'Aucune source directe suivie lors de ce relevé.'}</p>${credit(logo)}${assets.map(credit).join('')}${visit(refs)}</details></div></div>`;
+ mountMosaic(slides);
  $('#vback').onclick=()=>{
   const origin=groupReturn;directory();const input=$('#find');input.value=origin.query;input.dispatchEvent(new Event('input'));
   dlg.scrollTop=origin.scroll;panel.querySelector('[data-g="'+g.id+'"]')?.focus({preventScroll:true});

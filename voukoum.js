@@ -3,7 +3,7 @@ let vouMap,vouLife;
 function renderVoukoum(g,pick,live=false){
  const wall=live&&$('#group-wall'),top=dlg.scrollTop,focus=document.activeElement,hash=location.hash;
  const prevRecord=live&&$('#v-records button[aria-pressed=true]')?.dataset.album;
- const prevSlide=live&&$('.vgallery span')?.textContent.split(' ')[0];
+ const prevSlide=live&&$('.gnum')?.textContent.split(' ')[0];
  const prevMonth=live&&$('#vfilters [aria-pressed=true]')?.dataset.month;
  leaveProfile();vouLife=new AbortController();
  const events=data.events.filter(e=>within(e,g)).sort((a,b)=>a.date.localeCompare(b.date));
@@ -54,20 +54,11 @@ function renderVoukoum(g,pick,live=false){
  ];
  const art={"1": "https://static.wixstatic.com/media/f2e19d_d1c249287613402da7034104db4de86f.gif", "12": "https://static.wixstatic.com/media/f2e19d_0632dcb7127c4fa785ac22a47ab3e5f3~mv2.jpg", "15": "https://static.wixstatic.com/media/f2e19d_e40570d496734233ae8bf46e1482a89d.gif", "19": "https://static.wixstatic.com/media/f2e19d_90a8568606244bccbab7689d6e27416e.gif", "21": "https://static.wixstatic.com/media/f2e19d_7b0ff9d3492c434492e28b94949ad101.jpg", "23": "https://static.wixstatic.com/media/f2e19d_21a2e2bc0b23402980af63ee1cd04d53.jpg", "25": "https://static.wixstatic.com/media/f2e19d_4905a2393cde4c94923d4c9421ae5c35.gif", "27": "https://static.wixstatic.com/media/f2e19d_7b867477d8d744b1bc9cd958e1e22eff.gif", "29": "https://static.wixstatic.com/media/f2e19d_0c138db4181c4a4bb6f6b2c4243b8497.gif"};
  const photoTag=(i,alt)=>`<img loading="lazy" src="${art[i]}" alt="${safe(alt)}" referrerpolicy="no-referrer">`;
- panel.innerHTML=`<div class="vbar"><button id="vback" aria-label="Retour aux groupes"><span>←</span> Groupes</button><div>${[['actus','Actus'],['route','Parcours'],['agenda','Agenda'],['portrait','Portrait'],['culture','Chants'],['mur','Photos']].map(([id,t])=>`<button data-j="${id}">${t}</button>`).join('')}</div></div>
- <div class="vshell reportage"><div class="vhero" id="v-actus">
- <div class="vphoto"><img alt="${slides[0][1]}" src="${safe(slides[0][0])}" referrerpolicy="no-referrer" fetchpriority="high"></div>
- <div class="vbrand">
- <div class="vid">${logo?`<img class="vemblem" src="${safe(logo.url)}" referrerpolicy="no-referrer" alt="Emblème de Voukoum">`:''}
- <div class="vsub">Carnaval 2027 · Guadeloupe</div></div>
- <h1 id="v-title">Voukoum</h1>
- <div class="vintro"><div class="vcap">${active?'Déboulé du jour':upcoming.includes(parade)?'Prochain déboulé':'Dernier déboulé'} · ${date(parade)}</div>
- <h2>${safe(parade.title)}</h2>
- <div class="vtimes">${rdv(parade)?`<div>Rassemblement<b>${safe(rdv(parade))}</b></div>`:''}<div>Départ annoncé<b>${safe(clock(parade))}</b></div></div>
- <p>${safe(address(parade))}</p>
+ panel.innerHTML=`${groupHeading(g,logo,[['actus','Actus'],['route','Parcours'],['agenda','Agenda'],['portrait','Portrait'],['culture','Chants'],['mur','Photos']])}
+ ${nextDate(parade,active?'Déboulé du jour':upcoming.includes(parade)?'Déboulé':'Dernier déboulé',clock(parade),safe(address(parade)))}
  <div class="vactions">${go(parade,hasMap(parade)?'Voir la carte':start?'Voir le départ':'Voir le secteur')}${start?link(navigate(start),'Y aller'):'<button data-j="agenda">Agenda</button>'}</div>
  <small>${published(parade)&&!parade.betweenJunctions?'Tracé disponible · Choisis ton point de passage.':status(parade)} Heures de Guadeloupe.</small></div></div>
- <div class="vgallery"><button aria-label="Photo précédente">‹</button><span aria-live="polite">1 / 4</span><button aria-label="Photo suivante">›</button></div></div>
+ ${following(upcoming,parade,[photos[1],photos[2]],'vdate')}
    <div id="v-annonces" class="vblock"><div class="vcap">Carnaval 2027</div><h2>Les actus de Voukoum</h2><p class="vcredit">Photos d’archives du mouvement Voukoum</p>
  <div class="vnews">${news.map((e,i)=>`<div><img loading="lazy" src="${[photos[1],photos[0],photos[2]][i]}" alt="" referrerpolicy="no-referrer"><div class="vcap">${date(e)} · ${safe(clock(e))}</div><h3>${safe(e.title)}</h3><p>${safe(stories[e.id]||[e.theme,e.note,place(e)].filter(Boolean).join(' · '))}</p>${go(e,e.type==='Déboulé'?'Voir le parcours':'Situer le lieu')}</div>`).join('')}</div>
  <div class="vlinks">Sources et actualités ${visit(watch.news?.voukoum)}${pressLinks(g)}</div>
@@ -120,28 +111,7 @@ function renderVoukoum(g,pick,live=false){
   section.scrollIntoView({block:'start'});
  };
  $('#vback').onclick=directory;
- const emblem=$('.vemblem');
- if(emblem){
-  const reveal=()=>{if(emblem.naturalWidth)emblem.style.visibility='visible'};
-  emblem.onload=reveal;reveal();
- }
- const photo=$('.vphoto img');
- $('.vshell').style.setProperty('--visuel','url("'+photo.src+'")');
- let slide=0;
- const displaySlide=(index,tries=0)=>{
-  slide=index;
-  photo.onerror=()=>{
-   if(!photo.isConnected)return;
-   if(tries+1<slides.length)displaySlide((index+1)%slides.length,tries+1);
-   else{photo.hidden=true;$('.vgallery span').textContent='Photos indisponibles'}
-  };
-  photo.hidden=false;
-  photo.alt=slides[index][1];
-  if(photo.getAttribute('src')!==slides[index][0])photo.src=slides[index][0];
-  else if(photo.complete&&!photo.naturalWidth)return photo.onerror();
-  $('.vgallery span').textContent=(index+1)+' / '+slides.length;
- };
- displaySlide(Number(prevSlide||1)-1);
+ mountMosaic(slides.map(([url,alt])=>({url,alt})),Number(prevSlide||1)-1);
  const album=n=>{
   const [,title,meta,summary,slug]=discs[n];
   $('#v-records').querySelectorAll('button').forEach((btn,i)=>btn.setAttribute('aria-pressed',i===n));
@@ -153,7 +123,6 @@ function renderVoukoum(g,pick,live=false){
   const liner=$('#v-liner');
   if(liner.getBoundingClientRect().bottom>innerHeight)liner.scrollIntoView({block:'nearest'});
  });
- $('.vgallery').querySelectorAll('button').forEach((btn,i)=>btn.onclick=()=>displaySlide((slide+(i?1:-1)+slides.length)%slides.length));
  const map=vouMap=L.map('vmap',{scrollWheelZoom:false,attributionControl:true});
  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
  const layer=L.layerGroup().addTo(map);
