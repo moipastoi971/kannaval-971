@@ -80,14 +80,15 @@ async function refresh(){
  $('#stamp').innerHTML='Veille · Guadeloupe<br><b>'+new Date(data.check||data.updated).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+'</b>';
  if(Date.now()-Date.parse(data.check||data.updated)>6*3600000)$('#stamp').innerHTML+='<br>À actualiser';
  const previousId=selected?.id;render();
+ if(dlg.open&&dlg.classList.contains('vk'))renderVoukoum(groups.find(g=>g.id==='voukoum'),$('#vselect').value,true);
  if(previousId){selected=rows.find(x=>x.id===previousId&&x.path);draw()}
 }
 $('#groups').onclick=directory;
 base();Promise.all([refresh(),fetch('visuels.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{visuals=v}).catch(()=>{}),fetch('groupes.json').then(r=>r.json()).then(g=>{groups=g.sort((a,b)=>a.name.localeCompare(b.name,'fr'))})]).then(()=>{
- const deep=()=>{if(location.hash==='#groupes')return directory();const g=groups.find(g=>location.hash==='#g-'+g.id);if(g)return group(g);const e=data.events.find(e=>e.id===location.hash.slice(1));if(e)openEvent(e)};deep();window.onhashchange=deep;
+ const deep=()=>{if(location.hash.startsWith('#g-voukoum/'))return renderVoukoum(groups.find(g=>g.id==='voukoum'),location.hash.split('/')[1]);if(location.hash==='#groupes')return directory();const g=groups.find(g=>location.hash==='#g-'+g.id);if(g)return group(g);const e=data.events.find(e=>e.id===location.hash.slice(1));if(e)openEvent(e)};deep();window.onhashchange=deep;
  q.oninput=city.onchange=kind.onchange=render;
  day.onchange=()=>{when.value=day.value?'pick':'next';render()};
  when.onchange=()=>{day.value=when.value==='pick'?local():'';render();if(day.value)day.focus()};
  $('#reset').onclick=reset;
- setInterval(()=>{if(!dlg.open)refresh().catch(()=>$('#stamp').textContent='Actualisation indisponible')},120000)
+ setInterval(()=>{if(!dlg.open||dlg.classList.contains('vk'))refresh().catch(()=>$('#stamp').textContent='Actualisation indisponible')},120000)
 }).catch(()=>{items.innerHTML='<p>Agenda inaccessible. Vérifiez la connexion.</p><button onclick="location.reload()">Réessayer</button>'});

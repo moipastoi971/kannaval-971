@@ -14,8 +14,8 @@ function directory(){leaveProfile();
  $('#results').innerHTML='<p>'+list.length+' fiche'+(list.length>1?'s':'')+' · Répertoire historique et actuel. La présence dans cet annuaire ne confirme pas une participation en 2027.'+'</p>'+list.map(g=>'<button class="group" data-g="'+safe(g.id)+'">'+(visuals[g.id]?.logo?'<img loading="lazy" alt="" referrerpolicy="no-referrer" src="'+safe(visuals[g.id].logo.url)+'">':'')+'<span><strong>'+safe(g.name)+'</strong><br>'+safe(g.category+' · '+g.city)+'</span></button>').join('');
  })();dlg.showModal();dlg.scrollTop=0
 }
-function group(g){profilePage(g)}
-function leaveProfile(){dlg.classList.remove('profile');dlg.removeAttribute('aria-labelledby')}
+function group(g){if(g.id==='voukoum')return renderVoukoum(g);leaveProfile();profilePage(g)}
+function leaveProfile(){vouLife?.abort();vouMap?.remove();vouMap=null;dlg.classList.remove('profile','vk');dlg.removeAttribute('aria-labelledby')}
 document.addEventListener('click',ev=>{
  const g=ev.target.closest('[data-g]'), e=ev.target.closest('[data-event]');
  if(g)group(groups.find(x=>x.id===g.dataset.g));
