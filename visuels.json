@@ -957,5 +957,95 @@
       "type": "Photo",
       "alt": "Toumblack TNS · Tiracoon · Carnaval 2013"
     }
+  },
+  "ginger-mass": {
+    "cover": {
+      "url": "https://img.over-blog.com/600x449/3/29/56/20/carnaval-2012-fin/ginger-mas--10-.JPG",
+      "source": "https://ti-blog-an-nou.over-blog.com/article-ginger-mas-carnaval-2012-98306602.html",
+      "credit": "Ti blog an nou · Carnaval 2012",
+      "type": "Photo",
+      "alt": "Ginger Mass · Ti blog an nou · Carnaval 2012"
+    },
+    "photos": [
+      {
+        "url": "https://img.over-blog.com/600x400/3/29/56/20/carnaval-2012-fin/ginger-mas--5-.JPG",
+        "source": "https://ti-blog-an-nou.over-blog.com/article-ginger-mas-carnaval-2012-98306602.html",
+        "credit": "Ti blog an nou · Carnaval 2012",
+        "type": "Photo",
+        "alt": "Ginger Mass · Ti blog an nou · Carnaval 2012"
+      }
+    ]
+  },
+  "explosion-v": {
+    "cover": {
+      "url": "https://img.over-blog.com/600x399/3/29/56/20/carnaval-2012-fin/explosion-v--9-.JPG",
+      "source": "https://ti-blog-an-nou.over-blog.com/article-explosion-v-carnaval-2012-sainte-rose-98306291.html",
+      "credit": "Ti blog an nou · Carnaval 2012",
+      "type": "Photo",
+      "alt": "Explosion V · Ti blog an nou · Carnaval 2012"
+    },
+    "photos": [
+      {
+        "url": "https://img.over-blog.com/600x400/3/29/56/20/carnaval-2012-fin/explosion-v--5-.JPG",
+        "source": "https://ti-blog-an-nou.over-blog.com/article-explosion-v-carnaval-2012-sainte-rose-98306291.html",
+        "credit": "Ti blog an nou · Carnaval 2012",
+        "type": "Photo",
+        "alt": "Explosion V · Ti blog an nou · Carnaval 2012"
+      }
+    ]
+  },
+  "karukera-star": {
+    "cover": {
+      "url": "https://img.over-blog.com/600x399/3/29/56/20/carnaval-2012-suite/karukera-stars--10-.JPG",
+      "source": "https://ti-blog-an-nou.over-blog.com/article-karukera-stars-carnaval-2012-sainte-rose-97845094.html",
+      "credit": "Ti blog an nou · Carnaval 2012",
+      "type": "Photo",
+      "alt": "Karukera star · Ti blog an nou · Carnaval 2012"
+    },
+    "photos": [
+      {
+        "url": "https://img.over-blog.com/600x400/3/29/56/20/carnaval-2012-suite/karukera-stars--12-.JPG",
+        "source": "https://ti-blog-an-nou.over-blog.com/article-karukera-stars-carnaval-2012-sainte-rose-97845094.html",
+        "credit": "Ti blog an nou · Carnaval 2012",
+        "type": "Photo",
+        "alt": "Karukera star · Ti blog an nou · Carnaval 2012"
+      }
+    ]
+  },
+  "van-leve-super-star": {
+    "cover": {
+      "url": "https://img.over-blog.com/600x401/3/29/56/20/carnaval-2012-bis/van-leve-super-star--2-.JPG",
+      "source": "https://ti-blog-an-nou.over-blog.com/article-van-leve-super-star-carnaval-2012-sainte-rose-97796964.html",
+      "credit": "Ti blog an nou · Carnaval 2012",
+      "type": "Photo",
+      "alt": "Van Lévé Super Star · Ti blog an nou · Carnaval 2012"
+    },
+    "photos": [
+      {
+        "url": "https://img.over-blog.com/600x400/3/29/56/20/carnaval-2012-bis/van-leve-super-star--4-.JPG",
+        "source": "https://ti-blog-an-nou.over-blog.com/article-van-leve-super-star-carnaval-2012-sainte-rose-97796964.html",
+        "credit": "Ti blog an nou · Carnaval 2012",
+        "type": "Photo",
+        "alt": "Van Lévé Super Star · Ti blog an nou · Carnaval 2012"
+      }
+    ]
+  },
+  "lyannaj": {
+    "cover": {
+      "url": "https://img.over-blog.com/600x399/3/29/56/20/carnaval-2012/lyannaj---5-.JPG",
+      "source": "https://ti-blog-an-nou.over-blog.com/article-lyannaj-carnaval-2012-sainte-rose-97769852.html",
+      "credit": "Ti blog an nou · Carnaval 2012",
+      "type": "Photo",
+      "alt": "Lyannaj · Ti blog an nou · Carnaval 2012"
+    },
+    "photos": [
+      {
+        "url": "https://img.over-blog.com/600x399/3/29/56/20/carnaval-2012/lyannaj---11-.JPG",
+        "source": "https://ti-blog-an-nou.over-blog.com/article-lyannaj-carnaval-2012-sainte-rose-97769852.html",
+        "credit": "Ti blog an nou · Carnaval 2012",
+        "type": "Photo",
+        "alt": "Lyannaj · Ti blog an nou · Carnaval 2012"
+      }
+    ]
   }
 }
