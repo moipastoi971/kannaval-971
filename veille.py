@@ -129,7 +129,7 @@ if __name__=='__main__':
     hour=re.search(r'\b([01]?\d|2[0-3])h([0-5]\d)?\b',parts[-1])
     if city and hour and not re.search(r'annul|report|confirmer|selon les groupes',text,re.I):
      hits=[x for x in events.values() if x['city']==city and x['date']==date and 'M' in x['refs'] and norm(x['title'])==norm(parts[1]) and not any(k in x['refs'] for k in ('A','T','B','R','W','K','L','E')) and re.fullmatch(r'\d{1,2}h(?:\d\d)?',x['time'])]
-     if len(hits)==1 and hits[0]['time']!=hour[0]:
+     if len(hits)==1 and hits[0]['time'].lstrip('0')!=hour[0].lstrip('0'):
       result['times'][hits[0]['id']]=hour[0]
     if not city or not hour or not re.search('parade|défilé|déboulé',parts[1],re.I) or re.search('annul|report|confirmer',text,re.I):continue
     if any(e['date']==date and e['city']==city or norm(e['title'])==norm(parts[1]) for e in list(events.values())+result['extra']):continue

@@ -10,14 +10,15 @@ function directory(){
  const find=$('#find');
  (find.oninput=()=>{
  let list=groups.filter(g=>norm([g.name,g.city,g.description,...(g.aliases||[])].join(' ')).includes(norm(find.value)));
- $('#results').innerHTML='<p>'+list.length+' groupe'+(list.length>1?'s':'')+' répertorié'+(list.length>1?'s':'')+'</p>'+list.map(g=>'<button class="group" data-g="'+safe(g.id)+'"><strong>'+safe(g.name)+'</strong><br>'+safe(g.city||'Guadeloupe')+'</button>').join('');
+ $('#results').innerHTML='<p>'+list.length+' fiche'+(list.length>1?'s':'')+' · Répertoire historique et actuel. La présence dans cet annuaire ne confirme pas une participation en 2027.'+'</p>'+list.map(g=>'<button class="group" data-g="'+safe(g.id)+'"><strong>'+safe(g.name)+'</strong><br>'+safe(g.category+' · '+g.city)+'</button>').join('');
  })();dlg.showModal();dlg.scrollTop=0
 }
 function group(g){
  history.replaceState(null,'','#g-'+g.id);
  const es=data.events.filter(e=>within(e,g));
- panel.innerHTML='<button id="allgroups">‹ Groupes</button><h2>'+safe(g.name)+'</h2><span class="label">'+safe(g.city||'Guadeloupe')+'</span><p>'+safe(g.description)+'</p><h3>Chants</h3>'+(g.songs?.length?g.songs.map(s=>'<p>'+safe(s)+'</p>').join(''):'Aucun titre vérifié pour le moment.')+'<h3>Réseaux et sources</h3>'+visit(g.links)+(watch.news?.[g.id]?'<h3>Sur leurs pages</h3>'+visit(watch.news[g.id]):'')+'<h3>'+countEvents(es.length)+'</h3>'+es.map(e=>'<button data-event="'+safe(e.id)+'">'+fmt(e.date)+' · '+safe(e.title)+'</button>').join('')+'<p>'+link(hub+'/issues/new?title='+encodeURIComponent('Info groupe · '+g.name)+'&body='+encodeURIComponent('Source publique et précision proposée : '),'Suggérer un ajout')+'</p>';
- $('#allgroups').onclick=directory;dlg.showModal();dlg.scrollTop=0
+ const shareGroup='<button id="copygroup">Copier le lien</button>';
+ panel.innerHTML='<button id="allgroups">‹ Groupes</button><h2>'+safe(g.name)+'</h2><span class="label">'+safe(g.category+' · '+g.city)+'</span><p>'+safe(g.description)+'</p><h3>Chants et titres enregistrés</h3>'+(g.songs?.length?g.songs.map(s=>'<p>'+safe(s)+'</p>').join(''):'Aucun titre vérifié pour le moment.')+'<h3>Réseaux et sources</h3>'+shareGroup+visit(g.links)+(watch.news?.[g.id]?'<h3>Sur leurs pages</h3>'+visit(watch.news[g.id]):'')+'<h3>'+countEvents(es.length)+' dans l’agenda</h3>'+es.map(e=>'<button data-event="'+safe(e.id)+'">'+fmt(e.date)+' · '+safe(e.title)+'</button>').join('')+'<p>'+link(hub+'/issues/new?title='+encodeURIComponent('Info groupe · '+g.name)+'&body='+encodeURIComponent('Source publique et précision proposée : '),'Suggérer un ajout')+'</p>';
+ $('#copygroup').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('#copygroup').textContent='Lien copié'}catch{window.prompt('Lien à copier',location.href)}};$('#allgroups').onclick=directory;dlg.showModal();dlg.scrollTop=0
 }
 document.addEventListener('click',ev=>{
  const g=ev.target.closest('[data-g]'), e=ev.target.closest('[data-event]');
@@ -33,7 +34,7 @@ async function updateFeed(next){
  next.events.push(...(watch.extra||[]).filter(e=>!next.events.some(x=>x.id===e.id||x.date===e.date&&x.city===e.city&&norm(x.title)===norm(e.title))));
  next.events.sort((x,y)=>(x.date+(x.time||'zz')).localeCompare(y.date+(y.time||'zz')));
  for(let e of next.events){
- if(watch.times?.[e.id]){e.time=watch.times[e.id];e.note+=" Horaire Mediatac modifié, à confirmer auprès du groupe."}
+ if(watch.times?.[e.id]&&watch.times[e.id].replace(/^0/,'')!==e.time.replace(/^0/,'')){e.time=watch.times[e.id];e.note+=" Horaire Mediatac modifié, à confirmer auprès du groupe."}
  let r=watch.routes?.[e.id];if(!r)continue;
  if(r.hold){delete e.path;delete e.steps;e.note+=' Parcours suspendu, arrêté modifié à vérifier.'}
  if(r.path&&r.url.startsWith('https://')){e.path=r.path;e.steps=r.steps;next.sources['trace'+e.id]=r.url;e.refs.push('trace'+e.id)}
