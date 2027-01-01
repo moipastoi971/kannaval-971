@@ -1,12 +1,22 @@
 {
- "at": "2027-01-01T12:46:34-04:00",
- "total": 80,
- "ok": 76,
+ "at": "2027-01-01T13:41:29-04:00",
+ "total": 126,
+ "ok": 112,
  "failed": [
   "g/mas-ka-kle/1",
+  "g/mas-ka-kle/3",
+  "g/mas-ka-kle/5",
   "g/moun-ki-moun/1",
+  "g/moun-ki-moun/2",
   "g/kle-la/1",
-  "g/kontak/3"
+  "g/nasyon-a-neg-mawon/2",
+  "g/inite-mas/2",
+  "g/sonje-sa/2",
+  "g/mangrov-la/2",
+  "g/yo-min-m/2",
+  "g/kontak/3",
+  "g/kontak/4",
+  "g/vidim/2"
  ],
  "hashes": {
   "B": "c072f065a4320b6b6ee267c5c28709855328ed472720c3f0f28a4f06d176db27",
@@ -16,7 +26,7 @@
   "W": "dc6f7ecc8089c40daa9a18cf689b897dca9b628e307863803ae0ed5a44489045",
   "K": "efead19cf3560a424de9e63f6c5ac9ed29000e33a11818afb62b545dfc4f351c",
   "L": "85d2edf800ef66dfb66249da2c9e5d01f0497a7c05a5172fe40c69a8d41b36ad",
-  "M": "8732df2efbd8fca00f242b44f789b09eb23b899555e058acabaf8b72117bbff6",
+  "M": "4b2489c028003d1f542ba624a1f58c15200b24ff1901d238a36a0c8c27afaf46",
   "A": "39e35de0c05190520cca0693e8e5d173d3c8021f6169d52e876974cebf7df029",
   "oF": "c5cc4fe2c4fd3d2408394cea5de4d9f8623221de039322496948d49ae135a382",
   "oL": "1d5942a5fb658a31d579681542071c66c8b94035bfc872cb0f0b8ecb2e0437dc",
@@ -24,19 +34,19 @@
   "oP": "08158cbd2444f685fd49e7c779389e9f1ad24b70db5f71b7d33a74937ecf065d",
   "oI": "0160999d46d9d4737dd1080970f0494e0d33cbd50d595d464abefc23e0199311",
   "oG": "a04e4a549e9c06d9e9cb47b0836122bc83eee60f14d308b22f535d79b2b32fcb",
-  "btRss": "b9f8575dd900f5bfb5d7fca03b15d2dba6fb01a70020a5a3a2f06fef0418e5b4",
-  "goRss": "2a1b0d0c6913969fb5787c506ff0eaf54fa49de1f12487da7dd865db7d592c75",
+  "btRss": "c52c470bacf6b94352ec15c720feedb81bad39dd158aa52873fb99726e68a929",
+  "goRss": "a875578cde82779b6b7a1ce805f0c1e9fff5a58617592748d80eb67f00fbc4c8",
   "saRss": "bd88c3c14fae14d8a8d36f3e9de956bee2ceadb4facfbe33c94cb257135e2868",
   "btArretes": "5ea3193b384698e0a82e0a239ea529f80d1441c89caa9cce56851a07b23c0824",
   "g/mas-ka-kle/2": "2ee53703d162ad0430fc7474c12bc5b7af3aa733b388d942ef7abbc082f9229a",
   "g/k-mawon/1": "8caa1a5f38c749e31aef9e806c2476740848e4ca838e05b655f078165e349081",
-  "g/yon-de-mas/1": "d7931e9d9acd3375a75bf89925cf1698c7b94ecf6eb301d641f8dd821458d283",
+  "g/yon-de-mas/1": "552eef324b7518af400aa7c07d221f74bfb72c07038d3390c877a2ff353ae5f2",
   "g/otantik-mass/1": "23ef744d0923351cb98674cda1a7575fcc3af83cdd37c6ed4ee17faa76f99b14",
   "g/samba/1": "a54655898ed7cbc996594252c66fd5bb54ffd7d18600232d2a03fe49d555dae8",
   "g/explosion-v/0": "3898e1271eeb6dd2ada8bb0c9c6b99ca373cb3e83c04c88e62206cb72faafdf8",
   "g/explosion-v/1": "b9b0153ac0e3e2933bc896444f71f2fe6f5ec069f999e86860eb37d77b6e866b",
   "g/akiyo/0": "bacbe07b70c132cc9726f93e8829ee3403abf03bfe6e3915c6761a027fc46b64",
-  "g/akiyo/1": "6b55346d29e5f6e18ad4d755bd27f45f5c494ab02bc886e6373333a63f17367f",
+  "g/akiyo/1": "2ce997c270c43dacd9f550e9aa49727aea153b5379d98fa7a158a0f06f3068ea",
   "g/voukoum/1": "1125973f3f94df8beb78f221f94bf3c99a1b4bf07e7662a51679401839eb8ba1",
   "g/kle-la/0": "c185ba710e46ec5a0f8e027389750ecc31e22b24bfff764ebe3108e8ddc14dbf",
   "g/kle-la/2": "d63d7e546091067bb2619e75610063f71f623ed4f4d3f0b30bec67e714922fb2",
@@ -49,10 +59,10 @@
   "g/voukoum/2": "9731bd203002e9c0a5b05c32d00ed2f1163cdbcd980b4af8cfbffb75c25ac912",
   "g/mas-an-nou/1": "4ddab56fdfa256d287ccef75001f6ec6c403e9aa7be38077d9667b5ac599b7a9",
   "g/vim/2": "5ae2dd155aaaeccf4cda21915b48b76bf4d7927a20e547e1c96e20d655200654",
-  "g/vim/3": "642215ad9350b9e1a258c6bd64f9478ceef92597b23b2ebee19d1d7cc419e6ff",
+  "g/vim/3": "679402bf318bf77aa3f35124afdba4aa14cd7803d6eb93e27b18c57de7d8c86e",
   "g/nukila/2": "aa5142b4d01dc550c3b36a6fbf953aac283000605daa2a73afad41c3323e835d",
   "g/nukila/3": "8d5f036fa842cbdeab700eff1e003979ec910095f8360ee99bce784d9432aed4",
-  "g/kasika/2": "cda1624f1fe455d48893afd143ea0424b629b2a2925ad7229352283cc3f82312",
+  "g/kasika/2": "20f6ec24367bcbf6415eb2abecb453bc87624ec227a5e0999fb3fd3fb6da5bbd",
   "g/kontak/2": "32e384f9e0f17c484fd605ffb8d8ff499d7bd6f89e7ffe6bad799ec397748907",
   "VOU": "d7f43f7a48621d5be591f37a839faa8443f34d07c226e399036d872c22c18b08",
   "g/voukoum/5": "5ff1068dfecac5020d9e624bc1f246b78abe4927651a98c68c379c74c562dcc0",
@@ -64,13 +74,13 @@
   "image/sonje-sa/logo": "d5ade7e9e149fae147274d01c87f609c7a26ebc26fb9fe2047aa850de356d0f7",
   "image/sonje-sa/cover": "386189082b4e51fc5fe836e5d71085bd5dfb2cf6579c219666b8e4a79c4d8969",
   "image/nukila/logo": "88e537ffa7c0cb9b79ddf431e76b7ac2b3d8ba61ae4d3ec46bf737755a3bb94c",
-  "image/nukila/cover": "1bda63534b7b4bd0364e2ffb14d7ff7c05d1ff8753886e5fe4ff1009d889e2d0",
+  "image/nukila/cover": "1482dfb614ae34404f7b06db1f6496afc2673d4ab78c36b5ec251d9549ebd374",
   "image/waka-chire-band/logo": "2d6a79e14fb4555c2ef360678c9069385c82fcad0858d2fa35fb7748c19c99fd",
   "image/mas-ka-kle/logo": "b51767f04afad9f7cf0add90cd7add41cdf5dda9ada353e4080e92b59bdf6601",
   "image/mas-ka-kle/cover": "9b4b46398abc544a2250760b8b941712864101dd54044bc5ceb09254c361b8d5",
   "image/akiyo/logo": "17549e051ffc7b4f26558084fe796ca7ea66c126e89edfb4ed3869ddea8e2e5c",
   "image/mas-ay/logo": "535703680fc37d28fd015b1b3a2a3fbba0ce0c8cbe83d7b81848854b006d50b8",
-  "image/mas-ay/cover": "55fd82bb291d88d158ce5128337ec038493df03de504314adbe6b906111493d3",
+  "image/mas-ay/cover": "a4f1a878c5525772aa8da4cc850f7ed561853861ebace1691e3a1527465c4a9c",
   "image/moun-ki-moun/logo": "1dad96f09d3a7e54f23d2da65313ea405ef66783da3693e15641819a4628951f",
   "image/nasyon-a-neg-mawon/logo": "f2a89a7c3f07d7c34a2feefa657440ededd0337ddc2398d20a70b2e548a0c359",
   "image/nasyon-a-neg-mawon/cover": "0e563ec2a7b351b30c94a6edb638acf62ab2f7c4616e62b0d6de14b99502a022",
@@ -81,19 +91,62 @@
   "image/yo-min-m/logo": "62bbbacfbba3bfaeab1d84e1dcde752291b3e74c67cf15146da5d5015d4d0610",
   "image/yo-min-m/cover": "0d966e15ba86fe87052890e11f299abcc9cb76c7556aa89adb702e9a5f55bdb1",
   "image/chenn-la/logo": "3ad3b5d1d688b2eaa48d1deabad08669a9c94536cf0254b90cc56e626714768d",
-  "image/chenn-la/cover": "e90224804c25b0cc73fe0a667a379cf89978aadb870fab4aad3319b465a8b7d2",
+  "image/chenn-la/cover": "58464ef7519347cf12c920bc70a3005f89ceb115179ff23e0f204b3d8185a60a",
   "image/kle-la/logo": "b9ad54cbea8b3b7906c14e1e48dd4b81df6275f768728cea878eb3ab9e4acce3",
   "image/kle-la/cover": "862f0db23d9a2d6e317d34647cc3ce137c9d078fdf9aa7e86471ae2f16b2b032",
   "image/ti-kanno/logo": "0ee079705d3b5b7bddd009bfec1aed6b4c4268e89c5f9764ef2d526695862390",
-  "image/kontak/cover": "24468c82c03ecb0eec17bea3c1e85f3a722d56ed1f6091cf82c8c055e91ca262"
+  "image/kontak/cover": "24468c82c03ecb0eec17bea3c1e85f3a722d56ed1f6091cf82c8c055e91ca262",
+  "KK": "3727aae6f612c89e10ce4031346200217a9c9434de68b81031012345b724d40d",
+  "KK9": "36883c77ffa5099236dbb26a80ba2d3bcbf54a7138d07fb4cf0d616343b5b457",
+  "KK16": "8d2e48914f6555b5f4d066df763cb22174e2e4df77a476e13101595c99133252",
+  "KK23": "1d0cb9a4213a0ae92c021d3e65bb3a6738dd6dfb1ab1103eedd473d9b29c8f8f",
+  "linkRss": "ce916489dce290e26c48c559586bc27c95b8062550c38a84576c46c6e1fc8510",
+  "cultureRss": "ca9a069f156f27bc43963673160f10a5d1c93fa7e815760e3ab16d98e45ac01e",
+  "presseRss": "08d8a32c9b799fd5325d976a23496b9af02f26386be5b17ee57b819c7b209f1f",
+  "g/moun-ki-moun/4": "489d536df361184e4b07737259d5a4f8cd65fbedb5e351527a240a7e4ceb79db",
+  "g/akiyo/3": "46a09d3dd840af683f109700559c386d2c2dce902ceaa32e50b5980c3eab4db0",
+  "g/kongo-karayib/2": "97c7a00eedf711c0bd8413230439927dc13cc33def73699dcba9be3660cb7c88",
+  "g/vim/4": "a4af013f6e6add19a545b395ec256128cff5cef331ae0e239da063afa1aed34d",
+  "g/chenn-la/2": "d22dadf171a96fca8ab94dabf3ec3e1c244bcdc2720164d889470c681f7465fc",
+  "g/mas-2-0/2": "0e2eee2f776e7c7948e8ae2bf22b4aeb823983d09968e7d0a7fe74ccb56e491e",
+  "g/mas-ay/3": "1c76eda53331bbf1434abfe5d566d1e2bdfb9cffe5c8b56b47188441e8d36dd3",
+  "g/ti-kanno/2": "3071c06c8d05d8050781c18e4d26d9d5c9bb7c451853c48ccca5c60de0180617",
+  "g/mas-an-mas/2": "10fff40eed9cafb99dfadbf51ee94df90f54043ad3b0db946cdf8eeec7df2ee6",
+  "g/avan-van/2": "6d6c2960b23c087ff3a2eb7dbdecfdf06d09ebb340859cb514a1dfd2f1f9dbf1",
+  "g/waka/2": "7c59c10de4459c78a8f68ad84223bbce477e764957d49a3365872565c311c1fb",
+  "g/double-face/2": "274100adc70d0d669fde36170f1cc71cf1d0cf04680118e43495292636966676",
+  "g/waka-chire-band/2": "ddb454b6a85eaf0e7f10bc0e6174479b5137fbf48dd9179c2f5fb1c410faf96c",
+  "g/matamba/2": "4eee61c52a188a016d2f9cd971cedb1081991211e14e59d3af1a36f80f62713f",
+  "g/kasika/3": "a94b6a236fb89fdeb367cab07685a04eba5ff6239dd74dcd2430b219e4a28f6d",
+  "g/pirouli-band/2": "f26b3eec079f099062883bfe74ad4f360c5349b1ccfbed2abe466cd4512782e9",
+  "g/pikan/2": "bb8e753ecc3ac7fb60fb066bad14613bc257075a9d126048c4ecf5c3eb90a66b",
+  "g/volcan/2": "5f73dff735ad9f37247ffcd3919d9d5a4fb225ddf7ea30ded5c5752e3f7736bb",
+  "g/kolektif-mas-kiltirel/1": "c2e1ad000d6dfd1a949ea921b7be3119f107f593f1d4bcce5116dc93eb81ac36",
+  "image/moun-ki-moun/cover": "68288f9764babf78bf0514356bf6820bb0d3bdf18cde0e7eb9c3bcbb0eb45687",
+  "image/mas-2-0/cover": "5adfa81d7dcede4e3e3b7900927c2f624fa399d4abd66f8b1cef3ba870b2ddc6",
+  "image/vim/cover": "c10fb4f913c7ab3ad55079e54bc75e2e5b7287b13a42e679d2e97d25cfc08385",
+  "image/kongo-karayib/cover": "77d039b5c0c73aec3268eef2e9e197dc5d05d70259c2cae3fdbe9300335ea0c8",
+  "image/guimbo-all-star/logo": "94b08c85dcb0cf3fabfaf83451b8ab1cc3c673ae2004cfedfbc36b807939983b",
+  "image/k-mawon/cover": "b9609ef8fd076df62db61c842ec46b7da4f06347e2eb1344f05d2dd661c9d1d1",
+  "image/pikan/logo": "f450ee2776bfec4b675008bbdb399c800b59648b9a824fc0112504153237084e",
+  "image/pirouli-band/logo": "29c74e0ddabc9141a091d2738fd0e2075757a5eed21db7ce8041fbef0ad1912d",
+  "image/pirouli-band/cover": "1b742540dff5cafa446c5dde34a383c8995ca8906b93e6b3124c18f58424dbe4",
+  "image/double-face/cover": "8847b2ab8dae033a2e97899286d8a2fe41d5cba5c36c21946b1221605b65e386",
+  "image/volcan/cover": "c17f5b80aa9d8c38b21b46c8344196fc6431c4268c6fc0c378307a01e6f8e044",
+  "image/matamba/cover": "3077806bac7262ffe75f5a20441ce627b8d63d6a84bf9efa9e497d6fa19ac3c1",
+  "image/mas-an-mas/cover": "4e54853c97707e01a79d81b98c1f0a4936c90d8d228d8e8f69fa70f650cf8eb5"
  },
  "changed": [
   "M",
   "btRss",
   "goRss",
+  "g/yon-de-mas/1",
   "g/akiyo/1",
-  "g/voukoum/1",
-  "g/kasika/2"
+  "g/vim/3",
+  "g/kasika/2",
+  "image/nukila/cover",
+  "image/mas-ay/cover",
+  "image/chenn-la/cover"
  ],
  "routes": {},
  "alerts": [
@@ -111,18 +164,788 @@
   }
  ],
  "news": {
-  "k-mawon": {
-   "Guadeloupe. Le GCCRP présente le programme du carnaval 2027": "https://www.karibinfo.com/news/guadeloupe-le-gccrp-presente-le-programme-du-carnaval-2027/"
+  "guimbo-all-star": {
+   "Guimbo All Star groupe à caisse claire Goyave 23 janvier 2027 19h00 - 22h00": "https://kkfet.com/event/guimbo-all-star-groupe-a-caisse-claire/"
+  },
+  "chenn-la": {
+   "Chenn La group a po en live Goyave 30 janvier 2027 19h00 - 22h00": "https://kkfet.com/event/chenn-la-group-a-po-en-live/"
   },
   "voukoum": {
    "DEKATMAN 2027": "https://www.voukoum.com/dekatman-2016",
    "Déboulé Thème": "https://www.voukoum.com/copie-de-mas-boukliye"
-  },
-  "vim": {
-   "Anthologie des Carnavals des Caraïbes et Amériques": "https://karibbeanfestimas.com/anthologie-des-carnavals-des-caraibes-et-ameriques/"
   }
  },
+ "press": {
+  "arioka": [
+   {
+    "title": "Gourbeyre : un membre du groupe carnavalesque Arioka décède en pleine répétition - Outre-mer La 1ère",
+    "date": "23/12/2026",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDloamROVVdHWWpxLVhEZ0JESGxkVElkS192UlRXclc4bEhrZE10ZWE4SkRtWU5PNXBnS1NOVm85THh5NDNXNFpqM2MyWWE0ZUNsUlQzWmI4U3ZoQllnWFV2TFhIYkgyNUUzT05PUllvVUh5bVppQ0JoNUx1VTN3NFVXcEt4aHQ1VmRfX1lpYXp2MkR3ODdwMWpHWDdaWEZody1lNzBCNmhlN20zb25fV196WkZaY0c0cXJWVm1mdk5zU2NDUl9DZlhzaw?oc=5"
+   },
+   {
+    "title": "Fabrice Défaut, 40 ans, figure du monde sportif, est décédé lors d’un entraînement du groupe de carnaval Arioka - RCI",
+    "date": "23/12/2026",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORHFCTEdnOEhzTE5nMXVDY29pdHlQQVhDbWNya0NFUHNOM2xBeXRzSFN0RlFwckdoeVR0TVlYY1M3SFJZaHFtS21kWGNpemdrUXM2Y2Q3d2xUQm5rcFJaSjkwZElmMk5jNHVfVFo1Vi1UMFRNN1E0RTVfYXVPS3hXTmFNalRtLVp3OTRmLXU2cjBxeklXZGdOR2RYc1FITGgtM1ZRYXduYTgyS0M2c1JZWHVhR0M0YUF1N1hCQkxQeHY?oc=5"
+   }
+  ]
+ },
  "extra": [],
- "base": "32effea6007e069ea740c1ea66756e55873af68851095483efa40f64395b6ae7",
- "times": {}
+ "base": "632c6c1297c202b29c84e5d9bb42b80b2528d9cdd5ff9eb4e1f33ea2a75cb41c",
+ "times": {},
+ "groups": {
+  "mas-ka-kle": {
+   "events": [
+    "0113ab0",
+    "0114ab0",
+    "0115ab0",
+    "0116ab0",
+    "0117ab0"
+   ],
+   "total": 6,
+   "ok": 3,
+   "direct": 3,
+   "changed": []
+  },
+  "moun-ki-moun": {
+   "events": [
+    "0122ab0"
+   ],
+   "total": 5,
+   "ok": 3,
+   "direct": 2,
+   "changed": []
+  },
+  "k-mawon": {
+   "events": [
+    "0123bt0"
+   ],
+   "total": 4,
+   "ok": 4,
+   "direct": 0,
+   "changed": []
+  },
+  "yon-de-mas": {
+   "events": [
+    "0123gb0",
+    "0206gb0"
+   ],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": [
+    {
+     "title": "RCI",
+     "url": "https://rci.fm/guadeloupe/infos/Societe/Marie-Galante-la-tradition-du-Ben-Demare-respectee-par-les-membres-de-Yon-de-Mas"
+    }
+   ]
+  },
+  "otantik-mass": {
+   "events": [
+    "0109gb0"
+   ],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "samba": {
+   "events": [
+    "0109gb0"
+   ],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "explosion": {
+   "events": [
+    "0130gb0"
+   ],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "flan-m": {
+   "events": [
+    "0206gb1",
+    "0209sl0"
+   ],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "syncopale": {
+   "events": [
+    "0208cm0",
+    "0304cm0"
+   ],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "explosion-v": {
+   "events": [
+    "0206pb0"
+   ],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": [
+    {
+     "title": "Carnaval au jardin",
+     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
+    }
+   ]
+  },
+  "akiyo": {
+   "events": [],
+   "total": 4,
+   "ok": 4,
+   "direct": 0,
+   "changed": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/fr/artist/akiyo/129144336"
+    }
+   ]
+  },
+  "voukoum": {
+   "events": [
+    "vou0102",
+    "vou0103",
+    "vou0109",
+    "vou0110",
+    "vou0115",
+    "vou0117",
+    "vou0122",
+    "vou0123",
+    "vou0124",
+    "vou0129",
+    "vou0131",
+    "vou0205",
+    "vou0208",
+    "vou0209",
+    "vou0210",
+    "vou0219",
+    "vou0303",
+    "vou0304"
+   ],
+   "total": 6,
+   "ok": 6,
+   "direct": 2,
+   "changed": []
+  },
+  "kle-la": {
+   "events": [],
+   "total": 4,
+   "ok": 3,
+   "direct": 2,
+   "changed": []
+  },
+  "kongo-karayib": {
+   "events": [
+    "0206xx0"
+   ],
+   "total": 5,
+   "ok": 5,
+   "direct": 0,
+   "changed": [
+    {
+     "title": "Mas Maten",
+     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
+    }
+   ]
+  },
+  "mas-an-nou": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "nasyon-a-neg-mawon": {
+   "events": [],
+   "total": 3,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "50-50": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "le-pwen": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "vim": {
+   "events": [],
+   "total": 5,
+   "ok": 5,
+   "direct": 0,
+   "changed": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/fr/artist/vim/1580395765"
+    }
+   ]
+  },
+  "chenn-la": {
+   "events": [
+    "0130gochenn"
+   ],
+   "total": 4,
+   "ok": 4,
+   "direct": 0,
+   "changed": []
+  },
+  "mas-a-wobe": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "inite-mas": {
+   "events": [],
+   "total": 3,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "sonje-sa": {
+   "events": [],
+   "total": 3,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "oualiapa": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "ka-mass-ka": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "mas-2-0": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "masko": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "mas-a-yo": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "nukila": {
+   "events": [],
+   "total": 5,
+   "ok": 5,
+   "direct": 0,
+   "changed": []
+  },
+  "mangrov-la": {
+   "events": [],
+   "total": 3,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "mas-ay": {
+   "events": [],
+   "total": 4,
+   "ok": 4,
+   "direct": 0,
+   "changed": []
+  },
+  "ti-kanno": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "yo-min-m": {
+   "events": [],
+   "total": 3,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "loko-la": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "sik-a-mas": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "mas-an-mas": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "mas-moul-po": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "konplo": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "sek-si-an-mas": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "mbk": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "k-nani-mas": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "toumblack-tns": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "magma": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "avan-van": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "bouyot-doree": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "waka": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "double-face": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "guimbo-all-star": {
+   "events": [
+    "go2723"
+   ],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "waka-chire-band": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "van-leve-super-star": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "matamba": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "pikanga": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "kasika": {
+   "events": [],
+   "total": 4,
+   "ok": 4,
+   "direct": 0,
+   "changed": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/fr/artist/kasika/313938638"
+    }
+   ]
+  },
+  "senna-all-star": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "kontak": {
+   "events": [],
+   "total": 5,
+   "ok": 3,
+   "direct": 2,
+   "changed": []
+  },
+  "karmelo": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "kiss": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "vidim": {
+   "events": [],
+   "total": 3,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "soleil-d-argent": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "atout-band": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "golden-star-114": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "kalson-all-star": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "karapat": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "akwarel": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "la-couronne-verte": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "lyannaj": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "lyannaj-nord-basse-terre": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "pirouli-band": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "senat-all-star": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "karukera-star": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "magistral": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "aqua-band-star": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "vibration": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "arioka": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "excellence": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "ti-mawon": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "phoenix": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "pikan": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "foud-la": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "ti-bwa": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "volcan": {
+   "events": [],
+   "total": 3,
+   "ok": 3,
+   "direct": 0,
+   "changed": []
+  },
+  "explosion-des-saintes": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "chire-band": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "vulcania": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "black-marbre": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "baillif-express": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "lakou-zaboka": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "sun-fly": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "nassako": {
+   "events": [],
+   "total": 2,
+   "ok": 2,
+   "direct": 0,
+   "changed": []
+  },
+  "kombin-a-mas": {
+   "events": [],
+   "total": 1,
+   "ok": 1,
+   "direct": 0,
+   "changed": []
+  },
+  "kolektif-mas-kiltirel": {
+   "events": [
+    "0103pp2",
+    "0110pp0",
+    "0117pp0",
+    "0130pp1",
+    "0130bm0",
+    "0131pp0",
+    "0206pp0",
+    "0206pp1",
+    "0208pp0",
+    "0209xx0",
+    "0306xx0"
+   ],
+   "total": 3,
+   "ok": 3,
+   "direct": 1,
+   "changed": [
+    {
+     "title": "Déboulés du dimanche soir",
+     "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
+    }
+   ]
+  },
+  "mouvman-kalite": {
+   "events": [
+    "go279"
+   ],
+   "total": 1,
+   "ok": 1,
+   "direct": 0,
+   "changed": []
+  },
+  "imperial": {
+   "events": [
+    "go2716"
+   ],
+   "total": 1,
+   "ok": 1,
+   "direct": 0,
+   "changed": []
+  }
+ }
 }
