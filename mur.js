@@ -40,11 +40,6 @@ async function compressPhoto(f){
  }catch{}finally{URL.revokeObjectURL(url)}
  throw Error('Cette photo est illisible. Essaie un JPEG ou un PNG.')
 }
-function loadCover(img,topic){
- img.dataset.topic=topic;
- img.onerror=()=>{img.hidden=true};img.onload=()=>{img.hidden=false};
- img.hidden=true;
-}
 function community(e){
  const box=document.createElement('div');box.innerHTML='<h3>Photos et messages</h3><div></div>';
  const start=panel.querySelector('h3');panel.insertBefore(box,start);mountWall(box.lastChild,'e-'+e.id)
@@ -69,12 +64,6 @@ function mountWall(el,topic){
  };
  function paint(){
   const visible=records.filter(x=>!readLocal('hide'+x.id));
-  const banner=panel.querySelector('.pf-cover');
-  if(banner?.dataset.topic===topic){
-   const first=visible.find(x=>x.pic);
-   if(first){banner.src=publicImage(topic,first.id);banner.alt='Photo publiée par '+first.nick}
-   else{banner.hidden=true;banner.removeAttribute('src')}
-  }
   list.innerHTML=visible.map(x=>{
    const to=visible.find(p=>p.id===x.parent),mine=readLocal(x.id);
    return '<div class="entry" data-post="'+safe(x.id)+'"><div><b>'+safe(x.nick)+'</b> <time>'+safe(new Date(x.created).toLocaleString('fr-FR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'America/Guadeloupe'}))+'</time></div>'+(to?'<button class="reply-origin" type="button" data-action="parent">'+(to.pic?'<img loading="lazy" src="'+publicImage(topic,to.id)+'" alt="">':'')+'<span>En réponse à '+safe(to.nick)+'<br>'+safe(to.msg.slice(0,70))+'</span></button>':x.parent?'<small>En réponse à une publication précédente</small>':'')+(x.msg?'<p>'+safe(x.msg)+'</p>':'')+(x.pic?'<a class="fullpic" href="'+publicImage(topic,x.id)+'" target="_blank" rel="noopener noreferrer"><img loading="lazy" alt="Photo de '+safe(x.nick)+'" src="'+publicImage(topic,x.id)+'"></a>':'')+'<button type="button" data-action="reply">Répondre</button><button type="button" data-action="'+(mine?'remove':'report')+'">'+(mine?'Retirer':'Signaler')+'</button><small role="alert"></small></div>'

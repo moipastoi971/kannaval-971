@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['agenda.json','groupes.json','veille.py','parcours.json','.github/workflows/veille.yml']
+    paths: ['agenda.json','groupes.json','visuels.json','veille.py','parcours.json','.github/workflows/veille.yml']
 concurrency: veille-971
 permissions:
   contents: write

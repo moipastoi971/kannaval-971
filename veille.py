@@ -49,6 +49,10 @@ urls.update(btRss='https://www.ville-basseterre.fr/index.php/actualites?format=f
 for g in groups:
  for i,u in enumerate(g['links'].values()):
   if u.startswith('https://') and u not in urls.values():urls['g/'+g['id']+'/'+str(i)]=u
+for gid,profile in read('visuels.json',{}).items():
+ for kind in ('logo','cover'):
+  u=profile.get(kind,{}).get('url','')
+  if u.startswith('https://'):urls['image/'+gid+'/'+kind]=u
 def inspect(pair):
  k,u=pair
  try:
@@ -59,6 +63,9 @@ def inspect(pair):
    if not tag:raise ValueError()
    return k,(digest(tag.encode()),b'',None)
   raw=get(u)
+  if k.startswith('image/'):
+   if raw[:3] not in (b'\xff\xd8\xff',b'\x89PN',b'RIF',b'GIF'):raise ValueError()
+   return k,(digest(raw),raw,None)
   if raw.startswith(b'%PDF'):return k,(digest(raw),raw,None)
   if k.endswith('Rss'):
    root=ET.fromstring(raw)

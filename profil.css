@@ -188,3 +188,38 @@ dialog.profile #close {
   .pf-tabs {gap:9px}
   .profile .pf-tabs button {font-size:12px}
 }
+
+#results .group{display:flex;align-items:center;gap:14px;min-height:74px}
+.group img{width:56px;height:56px;object-fit:contain;flex-shrink:0;border-radius:10px}
+.profile .pf-hero{min-height:clamp(115px,15vw,185px);padding:0}
+.profile .pf-hero.has-cover{min-height:clamp(145px,26vw,355px)}
+.profile .pf-hero.has-cover::after{background:linear-gradient(transparent 85%,#16072b36)}
+.pf-hero .pf-cover{object-position:center}
+.identity{position:relative;display:flex;gap:22px;align-items:center;padding:16px var(--gutter);background:#fff9ed}
+.identity .pf-badge{align-self:flex-start;border-radius:24px;width:clamp(108px,12vw,155px);aspect-ratio:1;object-fit:contain;background:white;padding:6px;border:3px solid #fff;box-shadow:0 3px 14px #23113126;margin-top:-62px}
+.identity .pf-title{min-width:0;text-shadow:none}
+.identity .pf-title p{color:#9e164c}
+.identity #pf-name{font-size:clamp(40px,6vw,78px)}
+.credits{font-size:13px;margin-top:8px;color:#62586c}
+.credits summary{cursor:pointer;padding:7px 0}
+.credits p{margin:0}
+@media(max-width:780px){
+ .identity{gap:12px;padding:12px 16px}
+ .identity .pf-badge{width:92px;border-radius:18px;margin-top:-38px;padding:3px}
+ .identity #pf-name{font-size:clamp(31px,9vw,54px);line-height:1.04}
+ .identity .pf-title p{font-size:10px;line-height:1.35;letter-spacing:1px}
+ .profile .pf-hero.has-cover{min-height:clamp(114px,34vw,220px)}
+ .profile .pf-hero{min-height:94px}
+ .pf-tabs{padding-inline:16px}
+}
+.profile .pf-hero.has-cover:has([data-format="Photo"]){min-height:clamp(182px,37vw,435px)}
+.profile[data-gid=kontak] .pf-cover{object-position:center 38%}
+.profile[data-gid=kontak] .pf-badge{object-fit:cover}
+.profile[data-gid=voukoum] .pf-cover{object-position:center 30%}
+.profile[data-gid=kle-la] .pf-cover{object-position:center 24%}
+.profile .pf-hero.has-cover:has([data-format="Bannière"]){min-height:0;aspect-ratio:3.83}
+.profile .pf-hero.has-cover:has([data-format="Bannière"]) .pf-cover{object-fit:fill}
+#results .group img{background:#fff;border-radius:12px;padding:3px}
+#results .group:focus-visible,#results .group:hover{background:#55215a;color:white}
+@media(max-width:780px){.profile .pf-hero.has-cover:has([data-format="Photo"]){min-height:clamp(175px,54vw,295px)}}
+.profile[data-gid=kle-la] .pf-cover{object-position:center top}

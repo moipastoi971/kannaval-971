@@ -83,7 +83,7 @@ async function refresh(){
  if(previousId){selected=rows.find(x=>x.id===previousId&&x.path);draw()}
 }
 $('#groups').onclick=directory;
-base();Promise.all([refresh(),fetch('groupes.json').then(r=>r.json()).then(g=>{groups=g.sort((a,b)=>a.name.localeCompare(b.name,'fr'))})]).then(()=>{
+base();Promise.all([refresh(),fetch('visuels.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{visuals=v}).catch(()=>{}),fetch('groupes.json').then(r=>r.json()).then(g=>{groups=g.sort((a,b)=>a.name.localeCompare(b.name,'fr'))})]).then(()=>{
  const deep=()=>{if(location.hash==='#groupes')return directory();const g=groups.find(g=>location.hash==='#g-'+g.id);if(g)return group(g);const e=data.events.find(e=>e.id===location.hash.slice(1));if(e)openEvent(e)};deep();window.onhashchange=deep;
  q.oninput=city.onchange=kind.onchange=render;
  day.onchange=()=>{when.value=day.value?'pick':'next';render()};

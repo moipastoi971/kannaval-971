@@ -1,6 +1,8 @@
 'use strict';
 
 function profilePage(g) {
+  const {logo,cover,gallery}=visuals[g.id]||{};
+  const credit=(asset,label)=>asset?'<p>'+link(asset.source,label+' · '+asset.credit)+(asset.licence?link(asset.licence,'Licence CC BY-SA 4.0'):'')+'</p>':'';
   const thread = 'g-' + g.id;
   const previousQuery = $('#find')?.value || '';
   const previousScroll = dlg.open ? dlg.scrollTop : 0;
@@ -26,14 +28,18 @@ function profilePage(g) {
   const songs = g.songs || [];
   const pageLinks = visit(watch.news?.[g.id]);
   dlg.classList.add('profile');
+  dlg.dataset.gid=g.id;
   dlg.setAttribute('aria-labelledby', 'pf-name');
   panel.innerHTML = `
     <div class="pf-top">
       <button id="allgroups"><span aria-hidden="true">‹</span> Groupes</button>
       <button id="copygroup"><span aria-hidden="true">↗</span> Partager</button>
     </div>
-    <div class="pf-hero pf-tone-${seed % 6}" style="--spin:${seed % 120 - 60}deg;--step:${12 + seed % 16}deg">
-      <img class="pf-cover" alt=""><span class="pf-credit">Photo du public</span>
+    <div class="pf-hero ${cover?"has-cover":""} pf-tone-${seed % 6}" style="--spin:${seed % 120 - 60}deg;--step:${12 + seed % 16}deg">
+      ${cover?'<img class="pf-cover" data-format="'+safe(cover.type)+'" referrerpolicy="no-referrer" src="'+safe(cover.url)+'" alt="'+safe(cover.type+' · '+g.name)+'">':''}
+    </div>
+    <div class="identity">
+      ${logo?'<img referrerpolicy="no-referrer" class="pf-badge" src="'+safe(logo.url)+'" alt="Visuel de profil de '+safe(g.name)+'">':''}
       <div class="pf-title">
         <p>${safe(g.category)} · ${safe(g.city)}</p>
         <h2 tabindex="-1" id="pf-name">${safe(g.name)}</h2>
@@ -49,6 +55,8 @@ function profilePage(g) {
       <div class="pf-about">
         <p>${safe(g.description)}</p>
         ${visit(social)}
+        ${gallery?link(gallery.url,gallery.title):''}
+        ${cover||logo?'<details class="credits"><summary>Crédits des visuels</summary>'+credit(logo,'Profil')+credit(cover,'Couverture')+'</details>':''}
       </div>
       <div id="pf-feed" tabindex="-1">
         <h3>Photos et messages</h3>
@@ -107,6 +115,6 @@ function profilePage(g) {
   dlg.showModal();
   dlg.scrollTop = 0;
   $('#pf-name').focus({preventScroll:true});
-  loadCover($('.pf-cover'), thread);
+
   mountWall($('#group-wall'), thread);
 }

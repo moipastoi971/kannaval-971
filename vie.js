@@ -1,16 +1,17 @@
 'use strict';
-let groups=[],watch={};
+let visuals={},groups=[],watch={};
 const repo='moipastoi971/kannaval-971', hub='https://github.com/'+repo;
 const countEvents=n=>n+' événement'+(n>1?'s':'');
 const within=(e,g)=>!(g.id==='explosion'&&norm(e.org)==='explosionv')&&[g.name,...(g.aliases||[])].some(n=>norm(n).length>=4&&norm([e.org,e.note,e.title].join(' ')).includes(norm(n)));
 const visit=(pairs)=>Object.entries(pairs||{}).filter(([,v])=>/^https:\/\//.test(v)).map(([k,v])=>link(v,k)).join('');
+document.addEventListener('error',e=>{if(e.target.matches?.('.group img,.pf-badge,.pf-cover'))e.target.hidden=true},true);
 function directory(){leaveProfile();
  history.replaceState(null,'','#groupes');
  panel.innerHTML='<span class="label">Carnaval de Guadeloupe</span><h2>Les groupes</h2><input id="find" type="search" placeholder="Nom, commune, rythme…" aria-label="Rechercher un groupe"><div id="results"></div>';
  const find=$('#find');
  (find.oninput=()=>{
  let list=groups.filter(g=>norm([g.name,g.city,g.description,...(g.aliases||[])].join(' ')).includes(norm(find.value)));
- $('#results').innerHTML='<p>'+list.length+' fiche'+(list.length>1?'s':'')+' · Répertoire historique et actuel. La présence dans cet annuaire ne confirme pas une participation en 2027.'+'</p>'+list.map(g=>'<button class="group" data-g="'+safe(g.id)+'"><strong>'+safe(g.name)+'</strong><br>'+safe(g.category+' · '+g.city)+'</button>').join('');
+ $('#results').innerHTML='<p>'+list.length+' fiche'+(list.length>1?'s':'')+' · Répertoire historique et actuel. La présence dans cet annuaire ne confirme pas une participation en 2027.'+'</p>'+list.map(g=>'<button class="group" data-g="'+safe(g.id)+'">'+(visuals[g.id]?.logo?'<img loading="lazy" alt="" referrerpolicy="no-referrer" src="'+safe(visuals[g.id].logo.url)+'">':'')+'<span><strong>'+safe(g.name)+'</strong><br>'+safe(g.category+' · '+g.city)+'</span></button>').join('');
  })();dlg.showModal();dlg.scrollTop=0
 }
 function group(g){profilePage(g)}
