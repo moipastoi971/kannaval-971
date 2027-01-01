@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:40:27-04:00",
+ "updated": "2027-01-01T15:46:54-04:00",
  "sources": {
   "B": "https://rci.fm/guadeloupe/infos/Culture/Carnaval-2027-benediction-des-carnavaliers-et-parade-de-17-groupes-lancent-la-saison",
   "R": "https://rci.fm/guadeloupe/infos/Culture/Carnaval-2027-en-Guadeloupe-coup-denvoi-ce-dimanche-Pointe-Pitre-pour-une-edition",
@@ -20,7 +20,8 @@
   "KK": "https://kkfet.com/event/chenn-la-group-a-po-en-live/",
   "KK9": "https://kkfet.com/event/mouvman-kalite-group-a-po-a-la-brasserie-lekouz/",
   "KK16": "https://kkfet.com/event/imperial-groupe-a-caisse-claire-en-live/",
-  "KK23": "https://kkfet.com/event/guimbo-all-star-groupe-a-caisse-claire/"
+  "KK23": "https://kkfet.com/event/guimbo-all-star-groupe-a-caisse-claire/",
+  "oGC": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement"
  },
  "orgs": {
   "F": "FGC",
@@ -28,7 +29,8 @@
   "C": "FCEDIG",
   "P": "Kolektif Mas Kiltirel",
   "I": "GCCRP",
-  "G": "Carnaval de Marie-Galante"
+  "G": "Carnaval de Marie-Galante",
+  "GC": "GCCRP · annonces des 30 et 31 décembre (FindGlocal)"
  },
  "towns": {
   "bt": [
@@ -263,6 +265,7 @@
    "org": "LUBERC 3000",
    "theme": "",
    "refs": [
+    "oGC",
     "B",
     "oL",
     "oC"
@@ -285,9 +288,41 @@
    "note": "Répétition Mizik Dérénal."
   },
   {
+   "id": "0103pptimoun",
+   "date": "2027-01-03",
+   "time": "9h30",
+   "city": "pp",
+   "type": "Animation",
+   "title": "Dégoudi a Timoun · 3e édition",
+   "place": "Place de la Victoire",
+   "org": "Terres de Champions · Morne-Bourg Mass",
+   "theme": "Sport et carnaval",
+   "refs": [
+    "oGC"
+   ],
+   "note": "Accueil des enfants à 9 h. Départ à 9 h 30 avec les tambours de Morne-Bourg Mass. Participation gratuite."
+  },
+  {
+   "id": "0103pp1",
+   "date": "2027-01-03",
+   "time": "10h",
+   "city": "pp",
+   "type": "Animation",
+   "title": "Bik a Vaval et Mas an Fanmi",
+   "place": "Place de la Victoire",
+   "org": "GCCRP",
+   "theme": "",
+   "refs": [
+    "oGC",
+    "R",
+    "oI"
+   ],
+   "note": "Village artisanal, jeux, contes, animations musicales et restauration. La Parade des Rois est annoncée à 16 h."
+  },
+  {
    "id": "0103pp0",
    "date": "2027-01-03",
-   "time": "14h ?",
+   "time": "16h",
    "city": "pp",
    "type": "Parade",
    "title": "Parade des Rois",
@@ -295,30 +330,47 @@
    "org": "GCCRP",
    "theme": "",
    "refs": [
+    "oGC",
     "R",
     "T",
     "M",
     "oI"
    ],
-   "note": "Horaire indicatif, à vérifier auprès du GCCRP."
+   "note": "Le GCCRP annonce 16 h. Le concours Coup de cœur de la Ville a lieu place de la Victoire. Point de départ et rues à confirmer."
   },
   {
    "id": "0103bt0",
    "date": "2027-01-03",
-   "time": "15h",
+   "time": "16h",
    "city": "bt",
    "type": "Parade",
    "title": "Parade d’ouverture",
    "place": "Champ d’Arbaud",
-   "org": "LUBERC 3000",
+   "org": "LUBERC 3000 · Avec K’MAWON, Bouyot dorée, Karmelo, Arioka, Pikan, La-Yonn’s Mass, Goubè Ni Mass, Ginger Mass, Waka, Magma, Volcan, Waka Chiré Band, Phoénix et Tropik Vibes",
    "theme": "Ansanm nou pli fò",
    "refs": [
+    "oGC",
     "B",
     "M",
     "oL",
     "oC"
    ],
-   "note": "17 groupes annoncés."
+   "note": "17 groupes annoncés, dont Kalité, Impérial Machin’a Groov’la et Unity Mass. Le communiqué du 31 décembre relayé par le GCCRP indique un départ à 16 h. Un programme antérieur indiquait 15 h. Vérifier auprès de LUBERC 3000 avant le départ."
+  },
+  {
+   "id": "0103moctm",
+   "date": "2027-01-03",
+   "time": "16h",
+   "city": "mo",
+   "type": "Déboulé",
+   "title": "Déboulé d’ouverture du Moule",
+   "place": "Devant le CTM",
+   "org": "Comité carnavalesque du Moule · Mas Moul Massif, Avan Van, Tout’ Génération Mass, Guimbo All Star, Lyannaj et Excellence",
+   "theme": "",
+   "refs": [
+    "oGC"
+   ],
+   "note": "Explosion est également annoncé parmi les groupes du Moule. Rassemblement devant le CTM à partir de 16 h. Rues et heure d’arrivée à confirmer."
   },
   {
    "id": "vou0103",
@@ -350,22 +402,6 @@
     "oP"
    ],
    "note": "Départs variables selon les groupes."
-  },
-  {
-   "id": "0103pp1",
-   "date": "2027-01-03",
-   "time": "",
-   "city": "pp",
-   "type": "Animation",
-   "title": "Bik a Vaval et Mas an Fanmi",
-   "place": "Place de la Victoire",
-   "org": "GCCRP",
-   "theme": "",
-   "refs": [
-    "R",
-    "oI"
-   ],
-   "note": ""
   },
   {
    "id": "0108pp0",

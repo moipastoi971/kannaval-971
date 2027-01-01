@@ -1973,5 +1973,147 @@
       "heading": "#f9d991",
       "source": "éditoriale"
     }
+  },
+  {
+    "id": "morne-bourg-mass",
+    "name": "Morne-Bourg Mass",
+    "city": "Petit-Bourg",
+    "description": "Le groupe vient du quartier de Morne-Bourg à Petit-Bourg. Ses tambours accompagnent les enfants de Dégoudi a Timoun à Pointe-à-Pitre le 3 janvier 2027.",
+    "category": "Groupe",
+    "links": {
+      "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement",
+      "Repères du groupe": "https://kkfet.com/wp-content/uploads/2023/01/Kannaval-Rive-2023-web.pdf#page=16"
+    },
+    "songs": [],
+    "aliases": [
+      "Morne Bourg Mass"
+    ],
+    "palette": {
+      "bg": "#071c26",
+      "paper": "#0f3843",
+      "accent": "#8ee5da",
+      "heading": "#ffd885",
+      "source": "éditoriale"
+    }
+  },
+  {
+    "id": "mas-moul-massif",
+    "name": "Mas Moul Massif",
+    "city": "Le Moule",
+    "description": "Né du rassemblement de groupes de quartier du Moule, Mas Moul Massif associe les caisses claires aux tambours en baril, aux chachas et aux conques. Le groupe participe à l’ouverture du 3 janvier 2027.",
+    "category": "Groupe",
+    "links": {
+      "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement",
+      "Repères du groupe": "https://www.lenordguadeloupe.com/blog/top-depart-pour-le-carnaval-de-guadeloupe/"
+    },
+    "songs": [],
+    "aliases": [
+      "Mass Moul Massif"
+    ],
+    "palette": {
+      "bg": "#24101e",
+      "paper": "#38172f",
+      "accent": "#f99fc3",
+      "heading": "#ffefb0",
+      "source": "éditoriale"
+    }
+  },
+  {
+    "id": "tout-generation-mass",
+    "name": "Tout’ Génération Mass",
+    "city": "Le Moule",
+    "description": "Le comité carnavalesque du Moule annonce Tout’ Génération Mass parmi les groupes locaux du déboulé du 3 janvier 2027, avec Avan Van et Mas Moul Massif.",
+    "category": "Groupe",
+    "links": {
+      "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement"
+    },
+    "songs": [],
+    "aliases": [],
+    "palette": {
+      "bg": "#221402",
+      "paper": "#332312",
+      "accent": "#ffb078",
+      "heading": "#fff1cd",
+      "source": "éditoriale"
+    }
+  },
+  {
+    "id": "la-yonns-mass",
+    "name": "La-Yonn’s Mass",
+    "city": "Guadeloupe",
+    "description": "La-Yonn’s Mass figure dans le programme des 17 groupes de la première parade de Basse-Terre, au Champ d’Arbaud le 3 janvier 2027.",
+    "category": "Groupe",
+    "links": {
+      "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement"
+    },
+    "songs": [],
+    "aliases": [],
+    "palette": {
+      "bg": "#1a1731",
+      "paper": "#30254c",
+      "accent": "#dbb2ff",
+      "heading": "#fde8ad",
+      "source": "éditoriale"
+    }
+  },
+  {
+    "id": "goube-ni-mass",
+    "name": "Goubè Ni Mass",
+    "city": "Gourbeyre",
+    "description": "À Gourbeyre, Goubè Ni Mass associe le carnaval à des rencontres et à des échanges entre générations. Le groupe est annoncé à Basse-Terre le 3 janvier 2027.",
+    "category": "Groupe",
+    "links": {
+      "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement",
+      "Repères du groupe": "https://www.repertoire-national-des-associations.fr/browse/97113-gourbeyre/majorettes-twirlings-carnavals-defiles/W9G1012009/goube-ni-mass"
+    },
+    "songs": [],
+    "aliases": [],
+    "palette": {
+      "bg": "#042321",
+      "paper": "#0a3835",
+      "accent": "#9de7ba",
+      "heading": "#ffd5aa",
+      "source": "éditoriale"
+    }
+  },
+  {
+    "id": "ginger-mass",
+    "name": "Ginger Mass",
+    "city": "Capesterre-Belle-Eau",
+    "description": "Ginger Mass, association de Capesterre-Belle-Eau, rejoint les groupes invités à défiler au départ du Champ d’Arbaud à Basse-Terre le 3 janvier 2027.",
+    "category": "Groupe",
+    "links": {
+      "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement",
+      "Repères du groupe": "https://manafrance.org/association/ginger-mass-W9G1011537"
+    },
+    "songs": [],
+    "aliases": [],
+    "palette": {
+      "bg": "#27120c",
+      "paper": "#3e1a12",
+      "accent": "#ffa472",
+      "heading": "#ffeabe",
+      "source": "éditoriale"
+    }
+  },
+  {
+    "id": "tropik-vibes",
+    "name": "Tropik Vibes",
+    "city": "Gourbeyre",
+    "description": "Cette association de Gourbeyre fait découvrir la musique et la danse caribéennes. Sa participation au défilé de Basse-Terre est annoncée pour le 3 janvier 2027.",
+    "category": "Groupe",
+    "links": {
+      "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement",
+      "Repères du groupe": "https://assoce.fr/waldec/W9G1012374/TROPIK-VIBES"
+    },
+    "songs": [],
+    "aliases": [],
+    "palette": {
+      "bg": "#112414",
+      "paper": "#15391f",
+      "accent": "#d3ef75",
+      "heading": "#ffe6a3",
+      "source": "éditoriale"
+    }
   }
 ]
