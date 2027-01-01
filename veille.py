@@ -58,9 +58,11 @@ for gid,profile in read('visuels.json',{}).items():
   if u.startswith('https://'):urls['image/'+gid+'/'+kind]=u
 
 # Un document commun ne prouve pas la participation de chaque groupe qui le cite.
+urls['vouProgramme']='https://www.voukoum.com/dekatman-2016'
 by_url={u:k for k,u in urls.items()}
 direct_labels={'Site du groupe','Programme du groupe','Programme 2027','Calendrier du collectif','Instagram','Facebook'}
 official={g['links']['Site du groupe']:g['id'] for g in groups if g['links'].get('Site du groupe')}
+official[urls['vouProgramme']]='voukoum'
 def words(s):
  s=''.join(c for c in unicodedata.normalize('NFD',s.lower()) if not unicodedata.combining(c))
  return ' '.join(re.findall('[a-z0-9]+',s))
@@ -139,11 +141,18 @@ def press(result,node,source):
   rows=result['press'].setdefault(gid,[])
   if len(rows)<4 and not any(r['url']==url for r in rows):
    rows.append(dict(title=title[:170],date=published.strftime('%d/%m/%Y'),url=url))
+def vou_arrete(u,title):
+ if not same_site(u,urls['btArretes']) or not urlparse(u).path.lower().endswith('.pdf'):return None
+ label=words(title+' '+unquote(urlparse(u).path))
+ if 'voukoum' not in label.split() or not re.search(r'\b2027\b',label) or re.search(r'\b20(?!27)\d\d\b',label):return None
+ if not re.search(r'\b(deboule|dboul|defile|carnaval|konvwa|circulation|deambulation|vaval|parcours|vid|mas)\b',label):return None
+ return 'Ville de Basse-Terre · '+(' '.join(title.split()).removesuffix('Ouvrir').strip()[:145] or 'Arrêté Voukoum')
 def route_event(k,u,title,events):
  if not same_site(u,urls[k]) or not re.search(r'\.(geojson|gpx)$',u,re.I):return None
  label=words(title+' '+unquote(urlparse(u).path))
  if re.search(r'\b20(?!27)\d\d\b|\b(annule|reporte|suspendu|annulation|report|suspension)\b',label):return None
  gid=official.get(urls[k])
+ if k=='btArretes' and 'voukoum' in label.split():gid='voukoum'
  matches=[e for e in events if (k in e['refs'] or gid in e['participants'])
           and e['type'] in ('Parade','Déboulé') and len(norm(e['title']))>=6
           and (' '+words(e['title'])+' ') in (' '+label+' ') and e['date'][:4] in label]
@@ -218,6 +227,10 @@ if __name__=='__main__':
    try:u=urljoin(urls[k],tag['href'])
    except ValueError:continue
    title=tag.get_text(' ',strip=True)
+   if k=='btArretes':
+    title=tag.parent.get_text(' ',strip=True)[:240]
+    notice=vou_arrete(u,title)
+    if notice:result.setdefault('vouArretes',{})[notice]=u
    if '?' not in u and '#' not in u:announce(result,urls[k],title,u)
    if re.search(r'\.(geojson|gpx)$',u,re.I):paths.append((k,u,title))
  if docs.get('M'):

@@ -88,3 +88,29 @@
  .vk:has(.reportage) .vbar>div{display:grid;grid-template-columns:repeat(3,1fr);flex:1;gap:0;margin:0;padding:0}
  .vk:has(.reportage) .vbar button{font-size:13px}
 }
+
+.reportage #v-actus{scroll-margin-top:var(--nav);min-height:0}
+.vk .reportage #v-title{font-size:clamp(54px,6.6vw,92px);margin:18px 0 24px}
+.vk .reportage .vintro h2{font-size:clamp(22px,2.1vw,32px);line-height:1.13;color:#fff4db;margin:8px 0}
+.reportage .vintro .vcap{color:var(--mint);letter-spacing:.07em}
+.reportage .vintro p{font-size:17px;margin:0 0 16px}
+.reportage .vintro small,.reportage #v-culture small{display:block;color:#c0d7dc;font-size:14px;line-height:1.45;margin:12px 0 0}
+.reportage .vactions a{padding:12px 14px}
+.reportage #vmap .vnumber{background:#09232e;border-radius:50%;border:2px solid white;color:white;text-align:center;font:bold 15px/26px system-ui;box-shadow:0 2px 6px #0005}
+.reportage #vmap .leaflet-popup-content a{color:#006374;text-decoration:underline;display:block;padding:10px 0}
+.vk #vinfo .vsources a{background:transparent;color:var(--mint);border:0;text-decoration:underline;padding:4px 0}
+.reportage .songs{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+.reportage .songs a{background:var(--sea);padding:14px;border-radius:9px}
+.reportage #v-culture small{margin-bottom:36px}
+.reportage #v-portrait>p{max-width:60ch;font:20px/1.5 Georgia,serif}
+@media(max-width:850px){
+ .reportage #v-actus .vphoto{height:clamp(160px,48vw,275px)}
+ .vk .reportage #v-title{font-size:clamp(46px,13vw,68px);margin:8px 0 14px}
+ .reportage .vintro p{font-size:16px}
+ .reportage .vintro .vtimes{margin:10px 0}
+ .reportage .vintro .vcap{font-size:11px}
+ .reportage #vmap{grid-row:1;min-height:285px}
+ .reportage #vinfo{grid-row:2}
+ .reportage .vactions a{padding-inline:6px}
+}
+.reportage .vlinks:empty{display:none}
