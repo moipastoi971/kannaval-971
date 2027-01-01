@@ -86,7 +86,8 @@
     "links": {
       "Programme de Marie-Galante": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
       "RCI": "https://rci.fm/guadeloupe/infos/Societe/Marie-Galante-la-tradition-du-Ben-Demare-respectee-par-les-membres-de-Yon-de-Mas",
-      "Agenda de l’île": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/"
+      "Agenda de l’île": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
+      "Facebook": "https://www.facebook.com/yonndemas/"
     },
     "songs": [],
     "aliases": [
@@ -133,7 +134,8 @@
     "links": {
       "Programme de Marie-Galante": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
       "Annuaire associatif": "https://www.cerfapp.fr/associations/guadeloupe/guadeloupe/grand-bourg/samba-w9g2000742",
-      "Agenda de l’île": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/"
+      "Agenda de l’île": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
+      "Facebook": "https://www.facebook.com/samba971/"
     },
     "songs": [],
     "aliases": [],
@@ -222,7 +224,8 @@
     "description": "Cette formation à caisses claires du Moule défile aussi hors des centres-villes. Pour la saison 2027, une sortie est annoncée dans les allées du Jardin de Valombreuse à Petit-Bourg.",
     "links": {
       "Annuaire associatif": "https://assoce.fr/waldec/W9G2001974/ASSOCIATION-EXPLOSION-V-",
-      "Programme du jardin": "https://www.zoodeguadeloupe.com/blog/carnaval-guadeloupe"
+      "Programme du jardin": "https://www.zoodeguadeloupe.com/blog/carnaval-guadeloupe",
+      "Facebook": "https://www.facebook.com/explosionvofficiel/"
     },
     "songs": [],
     "aliases": [],
@@ -413,10 +416,14 @@
     "description": "Le Pwen fait partie des groupes à po qui animent les déboulés en Guadeloupe. Leurs tambours à peau donnent le rythme aux marcheurs et aux chants collectifs.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Portrait · The Link Fwi": "https://thelinkfwi.fr/istwa-a-mas-le-point-dinterrogation-35-ans-de-musique-mas/"
     },
     "songs": [],
-    "aliases": [],
+    "aliases": [
+      "Le Point d’interrogation",
+      "Pwen La"
+    ],
     "category": "Groupe",
     "palette": {
       "bg": "#0b1419",
@@ -436,7 +443,8 @@
       "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
       "Festival": "https://karibbeanfestimas.com/artiste-et-invite/vim/",
       "Apple Music": "https://music.apple.com/fr/artist/vim/1580395765",
-      "Repère documentaire": "https://thelinkfwi.fr/istwa-a-mas-vim-lheure-de-la-transmission/"
+      "Repère documentaire": "https://thelinkfwi.fr/istwa-a-mas-vim-lheure-de-la-transmission/",
+      "Facebook": "https://www.facebook.com/vim971/"
     },
     "songs": [
       "Vim ka vin",
@@ -484,7 +492,8 @@
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
       "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
-      "RCI": "https://rci.fm/guadeloupe/infos/Culture/VIDEO-5-choses-savoir-sur-les-groupes-peaux"
+      "RCI": "https://rci.fm/guadeloupe/infos/Culture/VIDEO-5-choses-savoir-sur-les-groupes-peaux",
+      "Facebook": "https://www.facebook.com/p/Mas-a-Wobècarenage-100032983286251/"
     },
     "songs": [],
     "aliases": [],
@@ -547,7 +556,8 @@
     "description": "Oüaliapa fait partie des groupes à po qui animent les déboulés à Goyave. Leurs tambours à peau donnent le rythme aux marcheurs et aux chants collectifs.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Facebook": "https://www.facebook.com/oualiapa/"
     },
     "songs": [],
     "aliases": [],
@@ -804,7 +814,7 @@
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
       "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
       "Repère documentaire": "https://www.lesilesdeguadeloupe.com/commerce-service/mas-an-mas-vin-joue/",
-      "Facebook": "https://www.facebook.com/masan.mas.7/",
+      "Facebook": "https://www.facebook.com/masanmas971/",
       "Instagram": "https://www.instagram.com/masanmas97121/"
     },
     "songs": [],
@@ -968,7 +978,8 @@
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
       "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
-      "Repère documentaire": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre"
+      "Repère documentaire": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre",
+      "Facebook": "https://www.facebook.com/avanvanofficiel/"
     },
     "songs": [],
     "aliases": [],
@@ -1138,7 +1149,8 @@
     "description": "Pikanga appartient aux formations à caisses claires du carnaval à Baie-Mahault. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Facebook": "https://www.facebook.com/pikangaofficiel/"
     },
     "songs": [],
     "aliases": [],
@@ -1328,7 +1340,8 @@
     "description": "Golden star 114 appartient aux formations à caisses claires du carnaval à Trois-Rivières. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Facebook": "https://www.facebook.com/goldenstar114officiel/"
     },
     "songs": [],
     "aliases": [],
@@ -1390,7 +1403,8 @@
     "description": "Akwarel appartient aux formations à caisses claires du carnaval à Baillif. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Facebook": "https://www.facebook.com/akwarelofficiel/"
     },
     "songs": [],
     "aliases": [],
@@ -1598,7 +1612,8 @@
     "description": "Arioka appartient aux formations à caisses claires du carnaval à Gourbeyre. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Facebook": "https://www.facebook.com/ariokaofficiel/"
     },
     "songs": [],
     "aliases": [],
@@ -2025,7 +2040,8 @@
     "category": "Groupe",
     "links": {
       "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement",
-      "Repères du groupe": "https://www.lenordguadeloupe.com/blog/top-depart-pour-le-carnaval-de-guadeloupe/"
+      "Repères du groupe": "https://www.lenordguadeloupe.com/blog/top-depart-pour-le-carnaval-de-guadeloupe/",
+      "Facebook": "https://www.facebook.com/masmoulmassifofficiel/"
     },
     "songs": [],
     "aliases": [

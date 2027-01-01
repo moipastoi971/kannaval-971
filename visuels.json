@@ -463,8 +463,27 @@
         "credit": "Kariculture · Reportage",
         "alt": "Le groupe VIM portait des sous-vêtements originaux confectionnés avec des masques...",
         "type": "Photo"
+      },
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2026/03/VIM-5-1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/istwa-a-mas-vim-lheure-de-la-transmission/",
+        "credit": "The Link Fwi · Reportage 2026",
+        "type": "Photo",
+        "alt": "VIM · 2026"
+      },
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2026/03/VIM-6-1321x1080.jpg",
+        "source": "https://thelinkfwi.fr/istwa-a-mas-vim-lheure-de-la-transmission/",
+        "credit": "The Link Fwi · Reportage 2026",
+        "type": "Photo",
+        "alt": "VIM · 2026"
       }
-    ]
+    ],
+    "avatar": {
+      "url": "images/vim-profil.jpg",
+      "source": "https://www.facebook.com/vim971/",
+      "credit": "Photo de profil · Facebook · VIM"
+    }
   },
   "kongo-karayib": {
     "gallery": {
@@ -546,6 +565,11 @@
       "source": "https://rci.fm/guadeloupe/infos/Societe/Marie-Galante-la-tradition-du-Ben-Demare-respectee-par-les-membres-de-Yon-de-Mas",
       "credit": "RCI Guadeloupe · Ben Démaré à Marie-Galante, 1er janvier 2026",
       "type": "Photo"
+    },
+    "logo": {
+      "url": "images/yon-de-mas-logo.jpg",
+      "source": "https://www.facebook.com/yonndemas/",
+      "credit": "Logo · Facebook · Yon dé Mas"
     }
   },
   "k-mawon": {
@@ -664,7 +688,12 @@
         "credit": "Comité du tourisme des îles de Guadeloupe",
         "type": "Photo"
       }
-    ]
+    ],
+    "avatar": {
+      "url": "images/mas-an-mas-profil.jpg",
+      "source": "https://www.facebook.com/masanmas971/",
+      "credit": "Photo de profil · Facebook · Mas An Mas"
+    }
   },
   "senat-all-star": {
     "gallery": {
@@ -720,6 +749,11 @@
       "credit": "Tiracoon · Carnaval 2013",
       "type": "Photo",
       "alt": "Avan Van · Tiracoon · Carnaval 2013"
+    },
+    "logo": {
+      "url": "images/avan-van-logo.jpg",
+      "source": "https://www.facebook.com/avanvanofficiel/",
+      "credit": "Logo au ruban rose · Facebook · Avan Van"
     }
   },
   "waka": {
@@ -778,7 +812,12 @@
         "credit": "Kariculture · Mas Moul Massif",
         "type": "Photo"
       }
-    ]
+    ],
+    "logo": {
+      "url": "images/mas-moul-massif-logo.jpg",
+      "source": "https://www.facebook.com/masmoulmassifofficiel/",
+      "credit": "Logo · Facebook · Mas Moul Massif"
+    }
   },
   "mas-a-wobe": {
     "cover": {
@@ -796,7 +835,12 @@
         "alt": "Dans le groupe de carnaval \"Mas a Wobè\", les gens se déguisent comme ils veulent...",
         "type": "Photo"
       }
-    ]
+    ],
+    "logo": {
+      "url": "images/mas-a-wobe-logo.jpg",
+      "source": "https://www.facebook.com/p/Mas-a-Wobècarenage-100032983286251/",
+      "credit": "Logo · Facebook · Mas a Wobè"
+    }
   },
   "ka-mass-ka": {
     "cover": {
@@ -866,7 +910,16 @@
       "credit": "Tiracoon · Carnaval 2013",
       "type": "Photo",
       "alt": "Akwarel · Tiracoon · Carnaval 2013"
-    }
+    },
+    "photos": [
+      {
+        "url": "images/akwarel-profil.jpg",
+        "source": "https://www.facebook.com/akwarelofficiel/",
+        "credit": "Photo de profil · Facebook · Akwarel",
+        "type": "Photo",
+        "alt": "Akwarel · Baillif"
+      }
+    ]
   },
   "golden-star-114": {
     "cover": {
@@ -875,7 +928,16 @@
       "credit": "Tiracoon · Carnaval 2013",
       "type": "Photo",
       "alt": "Golden star 114 · Tiracoon · Carnaval 2013"
-    }
+    },
+    "photos": [
+      {
+        "url": "images/golden-star-114-profil.jpg",
+        "source": "https://www.facebook.com/goldenstar114officiel/",
+        "credit": "Photo de profil · Facebook · Golden star 114",
+        "type": "Photo",
+        "alt": "Golden star 114 · Trois-Rivières"
+      }
+    ]
   },
   "foud-la": {
     "cover": {
@@ -902,6 +964,11 @@
       "credit": "RCI Guadeloupe · Parade de Goyave 2025",
       "type": "Photo",
       "alt": "Arioka · RCI Guadeloupe · Parade de Goyave 2025"
+    },
+    "logo": {
+      "url": "images/arioka-logo.jpg",
+      "source": "https://www.facebook.com/ariokaofficiel/",
+      "credit": "Logo de Noël · Facebook · Arioka"
     }
   },
   "soleil-d-argent": {
@@ -929,6 +996,11 @@
       "credit": "Tiracoon · Carnaval 2014",
       "type": "Photo",
       "alt": "Pikanga · Tiracoon · Carnaval 2014"
+    },
+    "logo": {
+      "url": "images/pikanga-logo.jpg",
+      "source": "https://www.facebook.com/pikangaofficiel/",
+      "credit": "Logo · Facebook · Pikanga"
     }
   },
   "magma": {
@@ -992,7 +1064,12 @@
         "type": "Photo",
         "alt": "Explosion V · Ti blog an nou · Carnaval 2012"
       }
-    ]
+    ],
+    "logo": {
+      "url": "images/explosion-v-logo.jpg",
+      "source": "https://www.facebook.com/explosionvofficiel/",
+      "credit": "Logo · Facebook · Explosion V"
+    }
   },
   "karukera-star": {
     "cover": {
@@ -1045,6 +1122,49 @@
         "credit": "Ti blog an nou · Carnaval 2012",
         "type": "Photo",
         "alt": "Lyannaj · Ti blog an nou · Carnaval 2012"
+      }
+    ]
+  },
+  "oualiapa": {
+    "cover": {
+      "url": "images/oualiapa-profil.jpg",
+      "source": "https://www.facebook.com/oualiapa/",
+      "credit": "Photo de profil · Facebook · Oüaliapa",
+      "type": "Photo",
+      "alt": "Oüaliapa · Goyave"
+    }
+  },
+  "samba": {
+    "cover": {
+      "url": "images/samba-profil.jpg",
+      "source": "https://www.facebook.com/samba971/",
+      "credit": "Photo de profil · Facebook · Samba",
+      "type": "Photo",
+      "alt": "Samba · Grand-Bourg"
+    }
+  },
+  "le-pwen": {
+    "cover": {
+      "url": "https://thelinkfwi.fr/wp-content/uploads/2025/03/Pwen-La-4-1620x1080.jpg",
+      "source": "https://thelinkfwi.fr/istwa-a-mas-le-point-dinterrogation-35-ans-de-musique-mas/",
+      "credit": "The Link Fwi · Reportage 2025",
+      "type": "Photo",
+      "alt": "Le Pwen · 2025"
+    },
+    "photos": [
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2025/03/Pwen-La-5-1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/istwa-a-mas-le-point-dinterrogation-35-ans-de-musique-mas/",
+        "credit": "The Link Fwi · Reportage 2025",
+        "type": "Photo",
+        "alt": "Le Pwen · 2025"
+      },
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2025/03/Pwen-La-1-1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/istwa-a-mas-le-point-dinterrogation-35-ans-de-musique-mas/",
+        "credit": "The Link Fwi · Reportage 2025",
+        "type": "Photo",
+        "alt": "Le Pwen · 2025"
       }
     ]
   }
