@@ -1,0 +1,90 @@
+/* Le portrait garde les couleurs de la fiche du mouvement. */
+.vk .reportage{padding:0 0 30px;background:#09232e;--pad:clamp(20px,3.8vw,60px)}
+.reportage .vhero{position:relative;display:grid;grid-template-columns:45% 55%;min-height:clamp(455px,41vw,595px);isolation:isolate;gap:0;overflow:hidden;border-radius:16px 16px 0 0}
+.reportage .vphoto{position:absolute;inset:0 0 0 auto;width:72%;height:100%;min-height:0;border-radius:0;z-index:-1;grid-area:auto}
+.reportage .vphoto:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#09232e 0%,#09232edb 12%,#09232e38 41%,transparent 68%),linear-gradient(0deg,#09232e90,transparent 28%)}
+.reportage .vphoto img{object-position:55% 40%}
+.reportage .vbrand{display:block;grid-area:1/1;padding:var(--pad) 0 var(--pad) var(--pad);position:relative}
+.reportage .vid{display:flex;align-items:center;gap:15px}
+.reportage .vemblem{position:static;width:48px;height:48px;margin:0}
+.reportage .vsub,.reportage .vcap{letter-spacing:.11em;text-transform:uppercase;font-size:12px;padding:0}
+.vk .reportage #v-title{font-size:clamp(66px,8.35vw,121px);line-height:1;letter-spacing:-.065em;margin:28px 0 20px;color:#ffebc8}
+.reportage #v-title span{display:block;margin-top:8px;font:italic 400 clamp(32px,3.6vw,52px)/1.13 Georgia,serif;letter-spacing:-.045em;color:var(--sand)}
+.reportage .vintro p{max-width:39ch;font:19px/1.53 system-ui;color:#f8f6ea;text-wrap:pretty;margin:0 0 24px}
+.vk .reportage .vactions{display:flex;flex-wrap:wrap;gap:10px}
+.vk .reportage .vactions button{width:auto;margin:0;padding:10px 18px}
+.reportage .vgallery{grid-area:auto;position:absolute;bottom:20px;right:24px;padding:2px;background:#071a25e8;border-radius:30px;gap:10px;color:white;font-variant-numeric:tabular-nums}
+.reportage .vgallery:before{display:none}
+.vk .reportage .vgallery button{border:0;border-radius:50%;background:none;color:var(--sand)}
+.reportage :is(.vblock,.vlead){margin-inline:var(--pad)}
+.reportage .vlead{margin-top:0;padding-top:24px}
+.reportage .vstory,.reportage .vdiscs{font-size:17px}
+.reportage .vby{display:flex;flex-wrap:wrap;gap:5px 17px;font-size:13px;color:var(--dim);margin-bottom:28px}
+.reportage .vby b{color:var(--mint)}
+.reportage .vchapter{display:grid;grid-template-columns:1.28fr 1fr;gap:clamp(28px,5vw,86px);align-items:center}
+.reportage .vchapter p,.reportage .vdiscs>p{font:clamp(18px,1.48vw,21px)/1.62 Georgia,serif;color:#e3edef;margin:18px 0;text-wrap:pretty}
+.reportage .vchapter .vopening:first-letter{float:left;font:700 72px/.88 Fraunces,Georgia,serif;color:var(--sand);padding:4px 9px 0 0}
+.reportage .vchapter figure{margin:0;min-width:0}
+.reportage .vchapter img{display:block;width:100%;border-radius:8px;max-height:620px;object-fit:cover}
+.reportage .vchapter figcaption{font-size:13px;line-height:1.5;color:var(--dim);margin-top:10px}
+.reportage .vchapter blockquote{margin:26px 0;padding-left:22px;border-left:3px solid var(--mint);font:italic 400 clamp(26px,2.4vw,36px)/1.2 Georgia,serif;color:var(--sand)}
+.reportage .vchapter cite{display:block;font:14px/1.4 system-ui;margin-top:6px}
+.reportage .vchapter a,.reportage .vfoot a{font:600 14px/1.45 system-ui;margin-right:15px}
+.reportage .vother{grid-template-columns:1fr 1.28fr;margin-top:55px}
+.reportage .vother figure{grid-area:1/1}
+.reportage .vdiscs>p{max-width:66ch}
+.reportage #v-records{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin:24px 0 16px}
+.vk .reportage #v-records button{display:flex;flex-direction:column;align-items:start;gap:11px;text-align:left;color:var(--dim);font:600 14px/1.3 system-ui;padding:0 0 10px;border-bottom:3px solid transparent;border-radius:0}
+.vk .reportage #v-records button[aria-pressed=true]{border-color:var(--mint);color:var(--mint)}
+.reportage #v-records img{width:100%;aspect-ratio:1;object-fit:contain;background:#071a25;border-radius:5px;box-shadow:0 8px 18px #0005}
+.reportage #v-records button:hover img{outline:2px solid var(--sand)}
+.reportage #v-liner{display:grid;grid-template-columns:1fr 1.7fr;gap:12px 32px;padding:26px;border-radius:10px;background:var(--sea)}
+.reportage #v-liner p{margin:0}
+.reportage .vfoot{margin-top:9px}
+.reportage .vbridge{display:flex;gap:12px;flex-wrap:wrap}
+.vk .reportage .vbridge button{background:var(--sea);padding:12px 18px;border:1px solid var(--line);text-align:left}
+.vk .reportage h3{text-transform:none;border:none;padding:0}
+.vk .reportage .vnews h3{margin:10px 0}
+@media(max-width:900px){
+ .reportage .vhero{display:flex;flex-direction:column;min-height:0;align-items:stretch}
+ .reportage .vphoto{position:relative;width:100%;height:clamp(220px,70vw,410px);max-height:none;aspect-ratio:auto}
+ .reportage .vphoto:after{background:linear-gradient(0deg,#09232e 0%,#09232eb0 12%,transparent 55%)}
+ .reportage .vgallery{top:12px;right:12px;bottom:auto;gap:4px}
+ .reportage .vbrand{margin-top:-62px;padding:0 var(--pad)}
+ .reportage .vid{gap:10px}
+ .reportage .vemblem{width:42px;height:42px}
+ .reportage .vsub{font-size:11px;color:#fef8e6;text-shadow:0 1px 5px #071a25}
+ .vk .reportage #v-title{font-size:clamp(49px,15.2vw,82px);margin:10px 0 14px}
+ .reportage #v-title span{font-size:clamp(27px,7vw,39px);margin-top:4px}
+ .reportage .vintro p{font-size:16px;margin-bottom:16px;max-width:60ch}
+ .vk .reportage .vactions button{padding:10px 12px;font-size:14px;flex:1 1 auto}
+ .reportage .vchapter,.reportage #v-liner{grid-template-columns:1fr;gap:16px}
+ .reportage .vchapter img{max-height:420px;object-position:50% 35%}
+ .reportage .vother{margin-top:28px}
+ .reportage .vother figure{grid-area:auto}
+ .reportage #v-records{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px}
+ .vk .reportage #v-records button{font-size:13px}
+ .reportage #v-liner{padding:18px;gap:6px}
+ .reportage .vlead{padding-top:20px}
+ .reportage .vby{margin-bottom:22px}
+ .reportage .vblock{padding-top:26px}
+ .reportage .vchapter p{margin:14px 0}
+}
+@media(max-width:420px){
+ .vk .reportage{--pad:16px}
+ .vk:has(.reportage) .vbar>div{gap:12px;padding-right:10px}
+ .vk:has(.reportage) #vback{font-size:0}
+ .vk:has(.reportage) #vback span{font-size:22px}
+ .vk:has(.reportage) .vbar{padding-right:65px}
+ .vk:has(.reportage) .vbar button{font-size:12px}
+ .reportage .vchapter cite a{font-size:13px}
+}
+
+.reportage em{color:var(--sand)}
+.reportage .vcredit{color:var(--dim);font-size:14px}
+.reportage #v-liner{scroll-margin-bottom:20px}
+@media(max-width:500px){
+ dialog.vk:has(.reportage){--nav:calc(89px + env(safe-area-inset-top,0px))}
+ .vk:has(.reportage) .vbar>div{display:grid;grid-template-columns:repeat(3,1fr);flex:1;gap:0;margin:0;padding:0}
+ .vk:has(.reportage) .vbar button{font-size:13px}
+}

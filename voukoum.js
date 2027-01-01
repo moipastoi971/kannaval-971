@@ -2,6 +2,8 @@
 let vouMap,vouLife;
 function renderVoukoum(g,pick,live=false){
  const wall=live&&$('#group-wall'),top=dlg.scrollTop,focus=document.activeElement,hash=location.hash;
+ const prevRecord=live&&$('#v-records button[aria-pressed=true]')?.dataset.album;
+ const prevSlide=live&&$('.vgallery span')?.textContent.split(' ')[0];
  const prevMonth=live&&$('#vfilters [aria-pressed=true]')?.dataset.month;
  leaveProfile();vouLife=new AbortController();
  const events=data.events.filter(e=>within(e,g)).sort((a,b)=>a.date.localeCompare(b.date));
@@ -25,21 +27,57 @@ function renderVoukoum(g,pick,live=false){
  const feature=(e,label)=>`<button class="vfeature" data-vdate="${safe(e.id)}">
  <span class="vday"><strong>${e.date.slice(-2)}</strong>${new Date(e.date+'T12:00Z').toLocaleString('fr',{month:'short'})}</span>
  <span><span class="vtag">${label} · ${safe(clock(e))}</span><b>${safe(e.title)}</b><small>${safe(place(e))}</small></span><i>→</i></button>`;
- const slides=[[cover?.url||photos[2],'Les mas en rubans dans les rues de Basse-Terre'],[photos[2],'Les tambours de Voukoum'],['https://static.wixstatic.com/media/f2e19d_229203ce39d84386a1df10533ea18388~mv2.jpg','Les mas dans la rue'],['https://static.wixstatic.com/media/f2e19d_18525634e8154cf79592a0aee53d68f2~mv2.jpg','Les rubans multicolores du défilé']];
- panel.innerHTML=`<div class="vbar"><button id="vback"><span>←</span> Groupes</button><div>${[['actus','Actus'],['route','Parcours'],['agenda','Agenda'],['culture','Mizik'],['mur','Photos']].map(([id,t])=>`<button data-j="${id}">${t}</button>`).join('')}</div></div>
- <div class="vshell"><div class="vhero">
+ const slides=[[photos[2],'Tambours et rubans sous les palmes'],[cover?.url||photos[2],'Les mas en rubans dans les rues de Basse-Terre'],['https://static.wixstatic.com/media/f2e19d_229203ce39d84386a1df10533ea18388~mv2.jpg','Les mas dans la rue'],['https://static.wixstatic.com/media/f2e19d_18525634e8154cf79592a0aee53d68f2~mv2.jpg','Les rubans multicolores du défilé']];
+ const press=site+'_files/ugd/f2e19d_5e485676d65d46e8bcfead4a749f3cc6.pdf';
+ const discs=[
+  [25,'Live An Lari La','En public · Badibou','Cinquante musiciens et deux morceaux, An Lari-la et Trans-la. Pour les enregistrer, Voukoum joue dehors, dans son quartier.','vierge-c1lki'],
+  [29,'On Larel, On Lespri','1996 · Neuf titres','Sur ce disque produit par le mouvement, le gro siwo côtoie le kaladja, le mayolè et le léwòz. Parmi les titres, Chimen et Manno.','cd-on-larel-on-lespwi'],
+  [27,'Lokans’ é Repriz','1999 · Aksidan épi Voukoum','À 77 ans, Sylvanie Mola, dite Aksidan, tient le premier rôle. Voukoum accompagne cette improvisatrice du bèlè de Basse-Terre, qui puise ses histoires dans la vie du voisinage.','cd-aksidan-pi-voukoum'],
+  [21,'Sé tan nou','2009 · Avec Akiyo','Le dossier de presse raconte la rencontre de Voukoum et d’Akiyo sur ce disque consacré à la mobilisation du Liyannaj Kont Pwofitasyon en Guadeloupe.','cd-liyannaj-kont-pwofitasyon'],
+  [23,'Ansanm Ansanm Kont Sida','2010 · Prévention','Karuk Interface produit ce disque sur une musique de Voukoum. La campagne de prévention du sida s’adresse notamment aux personnes sourdes et malentendantes.','cd-ansanm-ansanm-kont-sida'],
+  [19,'Kwayandiz é Trans’','Studio · Bas-du-Bourg','Rue Mallian, cent musiciens participent à cet enregistrement chez Christian Yéyé, au studio An Ti Kabin’ La.','cd-kwayandiz-e-trans']
+ ];
+ const art={"1": "https://static.wixstatic.com/media/f2e19d_d1c249287613402da7034104db4de86f.gif", "12": "https://static.wixstatic.com/media/f2e19d_0632dcb7127c4fa785ac22a47ab3e5f3~mv2.jpg", "15": "https://static.wixstatic.com/media/f2e19d_e40570d496734233ae8bf46e1482a89d.gif", "19": "https://static.wixstatic.com/media/f2e19d_90a8568606244bccbab7689d6e27416e.gif", "21": "https://static.wixstatic.com/media/f2e19d_7b0ff9d3492c434492e28b94949ad101.jpg", "23": "https://static.wixstatic.com/media/f2e19d_21a2e2bc0b23402980af63ee1cd04d53.jpg", "25": "https://static.wixstatic.com/media/f2e19d_4905a2393cde4c94923d4c9421ae5c35.gif", "27": "https://static.wixstatic.com/media/f2e19d_7b867477d8d744b1bc9cd958e1e22eff.gif", "29": "https://static.wixstatic.com/media/f2e19d_0c138db4181c4a4bb6f6b2c4243b8497.gif"};
+ const photoTag=(i,alt)=>`<img loading="lazy" src="${art[i]}" alt="${safe(alt)}" referrerpolicy="no-referrer">`;
+ panel.innerHTML=`<div class="vbar"><button id="vback" aria-label="Retour aux groupes"><span>←</span> Groupes</button><div>${[['portrait','Portrait'],['culture','Disques'],['actus','Actus'],['route','Parcours'],['agenda','Agenda'],['mur','Photos']].map(([id,t])=>`<button data-j="${id}">${t}</button>`).join('')}</div></div>
+ <div class="vshell reportage"><div class="vhero">
  <div class="vphoto"><img alt="${slides[0][1]}" src="${safe(slides[0][0])}" referrerpolicy="no-referrer" fetchpriority="high"></div>
  <div class="vbrand">
  <div class="vid">${logo?`<img class="vemblem" src="${safe(logo.url)}" referrerpolicy="no-referrer" alt="Emblème de Voukoum">`:''}
- <div class="vsub">Mouvman Kiltirèl Gwadloup</div><h1 id="v-title">Voukoum</h1>
- <div class="vloc">Badibou, Basse-Terre · Depuis 1988</div></div>
- <div class="vintro"><p>Du lakou à la rue, suis les mas de Voukoum au son des tambours.</p>
- ${upcoming.length?`<p class="vsoon">${date(first)} · ${safe(clock(first))}<br>${safe(first.title)}</p>`:''}
- ${go(first,first.type==='Déboulé'?'Horaires et parcours':'Voir le rendez-vous')}<button class="vpost" data-j="mur">Publier une photo</button>
- <a href="https://www.voukoum.com/" rel="noopener noreferrer" target="_blank">Site de Voukoum ↗</a></div></div>
-  <div class="vgallery"><button aria-label="Photo précédente">‹</button><span aria-live="polite">1 / 4</span><button aria-label="Photo suivante">›</button></div></div>
- <div class="vlead">${feature(first,upcoming.length?'Prochain rendez-vous':'Dernière sortie')}${parade!==first?feature(parade,'Prochain déboulé'):upcoming[1]?feature(upcoming[1],'À suivre'):''}</div>
-  <div id="v-actus" class="vblock"><div class="vcap">Carnaval 2027</div><h2>Les actus de Voukoum</h2>
+ <div class="vsub">Portrait musical &nbsp; / &nbsp; Basse-Terre</div></div>
+ <h1 id="v-title">Voukoum<span>La rue pour studio</span></h1>
+ <div class="vintro"><p>Cinquante musiciens, deux morceaux et, pour salle d’enregistrement, une rue de Badibou. Sur <em>An Lari La</em>, Voukoum fait entrer son quartier dans le disque.</p>
+ <div class="vactions"><button class="vact" data-j="portrait">Lire le portrait ↓</button><button data-j="culture">Les six disques</button></div></div></div>
+ <div class="vgallery"><button aria-label="Photo précédente">‹</button><span aria-live="polite">1 / 4</span><button aria-label="Photo suivante">›</button></div></div>
+  <div class="vlead">${feature(first,upcoming.length?'Prochain rendez-vous':'Dernière sortie')}${parade!==first?feature(parade,'Prochain déboulé'):upcoming[1]?feature(upcoming[1],'À suivre'):''}</div>
+ <div class="vblock vstory" id="v-portrait">
+ <div class="vby"><b>Kannaval 971</b> <span>1ᵉʳ janvier 2027</span> <span>Portrait d’après les archives de Voukoum</span></div>
+ <div class="vchapter">
+ <div><h2>Après le feu de Vaval</h2>
+ <p class="vopening">On venait de brûler Vaval. À Basse-Terre, le carnaval de 1988 était fini. Pour les habitants réunis le 20 mars au Bas-du-Bourg, il restait une question à régler. Qui allait décider de la culture du quartier ?</p>
+ <p>Dans le récit qu’en fait le mouvement, c’est à cette réunion que les gens de Badibou entendent pour la première fois le nom de Voukoum. Le mot évoque le chahut, le tapage. Le Mouvman Kiltirèl Gwadloup tient à préciser ce qu’il entend par là.</p>
+ <blockquote>« C’est un désordre organisé, pas une anarchie »<cite>${link(site+'about','Voukoum, historique du mouvement')}</cite></blockquote>
+ <p>La première mise à l’épreuve a lieu au carnaval de 1989. Cette année-là, le mouvement se constitue aussi en association. Il se donne deux chantiers qui se rejoignent dans la rue, la recherche sur les mas traditionnels et la pratique de la <em>mizik a mas gro siwo</em> de Basse-Terre.</p></div>
+ <figure><img loading="lazy" src="${photos[0]}" alt="Le drapeau rouge de Voukoum au-dessus du cortège" referrerpolicy="no-referrer"><figcaption>Le nom du mouvement au-dessus du cortège. Photo publiée par Voukoum.</figcaption></figure></div>
+ <div class="vchapter vother"><div><h2>Comment faire marcher un tambour ?</h2>
+ <p>Un ka à porter sur la durée d’un déboulé, c’est une question de poids et d’encombrement. Les musiciens de Voukoum en réduisent le format, prennent des baguettes et adaptent à ces instruments les sept rythmes de base du gwoka.</p>
+ <p>Leur dossier de presse raconte ce que les enfants apprennent en atelier, dès cinq ans. Avant de jouer, il y a de quoi fabriquer. Sur la liste du matériel, on trouve des fûts métalliques, des cercles de fer, des cordes de marin et des peaux de chèvre. Un peu plus bas, des manches à balai et des tringles à rideaux.</p>
+ <p>La leçon passe ensuite d’un registre à l’autre. On distingue la basse, le médium qui chante, celui qui accompagne, puis l’aigu. Le chacha et la conque de lambi ont aussi leur place dans cet orchestre de marche.</p>
+ <div class="vfoot">${link(site+'genese','La genèse du groupe')} ${link(press+'#page=8','Ateliers, pages 8 et 9')}</div></div>
+ <figure>${photoTag(1,'Tambours de différentes tailles réunis autour de fleurs')}<figcaption>Les peaux tournées vers l’objectif, les tambours laissent voir leurs différences de diamètre. Archives de Voukoum.</figcaption></figure></div>
+ </div>
+ <div class="vblock vdiscs" id="v-culture"><div class="vcap">Discographie du mouvement</div><div class="vhead"><h2>Du trottoir au studio</h2>${link(g.links['Apple Music'],'Écouter sur Apple Music')}</div>
+ <p>Pour <em>Live An Lari La</em>, cinquante musiciens jouent en pleine rue. Pour <em>Kwayandiz é Trans’</em>, ils sont cent en studio. Entre les deux, on reste au Bas-du-Bourg.</p>
+ <div id="v-records" role="group" aria-label="Choisir une pochette pour lire sa notice">${discs.map(([i,title],n)=>`<button data-album="${n}" aria-pressed="false" aria-controls="v-liner">${photoTag(i,'')}<span>${safe(title)}</span></button>`).join('')}</div>
+ <div id="v-liner" aria-live="polite"></div><div class="vfoot">${link(site+'untitled','Les pochettes et les versos')} ${link(press+'#page=10','Discographie, pages 10 à 14')}</div></div>
+ <div class="vblock vstory vfinal"><div class="vchapter"><div><div class="vcap">Le répertoire vivant</div><h2>Ce que le mas garde en mémoire</h2>
+ <p>Sur le disque de 1999, une voix mène la danse. Celle d’Aksidan, Charlotte Sylvanie Mola à l’état civil. À 77 ans, cette spécialiste du bèlè improvise sur les petits événements du quotidien. Une histoire entre voisins suffit à faire chanson. Cette fois, Voukoum accompagne.</p>
+ <p>Dans la rue aussi, le mouvement sait à qui il doit ses gestes. Le 10 janvier 2027, le <em>Mas-a-Kongo</em> rend hommage à Guy Pommier, une figure de la danse sur bâton. Voukoum rappelle que ce mas a d’abord servi à tourner en dérision les travailleurs congolais engagés en Guadeloupe. Le groupe y lit aujourd’hui une forme d’insoumission.</p>
+ <p>Le 19 février 2027, Aksidan aurait eu 105 ans. Pour son anniversaire, Voukoum annonce un konvwa au cimetière à 16 h, puis un repas au local à 17 h 30. À Badibou, le carnaval continue après les cendres.</p>
+ <div class="vfoot">${link(site+'mas-a-kongo-guy-pommier','Le récit du Mas-a-Kongo')} ${link(site+'cd-aksidan-pi-voukoum','Aksidan et le bèlè')}</div></div>
+ <figure>${photoTag(12,'Le cortège du Mas-a-Kongo, bandeaux rouges autour des têtes')}<figcaption>Les bandeaux rouges du Mas-a-Kongo. Photo tirée de la page consacrée à Guy Pommier, sur le site de Voukoum.</figcaption></figure></div>
+ <div class="vbridge">${events.filter(e=>['vou0110','vou0219'].includes(e.id)).map(e=>go(e,date(e)+' · '+safe(e.title))).join('')}</div></div>
+   <div id="v-actus" class="vblock"><div class="vcap">Carnaval 2027</div><h2>Les actus de Voukoum</h2><p class="vcredit">Photos d’archives du mouvement Voukoum</p>
  <div class="vnews">${news.map((e,i)=>`<div><img loading="lazy" src="${[photos[1],photos[0],photos[2]][i]}" alt="" referrerpolicy="no-referrer"><div class="vcap">${date(e)} · ${safe(clock(e))}</div><h3>${safe(e.title)}</h3><p>${safe(stories[e.id]||[e.theme,e.note,place(e)].filter(Boolean).join(' · '))}</p>${go(e,e.type==='Déboulé'?'Voir le parcours':'Situer le lieu')}</div>`).join('')}</div>
  <div class="vlinks">Sur le site de Voukoum ${visit(watch.news?.voukoum)}${pressLinks(g)}</div>
  <small>Veille toutes les 4 h${watch.at?' · Dernier passage le '+new Date(watch.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}):''} · Les annonces sont tirées du programme de Voukoum.</small></div>
@@ -49,14 +87,8 @@ function renderVoukoum(g,pick,live=false){
  <div class="vblock" id="v-agenda"><div class="vcap">${countEvents(events.length)} · ${events.filter(e=>e.type==='Déboulé').length} déboulés</div>
  <div class="vhead"><h2>Dékatman Mas 2027</h2>${link(g.links['Programme 2027'],'Livret du groupe · PDF 54 Mo')}</div>
  <div id="vfilters"></div><div id="vlist"></div></div>
- <div class="vblock" id="v-culture"><div class="vcap">Badibou · Basse-Terre</div><h2>Mas é mizik</h2>
- <div class="vculture"><img loading="lazy" src="${photos[0]}" alt="Le drapeau de Voukoum" referrerpolicy="no-referrer"><div><h3>Du lakou à la rue</h3>
- <p>Depuis 1988, à Bas-du-Bourg, Voukoum fait vivre les mas traditionnels. La terre, le feuillage ou le roucou transforment les corps. À chaque sortie, le choix du mas raconte une histoire.</p>${link(site+'genese','Aux origines de Voukoum')}
- <h3>La Mizik a Mas Gro Siwo</h3><p>Pour jouer en marchant, les musiciens ont conçu de petits tambours inspirés du ka. Ils les frappent avec des baguettes et y adaptent les sept rythmes du gwoka.</p>
- <p>${g.songs.map(safe).join(' &nbsp; / &nbsp; ')}</p>${link(site+'cd-on-larel-on-lespwi','Le disque de 1996')} ${link(g.links['Apple Music'],'Écouter sur Apple Music')}</div>
- <img loading="lazy" src="${photos[1]}" alt="Les tambours derrière les palmes" referrerpolicy="no-referrer"></div></div>
- <div class="vblock" id="v-mur"><div class="vcap">Dans la rue avec Voukoum</div><h2>Vos photos et commentaires</h2><div id="group-wall"></div></div>
- <div class="vblock vcredits">Page indépendante de Kannaval 971 · ${link(site,'Photos d’illustration · Voukoum')} ${logo?link(logo.source,'Emblème sur HelloAsso'):''} ${link(site+'contact','Contacter le groupe')}</div></div>`;
+ <div class="vblock" id="v-mur"><div class="vcap">Dans la rue avec Voukoum</div><h2>Vos photos et commentaires</h2><p>Tu étais dans le cortège ? Partage ta photo ou raconte ton déboulé.</p><div id="group-wall"></div></div>
+ <div class="vblock vcredits">Page indépendante de Kannaval 971 · ${link(site,'Photos et pochettes · Voukoum')} ${logo?link(logo.source,'Emblème sur HelloAsso'):''} ${link(site+'contact','Contacter le groupe')}</div></div>`;
  dlg.showModal();dlg.scrollTop=0;
  const jump=id=>{
   const section=$('#v-'+id);
@@ -86,7 +118,18 @@ function renderVoukoum(g,pick,live=false){
   else if(photo.complete&&!photo.naturalWidth)return photo.onerror();
   $('.vgallery span').textContent=(index+1)+' / '+slides.length;
  };
- displaySlide(0);
+ displaySlide(Number(prevSlide||1)-1);
+ const album=n=>{
+  const [,title,meta,summary,slug]=discs[n];
+  $('#v-records').querySelectorAll('button').forEach((btn,i)=>btn.setAttribute('aria-pressed',i===n));
+  $('#v-liner').innerHTML=`<div><div class="vcap">${safe(meta)}</div><h3>${safe(title)}</h3></div><div><p>${safe(summary)}</p>${link(site+slug,'Notice de Voukoum')}</div>`;
+ };
+ album(Number(prevRecord||0));
+ $('#v-records').querySelectorAll('button').forEach((btn,i)=>btn.onclick=()=>{
+  album(i);
+  const liner=$('#v-liner');
+  if(liner.getBoundingClientRect().bottom>innerHeight)liner.scrollIntoView({block:'nearest'});
+ });
  $('.vgallery').querySelectorAll('button').forEach((btn,i)=>btn.onclick=()=>displaySlide((slide+(i?1:-1)+slides.length)%slides.length));
  const map=vouMap=L.map('vmap',{scrollWheelZoom:false,attributionControl:true});
  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
