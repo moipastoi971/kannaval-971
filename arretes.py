@@ -2,7 +2,7 @@
 from collections import defaultdict, deque
 from datetime import date
 from functools import lru_cache
-import hashlib, json, os, re, subprocess, sys, unicodedata
+import gzip, hashlib, json, os, re, subprocess, sys, unicodedata
 from pathlib import Path
 from urllib.parse import urlparse, unquote
 
@@ -41,23 +41,29 @@ def street_key(s):
     s=re.sub(r'\bst\b','saint',s)
     return ' '.join(x for x in re.findall('[a-z0-9]+',s) if x not in ('le','la','du','de','l','des','d'))
 
-@lru_cache(maxsize=1)
-def streets():
+@lru_cache(maxsize=32)
+def streets(code='97105'):
     table=defaultdict(list)
-    for names,line in json.loads((ROOT/'voirie-bt.json').read_text('utf8'))['ways']:
+    if code=='97105':
+        ways=json.loads((ROOT/'voirie-bt.json').read_text('utf8'))['ways']
+    else:
+        if not re.fullmatch(r'971\d\d',code):raise ValueError('code communal')
+        with gzip.open(ROOT/'voirie'/(code+'.json.gz'),'rt',encoding='utf8') as f:ways=json.load(f)
+    for names,line in ways:
         for name in names:
             table[street_key(name)].append((names[0],line))
     return table
 
-def lookup(label):
+def lookup(label,code="97105",ordered=False):
     key=street_key(label)
-    key={'rue dumanoir':'rue philippe dumanoir','rue campenon':'rue vincent campenon',
+    if code=='97128' and key=='boulevard h ibene':key='boulevard hegesippe ibene'
+    if code=='97105':key={'rue dumanoir':'rue philippe dumanoir','rue campenon':'rue vincent campenon',
          'rue perrinon':'rue auguste perrinon','rue galisbee':'rue galisbee',
          'rue mallian':'rue julien mallian','rue barbes':'rue armand barbes',
          'cours nolivos':'rue cours nolivos','rue baudot':'rue paul baudot',
          'rue schoelcher':'rue victor schoelcher','boulevard gouverneur general felix eboue':'boulevard felix eboue'}.get(key,key)
-    found=streets().get(key,[])
-    if not found or len({x[0] for x in found})!=1:return None
+    found=streets(code).get(key,[])
+    if not found or len({street_key(x[0]) for x in found})!=1:return None
     graph=defaultdict(set)
     for _,line in found:
         for a,b in zip(line,line[1:]):
@@ -71,7 +77,7 @@ def lookup(label):
         if node not in visited:
             visited.add(node)
             stack.extend(graph[node]-visited)
-    if len(visited)!=len(graph):return None
+    if not ordered and len(visited)!=len(graph):return None
     return found[0][0],graph,[p for _,p in found]
 
 def junction(a,b):
@@ -83,7 +89,13 @@ def segment(road,start,end):
     # Suivre seulement les arêtes de cette voie entre deux intersections uniques.
     if not start or not end or start==end:return
     graph=road[1]
-    if sum(map(len,graph.values()))!=2*(len(graph)-1):return
+    # Isoler la composante qui relie les deux carrefours, y compris si une rue
+    # comporte plusieurs tronçons disjoints dans le référentiel.
+    nodes={start};remaining=[start]
+    while remaining:
+        for v in graph[remaining.pop()]-nodes:
+            nodes.add(v);remaining.append(v)
+    if end not in nodes or sum(len(graph[v]) for v in nodes)!=2*(len(nodes)-1):return
     q=deque([(start,[start])])
     seen={start}
     while q:
@@ -92,8 +104,8 @@ def segment(road,start,end):
         for v in graph[u]-seen:
             seen.add(v);q.append((v,path+[v]))
 
-def geometry(items,ordered):
-    roads=[lookup(label) for label in items]
+def geometry(items,ordered,code="97105"):
+    roads=[lookup(label,code,ordered) for label in items]
     lines=[];names=set();joins=[]
     if ordered:
         joins=[junction(a,b) for a,b in zip(roads,roads[1:])]
@@ -115,14 +127,14 @@ def geometry(items,ordered):
             result['steps']=[x[0] for x in roads]
     return result
 
-def itinerary(text):
+def itinerary(text,code="97105"):
     t=fold(text)
     if re.search(r"\b(?:suspendu|annule|reporte|abroge|interdit)(?:e|s|es)?\b.{0,50}\b(?:parcours|circuit|itineraire)\b",t):
         return {'kind':'hold'}
     if re.search(r"\b(?:propositions?|projets?|hypotheses?|previsionnel(?:le)?s?|provisoires?|envisage(?:e|s|es)?|sous reserve|a valider|non valide|possibles?|facultati(?:f|ve)s?|susceptibles?|potentiels?|eventuels?)\b",t) and not re.search(r'rues\s+susceptibles',t):
         return {'kind':'unclear'}
     possible=re.search(r'rues\s+susceptibles.{0,165}?:',t)
-    ordered=re.search(r"\b(?:itineraire|parcours|circuit)\s*(?:(?:du |de la |de l')?(?:defile|marche|deboule|cortege|manifestation)\s*)?(?:est le suivant|suivant)?\s*:",t)
+    ordered=re.search(r"\b(?:itineraire|parcours|circuit)\s*(?:(?:du |de la |de l')?(?:defile|marche|deboule|cortege|manifestation)\s*)?(?:est le suivant|suivant|(?:est |etant )?defini comme suit|comme suit)?\s*:",t)
     if possible and ordered:return {'kind':'unclear'}
     if ordered and re.search(r"\b(interdit|interdiction|impossible|modifie|susceptible|ferme|stationnement)\b",t[max(0,ordered.start()-55):ordered.start()]):
         return {'kind':'unclear'}
@@ -133,10 +145,12 @@ def itinerary(text):
     if re.search(r"\b(?:eventuellement|envisage|susceptibles?|possibles?|facultatif|variante|ou bien|a confirmer|au choix)\b",body):return {'kind':'unclear'}
     body=re.sub(r"\b(?:depart|arrivee)\b\s*:?\s*(?:\d{1,2}\s*h(?:eures?)?\s*\d{0,2})?\s*:?"," ; ",body)
     body=re.sub(r"\s+[—–-]+\s+|[→•]|[—–]|(?:\s+puis\s+)"," ; ",body)
-    body=re.sub(r'\s*\(en sens contraire de la circulation\)','',body)
+    body=re.sub(r'\s*\(en (?:contre sens|sens contraire) de la circulation\)','',body)
+    body=re.split(r'\b(?:deviation|deviations|derivation|acces secours|axes rouges)\b',body,maxsplit=1)[0]
+    body=re.sub(r'\(demi[- ]tour (?:au )?carrefour de dupre\)', '; Route de Dupré ;',body) if code=='97133' else body
     items=[s.strip(' .:-') for s in re.split('[,;]',body) if s.strip(' .:-')]
     if len(items)>180 or not items:return {'kind':'unclear'}
-    geo=geometry(items,bool(ordered))
+    geo=geometry(items,bool(ordered),code)
     if not geo['lines'] and not geo.get('crossings'):return {'kind':'unmapped'}
     return geo
 
@@ -186,37 +200,37 @@ def fetch_pdf(url):
             if len(body)>7000000:raise ValueError('volume PDF')
     return bytes(body)
 
-def scan(soup,base,events,old,year,fetch=fetch_pdf):
+def scan(soup,base,events,old,year,fetch=fetch_pdf,*,links=None,parser=parse,signature=None,deadline=None):
     if soup is None:return {'status':'offline','byEvent':{}}
-    links=index_links(soup,base,year)
-    signature=hashlib.sha256(Path(__file__).read_bytes()+(ROOT/'voirie-bt.json').read_bytes()+
+    if links is None:links=index_links(soup,base,year)
+    signature=signature or hashlib.sha256(Path(__file__).read_bytes()+(ROOT/'voirie-bt.json').read_bytes()+
         json.dumps(events,sort_keys=True).encode()).hexdigest()
     cached=old.get('docs',{}) if old.get('signature')==signature else {}
     docs={}; grouped=defaultdict(list);errors=[]
     import time
-    until=time.monotonic()+360
+    until=deadline or time.monotonic()+360
     for url in links:
         try:
             if time.monotonic()>until:raise TimeoutError()
             raw=fetch(url)
             key=hashlib.sha256(raw).hexdigest()
             if cached.get(url,{}).get('hash')==key:
-                ref=cached[url]['id']
-                item=old['byEvent'].get(ref,{})
+                items=[old['byEvent'][ref] for ref in cached[url]['ids']]
             else:
                 cmd=[sys.executable,'-I',str(Path(__file__).resolve())]
                 text=subprocess.run(cmd,input=raw,capture_output=True,timeout=100,check=True).stdout.decode('utf8')
-                item=parse(text,events)
-            docs[url]={'hash':key,'id':item.get('id')}
-            if item:grouped[item['id']].append((url,item))
+                record=parser(text,events)
+                items=record if isinstance(record,list) else [record] if record else []
+            docs[url]={'hash':key,'ids':[item['id'] for item in items]}
+            for item in items:grouped[item['id']].append((url,item))
         except Exception as exc:
             print('Arrêté non exploitable',type(exc).__name__)
             errors.append(url)
     by_event={}
     for event,rows in grouped.items():
-        unique={docs[u]['hash'] for u,r in rows}
+        unique={docs[u]['hash'] for u,r in rows if u in docs}
         url,record=rows[-1]
-        if len(unique)>1 or errors:
+        if len(unique)!=1 or errors or any(u not in docs for u,_ in rows):
             record={'kind':'unclear','id':event}
             for u,_ in rows:docs.pop(u,None)
         by_event[event]={**record,'url':url}

@@ -1,0 +1,283 @@
+{
+  "97101": {
+    "city": "ab",
+    "name": "Les Abymes",
+    "siren": "219711017",
+    "urls": [
+      "https://www.abymes.fr/kiosque",
+      "https://www.abymes.fr/"
+    ]
+  },
+  "97102": {
+    "city": "an",
+    "name": "Anse-Bertrand",
+    "siren": "219711025",
+    "urls": [
+      "https://www.ansebertrand.fr/"
+    ]
+  },
+  "97103": {
+    "city": "bm",
+    "name": "Baie-Mahault",
+    "siren": "219711033",
+    "urls": [
+      "https://www.baiemahault.fr/"
+    ]
+  },
+  "97104": {
+    "city": "97104",
+    "name": "Baillif",
+    "siren": "219711041",
+    "urls": [
+      "https://ville-baillif.fr/arretes/"
+    ]
+  },
+  "97105": {
+    "city": "bt",
+    "name": "Basse-Terre",
+    "siren": "219711058",
+    "urls": [
+      "https://www.ville-basseterre.fr/index.php/ma-mairie/arretes-municipaux"
+    ]
+  },
+  "97106": {
+    "city": "bo",
+    "name": "Bouillante",
+    "siren": "219711066",
+    "urls": [
+      "https://www.ville-bouillante.fr/ma-mairie/publications/",
+      "https://www.ville-bouillante.fr/"
+    ]
+  },
+  "97107": {
+    "city": "cb",
+    "name": "Capesterre-Belle-Eau",
+    "siren": "219711074",
+    "urls": [
+      "https://capesterrebelleeau.fr/~documents/deliberations-et-arretes?layout=default",
+      "https://capesterrebelleeau.fr/caroussel/deliberations/"
+    ]
+  },
+  "97108": {
+    "city": "cm",
+    "name": "Capesterre-de-Marie-Galante",
+    "siren": "219711082",
+    "urls": [
+      "https://www.capesterredemariegalante.fr/arretes-municipaux/"
+    ]
+  },
+  "97109": {
+    "city": "97109",
+    "name": "Gourbeyre",
+    "siren": "219711090",
+    "urls": [
+      "https://ville-gourbeyre.fr/actualites/",
+      "https://ville-gourbeyre.fr/"
+    ]
+  },
+  "97110": {
+    "city": "97110",
+    "name": "La Désirade",
+    "siren": "219711108",
+    "urls": [
+      "https://www.mairie-ladesirade.fr/actualites/",
+      "https://www.mairie-ladesirade.fr/"
+    ]
+  },
+  "97111": {
+    "city": "de",
+    "name": "Deshaies",
+    "siren": "219711116",
+    "urls": [
+      "https://www.villededeshaies.fr/vie-municipale/les-deliberations"
+    ]
+  },
+  "97112": {
+    "city": "gb",
+    "name": "Grand-Bourg",
+    "siren": "219711124",
+    "urls": [
+      "https://grand-bourg.fr/"
+    ]
+  },
+  "97113": {
+    "city": "97113",
+    "name": "Le Gosier",
+    "siren": "219711132",
+    "urls": [
+      "https://www.villedugosier.fr/vivre-au-gosier/securite/arretes-municipaux-autorisation-securite-travaux-information-reglementaire/",
+      "https://www.villedugosier.fr/services-demarches/actes-reglementaires/"
+    ]
+  },
+  "97114": {
+    "city": "go",
+    "name": "Goyave",
+    "siren": "219711140",
+    "urls": [
+      "https://villedegoyave.fr/fr/actualites"
+    ]
+  },
+  "97115": {
+    "city": "97115",
+    "name": "Lamentin",
+    "siren": "219711157",
+    "urls": [
+      "https://www.ville-lamentin.fr/mairie/informations-a-la-population/arretes-municipaux/"
+    ]
+  },
+  "97116": {
+    "city": "97116",
+    "name": "Morne-à-l'Eau",
+    "siren": "219711165",
+    "urls": [
+      "https://www.ville-mornealeau.com/deliberations/"
+    ]
+  },
+  "97117": {
+    "city": "mo",
+    "name": "Le Moule",
+    "siren": "219711173",
+    "urls": [
+      "https://www.lemoule.fr/ma-ville/vie-locale-et-citoyenne/publication-des-actes-administratifs/",
+      "https://www.lemoule.fr/"
+    ]
+  },
+  "97118": {
+    "city": "pb",
+    "name": "Petit-Bourg",
+    "siren": "219711181",
+    "urls": [
+      "https://www.ville-petitbourg.fr/actes-reglementaires-de-la-ville/"
+    ]
+  },
+  "97119": {
+    "city": "97119",
+    "name": "Petit-Canal",
+    "siren": "219711199",
+    "urls": [
+      "https://petit-canal.fr/",
+      "https://petit-canal.fr/?s=arr%C3%AAt%C3%A9",
+      "https://petit-canal.fr/?s=carnaval"
+    ]
+  },
+  "97120": {
+    "city": "pp",
+    "name": "Pointe-à-Pitre",
+    "siren": "219711207",
+    "urls": [
+      "https://www.pointeapitre.net/accueil/deliberations",
+      "https://www.pointeapitre.net/accueil/documentation/publications",
+      "https://www.pointeapitre.fr/"
+    ]
+  },
+  "97121": {
+    "city": "97121",
+    "name": "Pointe-Noire",
+    "siren": "219711215",
+    "urls": [
+      "https://villepointenoire.fr/la-mairie",
+      "https://villepointenoire.fr/"
+    ]
+  },
+  "97122": {
+    "city": "97122",
+    "name": "Port-Louis",
+    "siren": "219711223",
+    "urls": [
+      "https://ville-portlouis.com/arretes-municipaux/"
+    ]
+  },
+  "97124": {
+    "city": "sc",
+    "name": "Saint-Claude",
+    "siren": "219711249",
+    "urls": [
+      "https://www.ville-saintclaude.fr/index.php/contenucritere/chargementContenusCritere?iddossiercontenu=75&positioncontenu=A1&idpage=117&fichiermodele=telechargement/incmodtelechargementliste.tpl&liste1=0&liste2=0&liste3=0&liste4=0&motcle=&nomdiv=telechargement75&lienvers=",
+      "https://www.ville-saintclaude.fr/index.php/Arr%C3%AAt%C3%A9s-et-d%C3%A9cisions?afficheMenuContextuel=true&idpage=117"
+    ]
+  },
+  "97125": {
+    "city": "sf",
+    "name": "Saint-François",
+    "siren": "219711256",
+    "urls": [
+      "https://www.villesaintfrancois.fr/explorer/documents-administratifs/arretes-municipaux/",
+      "https://www.villesaintfrancois.fr/spip.php?page=recherche&recherche=carnaval"
+    ]
+  },
+  "97126": {
+    "city": "sl",
+    "name": "Saint-Louis",
+    "siren": "219711264",
+    "urls": []
+  },
+  "97128": {
+    "city": "sa",
+    "name": "Sainte-Anne",
+    "siren": "219711280",
+    "urls": [
+      "https://www.ville-sainteanne.fr/la-mairie/arretes-municipaux/",
+      "https://www.ville-sainteanne.fr/actualites/",
+      "https://www.ville-sainteanne.fr/la-mairie/arretes-municipaux/2026/",
+      "https://www.ville-sainteanne.fr/",
+      "https://www.ville-sainteanne.fr/actualites/article/arrete-masanblaj-2027-stationnement-et-circulation-2291"
+    ]
+  },
+  "97129": {
+    "city": "sr",
+    "name": "Sainte-Rose",
+    "siren": "219711298",
+    "urls": [
+      "https://www.villesainterose.fr/ville/administration/publication-des-actes-administratifs/",
+      "https://www.villesainterose.fr/spip.php?page=recherche&recherche=arr%C3%AAt",
+      "https://www.villesainterose.fr/activites/actualites/",
+      "https://www.villesainterose.fr/activites/culture/"
+    ]
+  },
+  "97130": {
+    "city": "tb",
+    "name": "Terre-de-Bas",
+    "siren": "219711306",
+    "urls": []
+  },
+  "97131": {
+    "city": "th",
+    "name": "Terre-de-Haut",
+    "siren": "219711314",
+    "urls": [
+      "https://mairiedeterredehaut.fr/vie-municipale/actes-administratifs/arretes/",
+      "https://app.panneaupocket.com/ville/764268271-terre-de-haut-97137"
+    ]
+  },
+  "97132": {
+    "city": "97132",
+    "name": "Trois-Rivières",
+    "siren": "219711322",
+    "urls": [
+      "https://villetroisrivieres.fr/",
+      "https://villetroisrivieres.fr/?s=arr%C3%AAt%C3%A9"
+    ]
+  },
+  "97133": {
+    "city": "97133",
+    "name": "Vieux-Fort",
+    "siren": "219711330",
+    "urls": [
+      "https://ville-vieux-fort.com/cat_doc/arretes/",
+      "https://ville-vieux-fort.com/ova_doc/arretes-autorisation-manifestation/",
+      "https://ville-vieux-fort.com/ova_doc/arrete-de-circulation-n2025-36/"
+    ]
+  },
+  "97134": {
+    "city": "97134",
+    "name": "Vieux-Habitants",
+    "siren": "219711348",
+    "urls": [
+      "https://www.villedevieuxhabitants.fr/fr/rp/2223613/actes-administratifs-1?category=349",
+      "https://www.villedevieuxhabitants.fr/fr/rp/2223613/actes-administratifs-1"
+    ],
+    "files": [
+      "api.neopse.com"
+    ]
+  }
+}

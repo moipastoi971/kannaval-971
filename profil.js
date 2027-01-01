@@ -83,9 +83,10 @@ function profilePage(g,pick,live=false){
   const r=watch.routes?.[e.id];
   if(scroll)history.replaceState(null,'','#'+thread+'/'+e.id);
   $('#vinfo').innerHTML=`<div class="vcap">${date(e)} · ${safe(e.type)}${past.includes(e)?' · Archive':''}</div><h3>${safe(e.title)}</h3>
-  ${safe(e.theme)}<div class="vtimes"><div>Horaire<b>${hour(e)}</b></div></div><strong>${place(e)}</strong><p>${safe(e.note)}</p>
+  ${safe(e.theme)}<div class="vtimes"><div>${e.window?'Début du créneau autorisé':'Horaire'}<b>${hour(e)}</b></div></div><strong>${place(e)}</strong><p>${safe(e.note)}</p>
   ${e.steps?.length?`<ol>${e.steps.map(s=>`<li>${safe(s)}</li>`).join('')}</ol>`:''}
-  <p>${e.path?'Tracé indicatif · vérifier les arrêtés en vigueur.':e.point?'Lieu du concert · repère indicatif.':e.type==='Déboulé'||e.type==='Parade'?'Carte centrée sur la commune. Aucun tracé rue par rue confirmé.':'Carte centrée sur la commune. Le lieu précis n’est pas cartographié.'}</p>
+  ${e.decree?`<div class="mnotice">${safe(municipalLabel(e))} · ${link(e.decree.url,'Lire l’arrêté')}<div id="vstreets"></div></div>`:''}
+  <p>${hasStreets(e)?'Carte reconstituée à partir des rues identifiées.':e.path?'Tracé indicatif · vérifier les arrêtés en vigueur.':e.point?'Lieu du concert · repère indicatif.':e.type==='Déboulé'||e.type==='Parade'?'Carte centrée sur la commune. Aucun tracé rue par rue confirmé.':'Carte centrée sur la commune. Le lieu précis n’est pas cartographié.'}</p>
   ${e.place?link('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([e.place,data.towns[e.city][0],'Guadeloupe'].join(', ')),'Chercher le lieu'):''}
   ${/^\d{1,2}h(\d{2})?$/.test(e.time)?'<button id="vcal">＋ Calendrier</button>':''}<button data-event="${safe(e.id)}">Détails et photos</button>
   ${r?.url?link(r.url,'Source du tracé'):''}`;
@@ -93,7 +94,8 @@ function profilePage(g,pick,live=false){
   if(groupMap)groupMap.remove();
   groupMap=L.map('vmap',{scrollWheelZoom:false});
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(groupMap);
-  if(e.path){
+  if(hasStreets(e))drawMunicipal(groupMap,L.layerGroup().addTo(groupMap),e.decree,e.point);
+  else if(e.path){
    const path=L.polyline(e.path,{weight:6,color:'#ad1843'}).addTo(groupMap);
    groupMap.fitBounds(path.getBounds(),{padding:[25,25],animate:false});
    L.marker(e.path[0],{icon:L.divIcon({className:'vdot',iconSize:[22,22]})}).addTo(groupMap).bindTooltip('Départ',{permanent:true,direction:'top'});

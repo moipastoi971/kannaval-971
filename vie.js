@@ -3,6 +3,7 @@ let visuals={},groups=[],watch={};
 const repo='moipastoi971/kannaval-971', hub='https://github.com/'+repo;
 const countEvents=n=>n+' événement'+(n>1?'s':'');
 function within(e,g){
+ if(e.groups?.includes(g.id))return true;
  const known=watch.groups?.[g.id];
  if(watch.base&&known&&Array.isArray(known.events)&&watch.base===data?.feedBase)return known.events.includes(e.id);
  const words=s=>String(s||'').normalize('NFD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
@@ -52,17 +53,27 @@ async function updateFeed(next){
  for(const feed of feeds)if(feed?.at&&stamp(feed)>stamp(watch))watch=feed;
  if(!watch.at)return;
  next.events.push(...(watch.extra||[]).filter(e=>!next.events.some(x=>x.id===e.id||x.date===e.date&&x.city===e.city&&norm(x.title)===norm(e.title))));
+ for(const doc of Object.values(watch.municipal?.byEvent||{})){
+  if(doc.event&&!next.events.some(e=>e.id===doc.id||e.date===doc.event.date&&e.city===doc.event.city&&e.org===doc.event.org)){
+   next.events.push({...doc.event,refs:[...doc.event.refs]});
+  }
+ }
  next.events.sort((x,y)=>(x.date+(x.time||'zz')).localeCompare(y.date+(y.time||'zz')));
  for(let e of next.events){
  if(watch.times?.[e.id]&&watch.times[e.id].replace(/^0/,'')!==e.time.replace(/^0/,'')){e.time=watch.times[e.id];e.note+=" Horaire Mediatac modifié, à confirmer auprès du groupe."}
  const decision=watch.municipal?.byEvent?.[e.id];
+ if(decision){
+  e.decree=decision;
+  next.sources['trace'+e.id]=decision.url;
+  if(!e.refs.includes('trace'+e.id))e.refs.push('trace'+e.id);
+ }
  if(decision?.kind==='hold'||decision?.kind==='unclear'){
   delete e.path;delete e.steps;e.note+=' Arrêté à vérifier avant le départ.';continue
  }
- if(decision?.path?.length>1&&!watch.routes?.[e.id]?.hold&&(!watch.routes?.[e.id]?.path||watch.routes[e.id].stale)){
+ if(!e.path&&decision?.path?.length>1&&!watch.routes?.[e.id]?.hold&&(!watch.routes?.[e.id]?.path||watch.routes[e.id].stale)){
   e.path=decision.path;e.steps=decision.steps;e.betweenJunctions=true;
   e.note+=' Tracé entre les intersections identifiées dans l’arrêté.';
-  next.sources['trace'+e.id]=decision.url;e.refs.push('trace'+e.id);continue
+  continue
  }
  let r=watch.routes?.[e.id];if(!r)continue;
  if(r.hold){delete e.path;delete e.steps;e.note+=' Parcours suspendu, arrêté modifié à vérifier.'}
@@ -73,5 +84,67 @@ async function updateFeed(next){
  next.check=watch.at
 }
 function watchInfo(){
- return '<h3>Veille à distance</h3>'+(watch.at?'<p>'+safe(new Date(watch.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}))+' · '+watch.ok+' sur '+watch.total+' sources lisibles. Un contrôle automatique ne confirme pas chaque annonce.</p>'+watch.alerts.map(x=>link(x.url,x.title)).join(''):'Relevé distant indisponible.')+link(hub+'/actions/workflows/veille.yml','Journal des vérifications')
+ return coverage()+'<h3>Veille à distance</h3>'+(watch.at?'<p>'+safe(new Date(watch.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}))+' · '+watch.ok+' sur '+watch.total+' sources lisibles. Un contrôle automatique ne confirme pas chaque annonce.</p>'+watch.alerts.map(x=>link(x.url,x.title)).join(''):'Relevé distant indisponible.')+link(hub+'/actions/workflows/veille.yml','Journal des vérifications')
+}
+
+function drawMunicipal(map,layer,doc,pin){
+ const ordered=doc.kind==='ordered',here=map.getContainer();
+ const navigate=pt=>'https://www.google.com/maps/dir/?api=1&destination='+pt.join(',');
+  if(doc&&(doc.lines?.length||doc.crossings?.length)){
+   const bounds=L.latLngBounds([]), list=here.id==='vmap'?$('#vstreets'):null;
+   const group=document.createElement('details');
+   group.open=ordered;
+   group.innerHTML=`<summary>${ordered?'Carrefours du parcours':'Voir les rues possibles'}</summary>`;
+   if(list)list.append(group);
+   function control(name,fn){
+    const button=document.createElement('button');button.textContent=name;
+    button.onclick=()=>{here.scrollIntoView({block:'center'});fn()};group.append(button);
+   }
+   for(const road of doc.lines||[]){
+    const style=ordered?{color:'#ac1749',weight:6}:{color:'#674291',weight:4,dashArray:'6 7'};
+    const line=L.polyline(road.parts,style).addTo(layer);
+    bounds.extend(line.getBounds());
+    line.bindPopup(safe(road.name)+(ordered?' · Tronçon identifié':' · Passage non garanti'));
+    if(!ordered)control(road.name,()=>{map.fitBounds(line.getBounds(),{maxZoom:17});line.openPopup()});
+   }
+   const points=new Map();
+   for(const {name,pt} of doc.crossings||[]){
+    const key=pt.join(',');
+    if(points.has(key))points.get(key).repeat=true;
+    else points.set(key,{name,pt});
+   }
+   Array.from(points.values()).forEach(({name,pt,repeat},i)=>{
+    if(repeat)name+=' · aller et retour';
+    const label=(i+1)+' · '+name;
+    bounds.extend(pt);
+    const marker=L.marker(pt,{title:label,icon:L.divIcon({className:'vnumber vjct',html:String(i+1),iconSize:[21,21]})}).addTo(layer);
+    marker.bindPopup(`<strong>${safe(label)}</strong><br>${link(navigate(pt),'Rejoindre ce carrefour')}`);
+    control(label,()=>{map.setView(pt,17,{animate:false});marker.openPopup()});
+   });
+   if(pin&&!ordered)bounds.extend(pin);
+   const full=()=>{map.closePopup();map.fitBounds(bounds,{padding:[22,22],maxZoom:17,animate:false})};
+   if(pin)control('Rassemblement',()=>map.setView(pin,17,{animate:false}));
+   control('Vue d’ensemble',full);full();
+  }
+
+}
+function hasStreets(e){
+ return !watch.routes?.[e.id]?.hold&&(!e.path||e.betweenJunctions)&&!!(e.decree?.lines?.length||e.decree?.crossings?.length);
+}
+function available(e){return !!e.path||hasStreets(e)}
+function municipalLabel(e){
+ if(!e.decree)return '';
+ if(e.path&&!e.betweenJunctions)return 'Parcours publié';
+ return ({possible:'Pointillés · voies possibles, passage non garanti',ordered:'Tronçons et carrefours identifiés dans l’ordre du défilé',unmapped:'Rues non localisées avec certitude',unclear:'Itinéraire à recouper',no_order:'Parcours non précisé',hold:'Sortie à revérifier'})[e.decree.kind]||'Arrêté municipal';
+}
+function coverage(){
+ const towns=Object.values(watch.municipal?.towns||{}).sort((a,b)=>a.name.localeCompare(b.name,'fr'));
+ if(!towns.length)return '';
+ const online=towns.filter(t=>t.status==='ok'||t.status==='partial').length;
+ const count=towns.reduce((sum,t)=>sum+t.read,0);
+ const matched=towns.reduce((sum,t)=>sum+t.matched,0);
+ return `<section class="mwatch"><span class="label">Arrêtés municipaux · Guadeloupe</span>
+ <h2>${online} communes sur ${towns.length}</h2><p>Au moins une page municipale accessible. ${count} PDF lus, ${matched} sorties associées. Vérification programmée toutes les 15 minutes. Un site accessible peut ne publier aucun arrêté.</p>
+ <details><summary>Voir les ${towns.length} communes</summary>
+ ${towns.map(t=>`<div><strong>${safe(t.name)}</strong><span>${t.status==='offline'?'Accès indisponible':t.status==='missing'?'Aucune source municipale trouvée':(t.register?'Rubrique des actes':'Pages municipales')+(t.status==='partial'?' · accès partiel':'')+' · '+t.read+' PDF lus · '+t.matched+' sorties associées'}</span>${t.urls.map((u,i)=>link(u,'Source '+(i+1))).join(' ')}</div>`).join('')}</details></section>`
 }

@@ -71,7 +71,7 @@ function renderVoukoum(g,pick,live=false){
    <div id="v-annonces" class="vblock"><div class="vcap">Carnaval 2027</div><h2>Les actus de Voukoum</h2><p class="vcredit">Photos d’archives du mouvement Voukoum</p>
  <div class="vnews">${news.map((e,i)=>`<div><img loading="lazy" src="${[photos[1],photos[0],photos[2]][i]}" alt="" referrerpolicy="no-referrer"><div class="vcap">${date(e)} · ${safe(clock(e))}</div><h3>${safe(e.title)}</h3><p>${safe(stories[e.id]||[e.theme,e.note,place(e)].filter(Boolean).join(' · '))}</p>${go(e,e.type==='Déboulé'?'Voir le parcours':'Situer le lieu')}</div>`).join('')}</div>
  <div class="vlinks">Sources et actualités ${visit(watch.news?.voukoum)}${pressLinks(g)}</div>
- <small>Arrêtés de Basse-Terre toutes les 15 min · Veille générale toutes les 4 h${watch.at?' · Dernier passage le '+new Date(watch.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}):''} · Les annonces sont tirées du programme de Voukoum.</small></div>
+ <small>Arrêtés municipaux toutes les 15 min · Veille générale toutes les 4 h${watch.at?' · Dernier passage le '+new Date(watch.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}):''} · Les annonces sont tirées du programme de Voukoum.</small></div>
  <div id="v-route" class="vblock"><div class="vcap">An lari · Heures de Guadeloupe</div>
  <div class="vhead"><h2>Parcours</h2><select aria-label="Choisir la sortie" id="vselect">${events.map(e=>`<option value="${safe(e.id)}">${date(e)} · ${safe(e.type)}</option>`).join('')}</select></div>
  <div class="vlinks">${visit(watch.vouArretes)}</div>
@@ -215,35 +215,7 @@ function renderVoukoum(g,pick,live=false){
    map.setView(center,pin?17:13,{animate:false});
    if(pin)L.marker(pin,{icon:L.divIcon({className:'vdot',iconSize:[22,22]})}).addTo(layer).bindTooltip(safe(e.place),{permanent:true,direction:'top',offset:[0,-12]}).bindPopup(link(navigate(pin),'Y aller'));
   }
-  if(drawDoc&&(doc.lines?.length||doc.crossings?.length)){
-   const bounds=L.latLngBounds([]), list=$('#vstreets');
-   const group=document.createElement('details');
-   group.open=ordered;
-   group.innerHTML=`<summary>${ordered?'Carrefours du parcours':'Voir les rues possibles'}</summary>`;
-   list.append(group);
-   function control(name,fn){
-    const button=document.createElement('button');button.textContent=name;
-    button.onclick=()=>{here.scrollIntoView({block:'center'});fn()};group.append(button);
-   }
-   for(const road of doc.lines||[]){
-    const style=ordered?{color:'#ac1749',weight:6}:{color:'#674291',weight:4,dashArray:'6 7'};
-    const line=L.polyline(road.parts,style).addTo(layer);
-    bounds.extend(line.getBounds());
-    line.bindPopup(safe(road.name)+(ordered?' · Tronçon identifié':' · Passage non garanti'));
-    if(!ordered)control(road.name,()=>{map.fitBounds(line.getBounds(),{maxZoom:17});line.openPopup()});
-   }
-   (doc.crossings||[]).forEach(({name,pt},i)=>{
-    const label=(i+1)+' · '+name;
-    bounds.extend(pt);
-    const marker=L.marker(pt,{title:label,icon:L.divIcon({className:'vnumber vjct',html:String(i+1),iconSize:[21,21]})}).addTo(layer);
-    marker.bindPopup(`<strong>${safe(label)}</strong><br>${link(navigate(pt),'Rejoindre ce carrefour')}`);
-    control(label,()=>{map.setView(pt,17,{animate:false});marker.openPopup()});
-   });
-   if(pin&&!ordered)bounds.extend(pin);
-   const full=()=>{map.closePopup();map.fitBounds(bounds,{padding:[22,22],maxZoom:17,animate:false})};
-   if(pin)control('Rassemblement',()=>map.setView(pin,17,{animate:false}));
-   control('Vue d’ensemble',full);full();
-  }
+  if(drawDoc)drawMunicipal(map,layer,doc,pin);
   if(other){
    const [name,lat,lon]=data.towns[other],wide=$('#vwide');
    let sector;

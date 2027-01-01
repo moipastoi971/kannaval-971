@@ -96,8 +96,8 @@
 .reportage .vintro p{font-size:17px;margin:0 0 16px}
 .reportage .vintro small,.reportage #v-culture small{display:block;color:#c0d7dc;font-size:14px;line-height:1.45;margin:12px 0 0}
 .reportage .vactions a{padding:12px 14px}
-.reportage #vmap .vnumber{background:#09232e;border-radius:50%;border:2px solid white;color:white;text-align:center;font:bold 15px/26px system-ui;box-shadow:0 2px 6px #0005}
-.reportage #vmap .leaflet-popup-content a{color:#006374;text-decoration:underline;display:block;padding:10px 0}
+.vk #vmap .vnumber{background:#09232e;border-radius:50%;border:2px solid white;color:white;text-align:center;font:bold 15px/26px system-ui;box-shadow:0 2px 6px #0005}
+.vk #vmap .leaflet-popup-content a{color:#006374;text-decoration:underline;display:block;padding:10px 0}
 .vk #vinfo .vsources a{background:transparent;color:var(--mint);border:0;text-decoration:underline;padding:4px 0}
 .reportage .songs{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
 .reportage .songs a{background:var(--sea);padding:14px;border-radius:9px}
@@ -109,7 +109,7 @@
  .reportage .vintro p{font-size:16px}
  .reportage .vintro .vtimes{margin:10px 0}
  .reportage .vintro .vcap{font-size:11px}
- .reportage #vmap{grid-row:1;min-height:285px}
+ .vk #vmap{grid-row:1;min-height:285px}
  .reportage #vinfo{grid-row:2}
  .reportage .vactions a{padding-inline:6px}
 }
@@ -120,7 +120,19 @@
 .reportage .vkey{display:block;color:var(--ink);font-size:14px}
 .reportage .vkey:before{content:"";display:inline-block;vertical-align:middle;width:32px;margin-right:10px;border-top:4px dashed #caacf2}
 .reportage .vkey.ordered:before{border-top:5px solid #ff8ea8}
-.reportage #vstreets details{max-height:270px;overflow:auto}
-.reportage #vstreets summary{cursor:pointer;padding:12px 0;font-weight:bold}
-.reportage #vmap .leaflet-popup-content{max-width:185px;overflow-wrap:anywhere}
-.reportage #vmap .vjct{font-size:12px;line-height:17px}
+.vk #vstreets details{max-height:270px;overflow:auto}
+.vk #vstreets summary{cursor:pointer;padding:12px 0;font-weight:bold}
+.vk #vmap .leaflet-popup-content{max-width:185px;overflow-wrap:anywhere}
+.vk #vmap .vjct{font-size:12px;line-height:17px}
+
+#map .vjct{border-radius:50%;border:2px solid white;color:white;text-align:center;background:#09232e;font:bold 12px/17px system-ui}
+.mwatch{padding:18px;border-radius:16px;background:#0a2833;color:#e1f3f5;margin-bottom:20px}
+.mwatch h2,.mwatch strong,.mwatch .label{color:#ffebc8;background:none}
+.mwatch p{color:#d6e7ea}
+.mwatch summary{color:#51e6dd;cursor:pointer;font-weight:700;padding:10px 0}
+.mwatch details>div{border-top:1px solid #41616d;padding:12px 0}
+.mwatch details span,.mwatch details strong{display:block}
+.mwatch details span{font-size:14px;color:#bfdbdf;margin:4px 0}
+.mwatch details a{display:inline-block;color:#58e8e1;background:none;font-size:14px;padding:8px 10px 8px 0}
+.mnotice{padding:12px 0}
+.mwatch h2{font-size:clamp(23px,6.6vw,34px);line-height:1.12;text-wrap:balance}
