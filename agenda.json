@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:14:45-04:00",
+ "updated": "2027-01-01T13:40:27-04:00",
  "sources": {
   "B": "https://rci.fm/guadeloupe/infos/Culture/Carnaval-2027-benediction-des-carnavaliers-et-parade-de-17-groupes-lancent-la-saison",
   "R": "https://rci.fm/guadeloupe/infos/Culture/Carnaval-2027-en-Guadeloupe-coup-denvoi-ce-dimanche-Pointe-Pitre-pour-une-edition",
@@ -16,7 +16,11 @@
   "oP": "https://www.lesilesdeguadeloupe.com/fete-manifestation/gwoup-a-po-kalandriye-mas-2027/",
   "oI": "https://www.lesilesdeguadeloupe.com/fete-manifestation/programme-saison-carnavalesque-2027/",
   "oG": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
-  "VOU": "https://www.voukoum.com/_files/ugd/f2e19d_2957baf7e0e74dfcaea2c46f3045d4f3.pdf"
+  "VOU": "https://www.voukoum.com/_files/ugd/f2e19d_2957baf7e0e74dfcaea2c46f3045d4f3.pdf",
+  "KK": "https://kkfet.com/event/chenn-la-group-a-po-en-live/",
+  "KK9": "https://kkfet.com/event/mouvman-kalite-group-a-po-a-la-brasserie-lekouz/",
+  "KK16": "https://kkfet.com/event/imperial-groupe-a-caisse-claire-en-live/",
+  "KK23": "https://kkfet.com/event/guimbo-all-star-groupe-a-caisse-claire/"
  },
  "orgs": {
   "F": "FGC",
@@ -439,6 +443,25 @@
     "oC"
    ],
    "note": ""
+  },
+  {
+   "id": "go279",
+   "date": "2027-01-09",
+   "time": "19h",
+   "city": "go",
+   "type": "Animation",
+   "title": "Mouvman Kalité en concert",
+   "place": "Brasserie Lékouz, route de l’Habitation, Sainte-Claire",
+   "org": "Mouvman Kalité",
+   "theme": "Tambours à po",
+   "refs": [
+    "KK9"
+   ],
+   "note": "Concert de 19 h à 22 h. Entrée libre, consommation obligatoire.",
+   "point": [
+    16.1263125,
+    -61.5730625
+   ]
   },
   {
    "id": "0110go0",
@@ -1030,6 +1053,25 @@
    "note": ""
   },
   {
+   "id": "go2716",
+   "date": "2027-01-16",
+   "time": "19h",
+   "city": "go",
+   "type": "Animation",
+   "title": "Impérial en concert",
+   "place": "Brasserie Lékouz, route de l’Habitation, Sainte-Claire",
+   "org": "Impérial",
+   "theme": "Caisses claires",
+   "refs": [
+    "KK16"
+   ],
+   "note": "Concert de 19 h à 22 h. Entrée libre, consommation obligatoire.",
+   "point": [
+    16.1263125,
+    -61.5730625
+   ]
+  },
+  {
    "id": "0117sr0",
    "date": "2027-01-17",
    "time": "15h",
@@ -1260,6 +1302,25 @@
    "note": ""
   },
   {
+   "id": "go2723",
+   "date": "2027-01-23",
+   "time": "19h",
+   "city": "go",
+   "type": "Animation",
+   "title": "Guimbo All Star en concert",
+   "place": "Brasserie Lékouz, route de l’Habitation, Sainte-Claire",
+   "org": "Guimbo All Star",
+   "theme": "Caisses claires",
+   "refs": [
+    "KK23"
+   ],
+   "note": "Concert de 19 h à 22 h. Entrée libre, consommation obligatoire.",
+   "point": [
+    16.1263125,
+    -61.5730625
+   ]
+  },
+  {
    "id": "0124ab0",
    "date": "2027-01-24",
    "time": "14h",
@@ -1443,6 +1504,25 @@
     "oP"
    ],
    "note": ""
+  },
+  {
+   "id": "0130gochenn",
+   "date": "2027-01-30",
+   "time": "19h",
+   "city": "go",
+   "type": "Animation",
+   "title": "Chenn La en concert",
+   "place": "Brasserie Lékouz, route de l’Habitation, Sainte-Claire",
+   "org": "Chenn La",
+   "theme": "Tambours à po",
+   "refs": [
+    "KK"
+   ],
+   "note": "Concert de 19 h à 22 h. Entrée libre, consommation obligatoire.",
+   "point": [
+    16.1263125,
+    -61.5730625
+   ]
   },
   {
    "id": "0131bm0",

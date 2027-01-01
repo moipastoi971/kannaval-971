@@ -9,7 +9,8 @@
       "Instagram": "https://www.instagram.com/maskakle/",
       "Apple Music": "https://music.apple.com/fr/artist/mas-ka-kl%C3%A9/452335549",
       "Facebook": "https://www.facebook.com/p/Mas-Ka-Kl%C3%A9-Ofisy%C3%A8l-100063127576007/",
-      "RCI · groupes à peau": "https://rci.fm/guadeloupe/infos/Culture/VIDEO-5-choses-savoir-sur-les-groupes-peaux"
+      "RCI · groupes à peau": "https://rci.fm/guadeloupe/infos/Culture/VIDEO-5-choses-savoir-sur-les-groupes-peaux",
+      "Repère documentaire": "https://www.helloasso.com/associations/mas-ka-kle"
     },
     "songs": [
       "DJOUK VIN VWÈ YO PA BARÉ YO",
@@ -18,7 +19,14 @@
     "aliases": [
       "Mas Ka Kle"
     ],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b0e",
+      "paper": "#2a1518",
+      "accent": "#f8de82",
+      "heading": "#fbf8ec",
+      "source": "visuel"
+    }
   },
   {
     "id": "moun-ki-moun",
@@ -29,11 +37,19 @@
       "Agenda touristique": "https://www.lesilesdeguadeloupe.com/fete-manifestation/klendenden-mas-a-limye/",
       "Instagram": "https://www.instagram.com/mounkimoun/",
       "Facebook": "https://www.facebook.com/mounkimoun971/",
-      "RCI · groupes à peau": "https://rci.fm/guadeloupe/infos/Culture/VIDEO-5-choses-savoir-sur-les-groupes-peaux"
+      "RCI · groupes à peau": "https://rci.fm/guadeloupe/infos/Culture/VIDEO-5-choses-savoir-sur-les-groupes-peaux",
+      "Repère documentaire": "https://www.geedme.com/reservation/immersion-carnaval-groupe-a-po-moun-ki-moun/"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1913",
+      "paper": "#152a20",
+      "accent": "#f89182",
+      "heading": "#fbeeec",
+      "source": "visuel"
+    }
   },
   {
     "id": "k-mawon",
@@ -53,7 +69,14 @@
     "aliases": [
       "K'Mawon"
     ],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#220e09",
+      "paper": "#38170e",
+      "accent": "#ff9965",
+      "heading": "#ffefc2",
+      "source": "visuel"
+    }
   },
   {
     "id": "yon-de-mas",
@@ -70,7 +93,14 @@
       "Yon de Mas",
       "Yonn de Mas"
     ],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1119",
+      "paper": "#151d2a",
+      "accent": "#8582f8",
+      "heading": "#edecfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "otantik-mass",
@@ -86,7 +116,14 @@
     "aliases": [
       "Otantik Mas"
     ],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b0d",
+      "paper": "#2a1517",
+      "accent": "#f8a782",
+      "heading": "#fbf1ec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "samba",
@@ -100,7 +137,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b190e",
+      "paper": "#152a19",
+      "accent": "#82f8ca",
+      "heading": "#ecfbf5",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "explosion",
@@ -114,7 +158,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#120b19",
+      "paper": "#1f152a",
+      "accent": "#ec82f8",
+      "heading": "#f9ecfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "flan-m",
@@ -131,7 +182,14 @@
       "Flan'M",
       "Flanm"
     ],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#19160b",
+      "paper": "#2a2515",
+      "accent": "#e1f882",
+      "heading": "#f8fbec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "syncopale",
@@ -148,7 +206,14 @@
       "La Syncopale",
       "Syncopal"
     ],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1819",
+      "paper": "#15282a",
+      "accent": "#82bff8",
+      "heading": "#ecf4fb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "explosion-v",
@@ -161,7 +226,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b14",
+      "paper": "#2a1522",
+      "accent": "#f8829c",
+      "heading": "#fbecf0",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "akiyo",
@@ -171,7 +243,8 @@
     "links": {
       "Histoire": "https://fr.wikipedia.org/wiki/Akiyo",
       "Apple Music": "https://music.apple.com/fr/artist/akiyo/129144336",
-      "RCI · groupes à peau": "https://rci.fm/guadeloupe/infos/Culture/VIDEO-5-choses-savoir-sur-les-groupes-peaux"
+      "RCI · groupes à peau": "https://rci.fm/guadeloupe/infos/Culture/VIDEO-5-choses-savoir-sur-les-groupes-peaux",
+      "Repère documentaire": "https://commons.wikimedia.org/wiki/File:Groupe_Akiyo.jpg"
     },
     "songs": [
       "Aki yo la o la kale kon sa",
@@ -180,7 +253,14 @@
       "Eritaj"
     ],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190d0b",
+      "paper": "#2a1815",
+      "accent": "#f8dc82",
+      "heading": "#fbf7ec",
+      "source": "visuel"
+    }
   },
   {
     "id": "voukoum",
@@ -228,7 +308,14 @@
     "aliases": [
       "Klé La Mass Gwadloup"
     ],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#121212",
+      "paper": "#1f1f1f",
+      "accent": "#bdbdbd",
+      "heading": "#f4f4f4",
+      "source": "visuel"
+    }
   },
   {
     "id": "kongo-karayib",
@@ -237,14 +324,22 @@
     "description": "Ce grand déboulé collectif du samedi précédant les jours gras réunit des participants au gwo siwo et au roucou. Le départ des Abymes et l’arrivée au Gosier correspondent à l’édition 2026. Le parcours 2027 reste à confirmer.",
     "links": {
       "Édition 2026": "https://www.lesilesdeguadeloupe.com/fete-manifestation/kongo-karayib/",
-      "RCI": "https://rci.fm/guadeloupe/infos/Culture/Les-carnavaliers-repondent-une-nouvelle-fois-presents-pour-le-Mas-Kongo-Karayib"
+      "RCI": "https://rci.fm/guadeloupe/infos/Culture/Les-carnavaliers-repondent-une-nouvelle-fois-presents-pour-le-Mas-Kongo-Karayib",
+      "Repère documentaire": "https://thelinkfwi.fr/mas-maten-2025-kongo-karayib/"
     },
     "songs": [],
     "aliases": [
       "Mas Maten",
       "Mas Kongo Karayib"
     ],
-    "category": "Déboulé collectif"
+    "category": "Déboulé collectif",
+    "palette": {
+      "bg": "#08201c",
+      "paper": "#123c2a",
+      "accent": "#99e77f",
+      "heading": "#ffe5ad",
+      "source": "visuel"
+    }
   },
   {
     "id": "mas-an-nou",
@@ -257,7 +352,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1913",
+      "paper": "#152a20",
+      "accent": "#82f8f1",
+      "heading": "#ecfbfa",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "nasyon-a-neg-mawon",
@@ -266,11 +368,19 @@
     "description": "Nasyon a Nèg Mawon fait partie des groupes à po qui animent les déboulés en Guadeloupe. Leurs tambours à peau donnent le rythme aux marcheurs et aux chants collectifs.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.helloasso.com/associations/nasyon-a-neg-mawon"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#19130b",
+      "paper": "#2a2015",
+      "accent": "#f8ce82",
+      "heading": "#fbf6ec",
+      "source": "visuel"
+    }
   },
   {
     "id": "50-50",
@@ -284,7 +394,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#18190b",
+      "paper": "#272a15",
+      "accent": "#baf882",
+      "heading": "#f3fbec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "le-pwen",
@@ -297,7 +414,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1419",
+      "paper": "#15212a",
+      "accent": "#8297f8",
+      "heading": "#eceffb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "vim",
@@ -308,7 +432,8 @@
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
       "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
       "Festival": "https://karibbeanfestimas.com/artiste-et-invite/vim/",
-      "Apple Music": "https://music.apple.com/fr/artist/vim/1580395765"
+      "Apple Music": "https://music.apple.com/fr/artist/vim/1580395765",
+      "Repère documentaire": "https://thelinkfwi.fr/istwa-a-mas-vim-lheure-de-la-transmission/"
     },
     "songs": [
       "Vim ka vin",
@@ -318,7 +443,14 @@
     "aliases": [
       "Very Important Mas"
     ],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#171925",
+      "paper": "#242937",
+      "accent": "#ffe098",
+      "heading": "#fff4d8",
+      "source": "visuel"
+    }
   },
   {
     "id": "chenn-la",
@@ -327,11 +459,19 @@
     "description": "Chenn La fait partie des groupes à po qui animent les déboulés en Guadeloupe. Leurs tambours à peau donnent le rythme aux marcheurs et aux chants collectifs.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://thelinkfwi.fr/istwa-a-mas-chenn-la-jan-nou-ka-pati-jan-nou-ka-vire/"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190c0b",
+      "paper": "#2a1615",
+      "accent": "#f8de82",
+      "heading": "#fbf8ec",
+      "source": "visuel"
+    }
   },
   {
     "id": "mas-a-wobe",
@@ -345,7 +485,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0f0b19",
+      "paper": "#1b152a",
+      "accent": "#d482f8",
+      "heading": "#f6ecfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "inite-mas",
@@ -354,11 +501,19 @@
     "description": "Inité Mas fait partie des groupes à po qui animent les déboulés à Baie-Mahault. Leurs tambours à peau donnent le rythme aux marcheurs et aux chants collectifs.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.helloasso.com/associations/mouvman-kiltirel-inite-mas"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#19110b",
+      "paper": "#2a1e15",
+      "accent": "#f8d682",
+      "heading": "#fbf7ec",
+      "source": "visuel"
+    }
   },
   {
     "id": "sonje-sa",
@@ -367,11 +522,19 @@
     "description": "Sonjé Sa fait partie des groupes à po qui animent les déboulés à Sainte-Anne. Leurs tambours à peau donnent le rythme aux marcheurs et aux chants collectifs.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.helloasso.com/associations/association-sonje-sa"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1219",
+      "paper": "#151f2a",
+      "accent": "#f8dc82",
+      "heading": "#fbf7ec",
+      "source": "visuel"
+    }
   },
   {
     "id": "oualiapa",
@@ -384,7 +547,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b17",
+      "paper": "#2a1527",
+      "accent": "#f882b4",
+      "heading": "#fbecf3",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "ka-mass-ka",
@@ -397,7 +567,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#13190b",
+      "paper": "#212a15",
+      "accent": "#92f882",
+      "heading": "#eefbec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "mas-2-0",
@@ -406,11 +583,19 @@
     "description": "Mas 2.0 fait partie des groupes à po qui animent les déboulés en Guadeloupe. Leurs tambours à peau donnent le rythme aux marcheurs et aux chants collectifs.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://thelinkfwi.fr/mas-2-0-le-renouveau-du-mas-a-po-guadeloupeen/"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#211309",
+      "paper": "#36210d",
+      "accent": "#ffbf6a",
+      "heading": "#ffdfb4",
+      "source": "visuel"
+    }
   },
   {
     "id": "masko",
@@ -423,7 +608,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190c0b",
+      "paper": "#2a1615",
+      "accent": "#f8b682",
+      "heading": "#fbf3ec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "mas-a-yo",
@@ -438,7 +630,14 @@
     "aliases": [
       "Restan La"
     ],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1910",
+      "paper": "#152a1c",
+      "accent": "#82f8d9",
+      "heading": "#ecfbf7",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "nukila",
@@ -457,7 +656,14 @@
       "DEVIRE"
     ],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#19100b",
+      "paper": "#2a1c15",
+      "accent": "#f8c782",
+      "heading": "#fbf5ec",
+      "source": "visuel"
+    }
   },
   {
     "id": "mangrov-la",
@@ -466,11 +672,19 @@
     "description": "Mangrov'la fait partie des groupes à po qui animent les déboulés à Sainte-Rose. Leurs tambours à peau donnent le rythme aux marcheurs et aux chants collectifs.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.helloasso.com/associations/mangrov-la"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0f190b",
+      "paper": "#1a2a15",
+      "accent": "#f8e682",
+      "heading": "#fbf9ec",
+      "source": "visuel"
+    }
   },
   {
     "id": "mas-ay",
@@ -480,11 +694,19 @@
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
       "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
-      "RCI": "https://rci.fm/guadeloupe/infos/Culture/VIDEO-5-choses-savoir-sur-les-groupes-peaux"
+      "RCI": "https://rci.fm/guadeloupe/infos/Culture/VIDEO-5-choses-savoir-sur-les-groupes-peaux",
+      "Repère documentaire": "https://thelinkfwi.fr/istwa-a-mas-mas-ay-le-son-qui-bouscule-le-mas-a-po/"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#19110b",
+      "paper": "#2a1e15",
+      "accent": "#f8bf82",
+      "heading": "#fbf4ec",
+      "source": "visuel"
+    }
   },
   {
     "id": "ti-kanno",
@@ -493,11 +715,19 @@
     "description": "Ti Kanno fait partie des groupes à po qui animent les déboulés au Gosier. Leurs tambours à peau donnent le rythme aux marcheurs et aux chants collectifs.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.villedugosier.fr/vivre-au-gosier/vie-associative-et-des-quartiers/actualites-associatives/article/ti-kanno-ni-on-nouvo-bik-l-association-ti-kanno-a-un-nouveau-local"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1914",
+      "paper": "#152a21",
+      "accent": "#f8e282",
+      "heading": "#fbf8ec",
+      "source": "visuel"
+    }
   },
   {
     "id": "yo-min-m",
@@ -506,11 +736,19 @@
     "description": "Yo min'm fait partie des groupes à po qui animent les déboulés à Saint-François. Leurs tambours à peau donnent le rythme aux marcheurs et aux chants collectifs.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.helloasso.com/associations/association-yomin-m"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1914",
+      "paper": "#152a22",
+      "accent": "#f8ec82",
+      "heading": "#fbf9ec",
+      "source": "visuel"
+    }
   },
   {
     "id": "loko-la",
@@ -523,7 +761,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0c0b19",
+      "paper": "#16152a",
+      "accent": "#bb82f8",
+      "heading": "#f3ecfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "sik-a-mas",
@@ -536,7 +781,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#19100b",
+      "paper": "#2a1d15",
+      "accent": "#f8de82",
+      "heading": "#fbf8ec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "mas-an-mas",
@@ -545,11 +797,19 @@
     "description": "Mas An Mas fait partie des groupes à po qui animent les déboulés à Anse-Bertrand. Leurs tambours à peau donnent le rythme aux marcheurs et aux chants collectifs.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.lesilesdeguadeloupe.com/commerce-service/mas-an-mas-vin-joue/"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#241410",
+      "paper": "#381d13",
+      "accent": "#ffac71",
+      "heading": "#ffe6c8",
+      "source": "visuel"
+    }
   },
   {
     "id": "mas-moul-po",
@@ -562,7 +822,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b19",
+      "paper": "#29152a",
+      "accent": "#f882cd",
+      "heading": "#fbecf5",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "konplo",
@@ -575,7 +842,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#16190b",
+      "paper": "#252a15",
+      "accent": "#aaf882",
+      "heading": "#f1fbec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "sek-si-an-mas",
@@ -588,7 +862,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1219",
+      "paper": "#151f2a",
+      "accent": "#8288f8",
+      "heading": "#ecedfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "mbk",
@@ -603,7 +884,14 @@
     "aliases": [
       "Moun Bitasyon Kapestè"
     ],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b0e",
+      "paper": "#2a1519",
+      "accent": "#f89e82",
+      "heading": "#fbf0ec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "k-nani-mas",
@@ -616,7 +904,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b190d",
+      "paper": "#152a17",
+      "accent": "#82f8c0",
+      "heading": "#ecfbf4",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "toumblack-tns",
@@ -629,7 +924,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#110b19",
+      "paper": "#1d152a",
+      "accent": "#e382f8",
+      "heading": "#f8ecfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "magma",
@@ -642,7 +944,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#19150b",
+      "paper": "#2a2315",
+      "accent": "#eaf882",
+      "heading": "#f9fbec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "avan-van",
@@ -651,11 +960,19 @@
     "description": "Avan Van appartient aux formations à caisses claires du carnaval au Moule. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1919",
+      "paper": "#152a29",
+      "accent": "#82c8f8",
+      "heading": "#ecf5fb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "bouyot-doree",
@@ -668,7 +985,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b15",
+      "paper": "#2a1524",
+      "accent": "#f882a5",
+      "heading": "#fbecf1",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "waka",
@@ -677,11 +1001,19 @@
     "description": "Waka appartient aux formations à caisses claires du carnaval à Basse-Terre. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://rci.fm/guadeloupe/infos/Culture/Revivez-la-Giga-parade-maestro-du-Mardi-Gras-Basse-Terre"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#11190b",
+      "paper": "#1e2a15",
+      "accent": "#83f882",
+      "heading": "#edfbec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "double-face",
@@ -690,11 +1022,19 @@
     "description": "Double Face appartient aux formations à caisses claires du carnaval à Pointe-à-Pitre. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.lesilesdeguadeloupe.com/commerce-service/double-face-mas-xperience/"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b0d19",
+      "paper": "#15182a",
+      "accent": "#a382f8",
+      "heading": "#f0ecfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "guimbo-all-star",
@@ -703,11 +1043,19 @@
     "description": "Guimbo All Star appartient aux formations à caisses claires du carnaval à Pointe-à-Pitre. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://kkfet.com/event/guimbo-all-star-groupe-a-caisse-claire/"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190e0b",
+      "paper": "#2a1815",
+      "accent": "#f8c582",
+      "heading": "#fbf5ec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "waka-chire-band",
@@ -716,11 +1064,19 @@
     "description": "Waka Chiré Band appartient aux formations à caisses claires du carnaval à Sainte-Rose. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://rci.fm/guadeloupe/infos/Culture/Carnaval-de-Basse-Terre-le-groupe-Waka-Chire-Band-de-Sainte-Rose-sacre-Maestro-2026"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b18",
+      "paper": "#2a1528",
+      "accent": "#f882e0",
+      "heading": "#fbecf8",
+      "source": "visuel"
+    }
   },
   {
     "id": "van-leve-super-star",
@@ -733,7 +1089,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#160b19",
+      "paper": "#24152a",
+      "accent": "#f882e5",
+      "heading": "#fbecf8",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "matamba",
@@ -742,11 +1105,19 @@
     "description": "Matamba appartient aux formations à caisses claires du carnaval à Saint-François. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.villa-lagon-guadeloupe.com/programme-carnaval-guadeloupe/?page=2"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#081d1c",
+      "paper": "#153530",
+      "accent": "#ffdb66",
+      "heading": "#fff2c1",
+      "source": "visuel"
+    }
   },
   {
     "id": "pikanga",
@@ -759,7 +1130,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1519",
+      "paper": "#15232a",
+      "accent": "#82a0f8",
+      "heading": "#ecf0fb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "kasika",
@@ -769,13 +1147,21 @@
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
       "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
-      "Apple Music": "https://music.apple.com/fr/artist/kasika/313938638"
+      "Apple Music": "https://music.apple.com/fr/artist/kasika/313938638",
+      "Repère documentaire": "https://www.lesilesdeguadeloupe.com/fete-manifestation/kasika-chante-nwel-2026/"
     },
     "songs": [
       "Medley carnaval (1997) [Live]"
     ],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b11",
+      "paper": "#2a151d",
+      "accent": "#f88582",
+      "heading": "#fbedec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "senna-all-star",
@@ -788,7 +1174,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0d190b",
+      "paper": "#172a15",
+      "accent": "#82f8a8",
+      "heading": "#ecfbf1",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "kontak",
@@ -804,7 +1197,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b0d19",
+      "paper": "#15172a",
+      "accent": "#f882c9",
+      "heading": "#fbecf5",
+      "source": "visuel"
+    }
   },
   {
     "id": "karmelo",
@@ -817,7 +1217,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#19120b",
+      "paper": "#2a1f15",
+      "accent": "#f8ed82",
+      "heading": "#fbf9ec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "kiss",
@@ -830,7 +1237,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1916",
+      "paper": "#152a25",
+      "accent": "#82e0f8",
+      "heading": "#ecf8fb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "vidim",
@@ -839,11 +1253,19 @@
     "description": "Vidim appartient aux formations à caisses claires du carnaval à Basse-Terre. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.helloasso.com/associations/vidim"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b19",
+      "paper": "#2a1529",
+      "accent": "#f8e682",
+      "heading": "#fbf9ec",
+      "source": "visuel"
+    }
   },
   {
     "id": "soleil-d-argent",
@@ -856,7 +1278,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#14190b",
+      "paper": "#222a15",
+      "accent": "#9bf882",
+      "heading": "#f0fbec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "atout-band",
@@ -865,11 +1294,19 @@
     "description": "Atout band appartient aux formations à caisses claires du carnaval à Petit-Bourg. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1019",
+      "paper": "#151c2a",
+      "accent": "#8a82f8",
+      "heading": "#edecfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "golden-star-114",
@@ -882,7 +1319,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b0c",
+      "paper": "#2a1516",
+      "accent": "#f8ad82",
+      "heading": "#fbf2ec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "kalson-all-star",
@@ -895,7 +1339,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b190f",
+      "paper": "#152a1a",
+      "accent": "#82f8cf",
+      "heading": "#ecfbf6",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "karapat",
@@ -908,7 +1359,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#130b19",
+      "paper": "#20152a",
+      "accent": "#f282f8",
+      "heading": "#faecfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "akwarel",
@@ -921,7 +1379,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#19170b",
+      "paper": "#2a2615",
+      "accent": "#dbf882",
+      "heading": "#f7fbec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "la-couronne-verte",
@@ -934,7 +1399,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1819",
+      "paper": "#15272a",
+      "accent": "#82b9f8",
+      "heading": "#ecf3fb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "lyannaj",
@@ -947,7 +1419,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b14",
+      "paper": "#2a1521",
+      "accent": "#f88296",
+      "heading": "#fbecef",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "lyannaj-nord-basse-terre",
@@ -960,7 +1439,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#10190b",
+      "paper": "#1b2a15",
+      "accent": "#82f890",
+      "heading": "#ecfbee",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "pirouli-band",
@@ -969,11 +1455,19 @@
     "description": "Pirouli band appartient aux formations à caisses claires du carnaval en Guadeloupe. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.kariculture.net/carnaval-de-guadeloupe-dimanche-gras-habituel-pointe-a-pitre-2e-partie/"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#241021",
+      "paper": "#3a182c",
+      "accent": "#ffbe65",
+      "heading": "#ffe3bd",
+      "source": "visuel"
+    }
   },
   {
     "id": "senat-all-star",
@@ -982,11 +1476,19 @@
     "description": "Senat all star appartient aux formations à caisses claires du carnaval en Guadeloupe. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190f0b",
+      "paper": "#2a1b15",
+      "accent": "#f8d482",
+      "heading": "#fbf6ec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "karukera-star",
@@ -999,7 +1501,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1913",
+      "paper": "#152a21",
+      "accent": "#82f8f7",
+      "heading": "#ecfbfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "magistral",
@@ -1008,11 +1517,19 @@
     "description": "Magistral appartient aux formations à caisses claires du carnaval à Basse-Terre. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://rci.fm/guadeloupe/infos/Culture/Revivez-la-Giga-parade-maestro-du-Mardi-Gras-Basse-Terre"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#170b19",
+      "paper": "#27152a",
+      "accent": "#f882d6",
+      "heading": "#fbecf7",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "aqua-band-star",
@@ -1021,11 +1538,19 @@
     "description": "Aqua Band Star appartient aux formations à caisses claires du carnaval à Petit-Canal. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#17190b",
+      "paper": "#262a15",
+      "accent": "#b4f882",
+      "heading": "#f2fbec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "vibration",
@@ -1038,7 +1563,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1319",
+      "paper": "#15202a",
+      "accent": "#8291f8",
+      "heading": "#eceefb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "arioka",
@@ -1051,7 +1583,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b0f",
+      "paper": "#2a151a",
+      "accent": "#f89582",
+      "heading": "#fbefec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "excellence",
@@ -1060,11 +1599,19 @@
     "description": "Excellence appartient aux formations à caisses claires du carnaval aux Abymes. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b190c",
+      "paper": "#152a16",
+      "accent": "#82f8b7",
+      "heading": "#ecfbf3",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "ti-mawon",
@@ -1077,7 +1624,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#100b19",
+      "paper": "#1c152a",
+      "accent": "#d982f8",
+      "heading": "#f7ecfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "phoenix",
@@ -1090,7 +1644,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#19140b",
+      "paper": "#2a2215",
+      "accent": "#f4f882",
+      "heading": "#fafbec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "pikan",
@@ -1099,11 +1660,19 @@
     "description": "Pikan fait partie des groupes à synthés du carnaval à Vieux-Habitants. La sonorisation mobile permet aux musiciens de jouer en suivant le cortège.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.laboutiqueducarnaval.com/pikan/"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1918",
+      "paper": "#152a28",
+      "accent": "#82d1f8",
+      "heading": "#ecf6fb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "foud-la",
@@ -1116,7 +1685,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b17",
+      "paper": "#2a1526",
+      "accent": "#f882af",
+      "heading": "#fbecf2",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "ti-bwa",
@@ -1129,7 +1705,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#12190b",
+      "paper": "#1f2a15",
+      "accent": "#8cf882",
+      "heading": "#eefbec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "volcan",
@@ -1138,11 +1721,19 @@
     "description": "Formé en 1998 à Basse-Terre, Volcan appartient à la famille des groupes à synthés. La formation fait suivre son orchestre sonorisé dans les rues.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Repère documentaire": "https://www.lesilesdeguadeloupe.com/commerce-service/volcan-snap-carnaval/"
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b0e19",
+      "paper": "#15192a",
+      "accent": "#9a82f8",
+      "heading": "#efecfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "explosion-des-saintes",
@@ -1155,7 +1746,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190c0b",
+      "paper": "#2a1715",
+      "accent": "#f8bc82",
+      "heading": "#fbf3ec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "chire-band",
@@ -1168,7 +1766,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1911",
+      "paper": "#152a1d",
+      "accent": "#82f8de",
+      "heading": "#ecfbf8",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "vulcania",
@@ -1181,7 +1786,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#150b19",
+      "paper": "#23152a",
+      "accent": "#f882ef",
+      "heading": "#fbecfa",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "black-marbre",
@@ -1194,7 +1806,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#19190b",
+      "paper": "#2a2915",
+      "accent": "#ccf882",
+      "heading": "#f5fbec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "baillif-express",
@@ -1207,7 +1826,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0b1619",
+      "paper": "#15252a",
+      "accent": "#82aaf8",
+      "heading": "#ecf1fb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "lakou-zaboka",
@@ -1220,7 +1846,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#190b12",
+      "paper": "#2a151f",
+      "accent": "#f88287",
+      "heading": "#fbeced",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "sun-fly",
@@ -1233,7 +1866,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0e190b",
+      "paper": "#192a15",
+      "accent": "#82f89f",
+      "heading": "#ecfbf0",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "nassako",
@@ -1246,7 +1886,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#0d0b19",
+      "paper": "#17152a",
+      "accent": "#c182f8",
+      "heading": "#f4ecfb",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "kombin-a-mas",
@@ -1258,7 +1905,14 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe"
+    "category": "Groupe",
+    "palette": {
+      "bg": "#19110b",
+      "paper": "#2a1e15",
+      "accent": "#f8e382",
+      "heading": "#fbf8ec",
+      "source": "éditoriale"
+    }
   },
   {
     "id": "kolektif-mas-kiltirel",
@@ -1266,12 +1920,58 @@
     "city": "Les Abymes",
     "description": "Le collectif réunit des groupes à po et publie leur calendrier commun. Ses rendez-vous vont du bain du premier janvier au bilan de la saison, après la Mi-Carême.",
     "links": {
-      "Calendrier du collectif": "https://www.lesilesdeguadeloupe.com/fete-manifestation/gwoup-a-po-kalandriye-mas-2027/"
+      "Calendrier du collectif": "https://www.lesilesdeguadeloupe.com/fete-manifestation/gwoup-a-po-kalandriye-mas-2027/",
+      "Repère documentaire": "https://www.kariculture.net/kolektif-mas-kiltirel-presente-larel-an-nou/"
     },
     "songs": [],
     "aliases": [
       "KMK"
     ],
-    "category": "Collectif"
+    "category": "Collectif",
+    "palette": {
+      "bg": "#0b1915",
+      "paper": "#152a24",
+      "accent": "#82eaf8",
+      "heading": "#ecf9fb",
+      "source": "éditoriale"
+    }
+  },
+  {
+    "id": "mouvman-kalite",
+    "name": "Mouvman Kalité",
+    "category": "Groupe à po",
+    "city": "Guadeloupe",
+    "description": "Les tambours à po de Mouvman Kalité ouvrent la série de concerts de carnaval de la brasserie Lékouz à Goyave, le 9 janvier 2027.",
+    "links": {
+      "Concert à Goyave · KKFèt": "https://kkfet.com/event/mouvman-kalite-group-a-po-a-la-brasserie-lekouz/"
+    },
+    "songs": [],
+    "aliases": [],
+    "palette": {
+      "bg": "#10210f",
+      "paper": "#18321d",
+      "accent": "#d5ed86",
+      "heading": "#fff2bc",
+      "source": "éditoriale"
+    }
+  },
+  {
+    "id": "imperial",
+    "name": "Impérial",
+    "category": "Groupe à caisses claires",
+    "city": "Guadeloupe",
+    "description": "Caisses claires, costumes et plumes accompagnent la prestation d’Impérial à Goyave le 16 janvier 2027.",
+    "links": {
+      "Concert à Goyave · KKFèt": "https://kkfet.com/event/imperial-groupe-a-caisse-claire-en-live/"
+    },
+    "songs": [],
+    "aliases": [],
+    "palette": {
+      "bg": "#20102e",
+      "paper": "#361a42",
+      "accent": "#f3abdc",
+      "heading": "#f9d991",
+      "source": "éditoriale"
+    }
   }
 ]

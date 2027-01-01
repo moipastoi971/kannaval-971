@@ -1,0 +1,53 @@
+dialog.gp{--ink:#f4f4f4;--dim:#d2dae0;--line:color-mix(in srgb,var(--mint) 29%,var(--sea));--panel:color-mix(in srgb,var(--deep) 55%,var(--sea))}
+.gp .vshell,.gp .vbar{background:var(--panel)}
+.gp .vshell:before{display:none}
+.gp .vbar{background:var(--deep)}
+.gp .vphoto{isolation:isolate;min-height:clamp(340px,31vw,500px)}
+.gp .vphoto img{background:var(--sea)}
+.gp .vphoto .banner{object-fit:contain}
+.gp .vphoto img[hidden],.gp .vemblem[hidden]{display:none}
+.gp .vgallery:before{content:none}
+.gp .vgallery{justify-content:flex-start;gap:8px;min-width:0}
+.gp .vgallery .gcredit,.gp .vgallery small{margin-right:auto;line-height:1.35;overflow-wrap:anywhere}
+.gp .gcredit a{font-size:13px;font-weight:500;min-height:0;padding:0}
+.gp .vgallery button,.gp .gnum{flex:none}
+.gp .vemblem{border-radius:16px;object-fit:contain;width:86px;height:86px}
+.gp #v-title{overflow-wrap:anywhere;font-size:clamp(38px,4.2vw,72px);text-wrap:balance}
+.gp .gnet{display:flex;align-items:center;gap:0 16px;flex-wrap:wrap}
+.gp .gnet :is(button,a){padding:8px 0;margin:0;background:none;color:var(--mint);border:0;width:auto;font-size:14px}
+.gp .vlead{grid-template-columns:repeat(auto-fit,minmax(min(345px,100%),1fr))}
+.gp .vfeature{min-width:0;overflow-wrap:anywhere}
+.gp .vfeature:hover,.gp .vintro .vact:hover{background:var(--sand)}
+.gp #vselect{max-width:100%}
+.gp details summary{color:var(--mint);cursor:pointer;padding:12px 0}
+.gp .vintro .vact,.gp #vinfo a,.gp #group-wall button[type=submit]{color:#07121a}
+.gp #group-wall .actions .pick{color:var(--mint)}
+.gp .vblock small{color:var(--dim)}
+.gposter{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;gap:8px;padding:8%;color:var(--sand);text-align:center;isolation:isolate;overflow:hidden}
+.gposter:after,.gposter:before{content:"";position:absolute;inset:-40%;z-index:-1;background:repeating-radial-gradient(circle at 22% 22%,transparent 0 calc(var(--step) - 4px),var(--mint) calc(var(--step) - 3px) var(--step));transform:rotate(var(--angle));opacity:.34}
+.gposter:after{background:radial-gradient(closest-side,var(--deep) 26%,transparent 90%);opacity:1}
+.mot1 .gposter:before{background:repeating-linear-gradient(45deg,transparent 0 var(--step),var(--mint) var(--step) calc(var(--step) + 5px),transparent calc(var(--step) + 5px) calc(2 * var(--step)),var(--sand) calc(2 * var(--step)) calc(2 * var(--step) + 2px))}
+.mot2 .gposter:before{background:repeating-conic-gradient(from 25deg at 20% 28%,var(--mint) 0deg 3deg,transparent 3deg 9deg,var(--sand) 9deg 10deg,transparent 10deg 16deg)}
+.mot3 .gposter:before{background:radial-gradient(ellipse at 50% 0%,transparent 43%,var(--mint) 45% 51%,transparent 54%) 0 0/calc(2 * var(--step)) var(--step)}
+.gposter strong{font:700 clamp(38px,5.3vw,88px)/1.04 Fraunces,Georgia,serif;letter-spacing:-.045em;max-width:100%;overflow-wrap:anywhere;text-wrap:balance}
+.gposter span{color:var(--mint);font-size:14px;letter-spacing:.09em;font-weight:700}
+.gposter small{position:absolute;bottom:10px;right:10px;padding:3px 8px;font-size:11px;background:var(--deep);color:var(--dim);border-radius:6px}
+.gp .vphoto:has(img:not([hidden])) .gposter{visibility:hidden}
+.gp .vphoto:has(.banner){min-height:250px;align-self:center}
+.gp .vphoto:has(.banner) img{background:var(--deep)}
+.gp .vintro p{font-size:16px}
+.gp .vid .vloc{font-size:16px}
+@media(max-width:850px){
+.gp .vphoto{min-height:0;aspect-ratio:1.4}
+.gp .vphoto:has(.banner){min-height:0;aspect-ratio:2}
+.gp .vphoto:has(img[hidden]),.gp .vphoto:not(:has(img)){aspect-ratio:1.65}
+.gp .vemblem{width:63px;height:63px}
+.gp .vid:has(.vemblem) #v-title{padding-right:72px}
+.gp #v-title{font-size:clamp(30px,8.2vw,48px)}
+.gposter strong{font-size:clamp(24px,8vw,52px)}
+.gposter span{font-size:12px}
+.gposter small{font-size:10px;bottom:4px;right:4px}
+.gp .vfeature{gap:10px}
+.gp .vintro p{margin:0 0 14px}
+.gp .vhead{min-width:0}
+}

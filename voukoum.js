@@ -21,7 +21,7 @@ function renderVoukoum(g,pick,live=false){
  const go=(e,label)=>`<button class="vact" data-vdate="${safe(e.id)}">${label} <span>↓</span></button>`;
  const photos=['https://static.wixstatic.com/media/f2e19d_0eff976fc573401cbe9347a83e277675~mv2.jpg','https://static.wixstatic.com/media/f2e19d_632ca92c5451433f9854607b0b81ec60~mv2.jpg','https://static.wixstatic.com/media/f2e19d_f6c7245157f0427fa4bbea6e13fb03cd~mv2.jpg'];
  const news=[...upcoming,...events.filter(e=>!upcoming.includes(e)).reverse()].slice(0,3);
- dlg.classList.add('profile','vk');dlg.setAttribute('aria-labelledby','v-title');
+ dlg.dataset.gid=g.id;dlg.classList.add('profile','vk');dlg.setAttribute('aria-labelledby','v-title');
  const feature=(e,label)=>`<button class="vfeature" data-vdate="${safe(e.id)}">
  <span class="vday"><strong>${e.date.slice(-2)}</strong>${new Date(e.date+'T12:00Z').toLocaleString('fr',{month:'short'})}</span>
  <span><span class="vtag">${label} · ${safe(clock(e))}</span><b>${safe(e.title)}</b><small>${safe(place(e))}</small></span><i>→</i></button>`;
@@ -41,7 +41,7 @@ function renderVoukoum(g,pick,live=false){
  <div class="vlead">${feature(first,upcoming.length?'Prochain rendez-vous':'Dernière sortie')}${parade!==first?feature(parade,'Prochain déboulé'):upcoming[1]?feature(upcoming[1],'À suivre'):''}</div>
   <div id="v-actus" class="vblock"><div class="vcap">Carnaval 2027</div><h2>Les actus de Voukoum</h2>
  <div class="vnews">${news.map((e,i)=>`<div><img loading="lazy" src="${[photos[1],photos[0],photos[2]][i]}" alt="" referrerpolicy="no-referrer"><div class="vcap">${date(e)} · ${safe(clock(e))}</div><h3>${safe(e.title)}</h3><p>${safe(stories[e.id]||[e.theme,e.note,place(e)].filter(Boolean).join(' · '))}</p>${go(e,e.type==='Déboulé'?'Voir le parcours':'Situer le lieu')}</div>`).join('')}</div>
- <div class="vlinks">Sur le site de Voukoum ${visit(watch.news?.voukoum)}</div>
+ <div class="vlinks">Sur le site de Voukoum ${visit(watch.news?.voukoum)}${pressLinks(g)}</div>
  <small>Veille toutes les 4 h${watch.at?' · Dernier passage le '+new Date(watch.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}):''} · Les annonces sont tirées du programme de Voukoum.</small></div>
  <div id="v-route" class="vblock"><div class="vcap">An lari · Heures de Guadeloupe</div>
  <div class="vhead"><h2>Parcours</h2><select aria-label="Choisir la sortie" id="vselect">${events.map(e=>`<option value="${safe(e.id)}">${date(e)} · ${safe(e.type)}</option>`).join('')}</select></div>
@@ -153,7 +153,7 @@ function renderVoukoum(g,pick,live=false){
  }else mountWall($('#group-wall'),'g-voukoum');
 }
 
-function vouICS(e) {
+function vouICS(e,g={name:'Voukoum',id:'voukoum'}) {
   const time = /^([01]?\d|2[0-3])h([0-5]\d)?$/.exec(e.time);
   if (!time || !/^\d{4}-\d\d-\d\d$/.test(e.date)) return false;
   const stamp = date => date.toISOString().replace(/[-:]|\.\d{3}/g, '');
@@ -174,17 +174,17 @@ function vouICS(e) {
     return out;
   }
   const calendar = [
-    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Kannaval 971//Voukoum//FR',
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Kannaval 971//Groupes//FR',
     'BEGIN:VEVENT', 'UID:' + e.date + '-' + e.id + '@moipastoi971.github.io',
     'DTSTAMP:' + stamp(new Date()), 'DTSTART:' + stamp(start),
-    'SUMMARY:' + escapeText('Voukoum · ' + e.title), 'LOCATION:' + escapeText(place),
+    'SUMMARY:' + escapeText(g.name+' · ' + e.title), 'LOCATION:' + escapeText(place),
     'DESCRIPTION:' + escapeText([e.note, e.theme, 'Heure de Guadeloupe : ' + e.time].filter(Boolean).join('\n')),
-    'URL:https://moipastoi971.github.io/kannaval-971/#g-voukoum',
+    'URL:https://moipastoi971.github.io/kannaval-971/#g-'+g.id+'/'+e.id,
     'END:VEVENT', 'END:VCALENDAR', ''
   ].map(fold).join('\r\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([calendar], {type:'text/calendar;charset=utf-8'}));
-  a.download = 'voukoum-' + e.date + '.ics';
+  a.download = g.id+'-' + e.date + '.ics';
   document.body.append(a);
   a.click();
   a.remove();

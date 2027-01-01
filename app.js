@@ -53,7 +53,7 @@ function render(){
 }
 function reset(){q.value=city.value=kind.value=day.value='';when.value='next';render()}
 const link=(url,txt)=>'<a target="_blank" rel="noopener noreferrer" href="'+safe(url)+'">'+safe(txt)+' ↗</a>';
-const source=k=>link(data.sources[k],data.orgs[k.slice(1)]||({VOU:'Voukoum · Programme 2027',M:'Mediatac',A:'Arrêté municipal',T:'Ti Guadeloupe',R:'RCI',B:'RCI'}[k]||'Îles de Guadeloupe'));
+const source=k=>link(data.sources[k],data.orgs[k.slice(1)]||({KK9:'KKFèt',KK16:'KKFèt',KK23:'KKFèt',KK:'KKFèt',VOU:'Voukoum · Programme 2027',M:'Mediatac',A:'Arrêté municipal',T:'Ti Guadeloupe',R:'RCI',B:'RCI'}[k]||'Îles de Guadeloupe'));
 function openEvent(e){leaveProfile();
  history.replaceState(null,'','#'+e.id);
  const name=data.towns[e.city][0];
@@ -66,26 +66,28 @@ function openEvent(e){leaveProfile();
 }
 $('#close').onclick=()=>dlg.close();dlg.onclose=()=>{leaveProfile();history.replaceState(null,'',location.pathname+location.search);panel.replaceChildren()};
 $('#info').onclick=()=>{
- panel.innerHTML=watchInfo()+'<h2>Veille carnaval</h2><p>Guide indépendant et évolutif. Heures de Guadeloupe (UTC−4). Les annonces peuvent changer. Vérifiez la source avant de partir.</p><p>Veille programmée toutes les 4 h. Le relevé affiché indique la dernière édition disponible. Les annonces privées ou non publiées peuvent manquer.</p><h3>Programmes suivis</h3>'+Object.keys(data.orgs).map(k=>source('o'+k)).join('')+'<h3>Autres sources</h3>'+['M','A','B','R','W','E','K','L'].map(source).join('')+'<p>Les chiffres sur la carte regroupent les sorties par commune. Les tracés sont des reconstitutions indicatives. Les arrêtés municipaux font foi.</p><small>Fond et géométrie © contributeurs OpenStreetMap, ODbL. La carte charge des tuiles depuis OpenStreetMap. Centres indicatifs des communes complémentaires issus de geo.api.gouv.fr. Aucune géolocalisation demandée.</small>';
+ panel.innerHTML=watchInfo()+'<h2>Veille carnaval</h2><p>Guide indépendant et évolutif. Heures de Guadeloupe (UTC−4). Les annonces peuvent changer. Vérifiez la source avant de partir.</p><p>Veille programmée toutes les 4 h. Le relevé affiché indique la dernière édition disponible. Les annonces privées ou non publiées peuvent manquer.</p><h3>Programmes suivis</h3>'+Object.keys(data.orgs).map(k=>source('o'+k)).join('')+'<h3>Autres sources</h3>'+['M','A','B','R','W','E','K','L','KK'].map(source).join('')+'<p>Les chiffres sur la carte regroupent les sorties par commune. Les tracés sont des reconstitutions indicatives. Les arrêtés municipaux font foi.</p><small>Fond et géométrie © contributeurs OpenStreetMap, ODbL. La carte charge des tuiles depuis OpenStreetMap. Centres indicatifs des communes complémentaires issus de geo.api.gouv.fr. Aucune géolocalisation demandée.</small>';
  dlg.showModal();dlg.scrollTop=0
 };
 items.onclick=ev=>{let b=ev.target.closest('[data-key]');if(b)openEvent(data.events.find(e=>e.id===b.dataset.key))};
 toggle.onclick=()=>showMap(!document.body.classList.contains('mapmode'));
 async function refresh(){
- const res=await fetch('agenda.json',{cache:'no-cache'});if(!res.ok)throw Error();let next=await res.json();await updateFeed(next);
- if(data?.updated===next.updated&&data.check===next.check&&data.today===local())return;
+ const res=await fetch('agenda.json',{cache:'no-cache'});if(!res.ok)throw Error();const bytes=await res.arrayBuffer(),next=JSON.parse(new TextDecoder().decode(bytes));
+ if(globalThis.crypto?.subtle)next.feedBase=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
+ await updateFeed(next);
+ if(data?.feedBase===next.feedBase&&data?.updated===next.updated&&data.check===next.check&&data.today===local())return;
  data=next;data.today=local();const old=city.value;city.length=1;
  Object.entries(data.towns).filter(([k])=>k!=='mg').sort((a,b)=>a[1][0].localeCompare(b[1][0],'fr')).forEach(([k,[name]])=>city.add(new Option(name,k)));
  city.value=old;
  $('#stamp').innerHTML='Veille · Guadeloupe<br><b>'+new Date(data.check||data.updated).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+'</b>';
  if(Date.now()-Date.parse(data.check||data.updated)>6*3600000)$('#stamp').innerHTML+='<br>À actualiser';
  const previousId=selected?.id;render();
- if(dlg.open&&dlg.classList.contains('vk'))renderVoukoum(groups.find(g=>g.id==='voukoum'),$('#vselect').value,true);
+ if(dlg.open&&dlg.classList.contains('vk'))group(groups.find(g=>g.id===dlg.dataset.gid),$('#vselect')?.value,true);
  if(previousId){selected=rows.find(x=>x.id===previousId&&x.path);draw()}
 }
 $('#groups').onclick=directory;
 base();Promise.all([refresh(),fetch('visuels.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{visuals=v}).catch(()=>{}),fetch('groupes.json').then(r=>r.json()).then(g=>{groups=g.sort((a,b)=>a.name.localeCompare(b.name,'fr'))})]).then(()=>{
- const deep=()=>{if(location.hash.startsWith('#g-voukoum/'))return renderVoukoum(groups.find(g=>g.id==='voukoum'),location.hash.split('/')[1]);if(location.hash==='#groupes')return directory();const g=groups.find(g=>location.hash==='#g-'+g.id);if(g)return group(g);const e=data.events.find(e=>e.id===location.hash.slice(1));if(e)openEvent(e)};deep();window.onhashchange=deep;
+ const deep=()=>{if(location.hash.startsWith('#g-')){const [key,pick]=location.hash.slice(3).split('/');return group(groups.find(g=>g.id===key),pick)}if(location.hash==='#groupes')return directory();const e=data.events.find(e=>e.id===location.hash.slice(1));if(e)openEvent(e)};deep();window.onhashchange=deep;
  q.oninput=city.onchange=kind.onchange=render;
  day.onchange=()=>{when.value=day.value?'pick':'next';render()};
  when.onchange=()=>{day.value=when.value==='pick'?local():'';render();if(day.value)day.focus()};

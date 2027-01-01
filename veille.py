@@ -1,8 +1,9 @@
 """Relevé public des programmes. Aucun secret ni donnée de visiteur."""
 import concurrent.futures,datetime,hashlib,json,re,math,unicodedata
 from pathlib import Path
-from urllib.parse import urljoin,urlparse
+from urllib.parse import urljoin,urlparse,unquote
 from xml.etree import ElementTree as ET
+from email.utils import parsedate_to_datetime
 import requests
 from bs4 import BeautifulSoup
 def read(p,default=None):
@@ -46,6 +47,8 @@ def route(raw,city):
  return points
 urls=dict(a['sources'])
 urls.update(btRss='https://www.ville-basseterre.fr/index.php/actualites?format=feed&type=rss',goRss='https://villedegoyave.fr/fr/actualites?format=feed&type=rss',saRss='https://www.ville-sainteanne.fr/spip.php?page=backend',btArretes='https://www.ville-basseterre.fr/index.php/ma-mairie/arretes-municipaux')
+urls.update(linkRss='https://thelinkfwi.fr/feed/',cultureRss='https://www.kariculture.net/feed/',
+            presseRss='https://news.google.com/rss/search?q=carnaval+Guadeloupe+when:30d&hl=fr&gl=FR&ceid=FR:fr')
 for g in groups:
  for i,u in enumerate(g['links'].values()):
   if u.startswith('https://') and u not in urls.values():urls['g/'+g['id']+'/'+str(i)]=u
@@ -53,6 +56,103 @@ for gid,profile in read('visuels.json',{}).items():
  for kind in ('logo','cover'):
   u=profile.get(kind,{}).get('url','')
   if u.startswith('https://'):urls['image/'+gid+'/'+kind]=u
+
+# Un document commun ne prouve pas la participation de chaque groupe qui le cite.
+by_url={u:k for k,u in urls.items()}
+direct_labels={'Site du groupe','Programme du groupe','Programme 2027','Calendrier du collectif','Instagram','Facebook'}
+official={g['links']['Site du groupe']:g['id'] for g in groups if g['links'].get('Site du groupe')}
+def words(s):
+ s=''.join(c for c in unicodedata.normalize('NFD',s.lower()) if not unicodedata.combining(c))
+ return ' '.join(re.findall('[a-z0-9]+',s))
+aliases={}
+for group in groups:
+ for name in [group['name'],*group.get('aliases',[])]:
+  if words(name):aliases.setdefault(words(name),set()).add(group['id'])
+  if re.search("['’]",name):aliases.setdefault(words(re.sub("['’]",'',name)),set()).add(group['id'])
+names=re.compile(r'\b(?:'+'|'.join(map(re.escape,sorted(aliases,key=len,reverse=True)))+r')\b')
+ambiguous={'imperial','explosion','samba','excellence','vibration','kiss','volcan','magistral','magma','phoenix',
+           'double face','mas maten','mas an nou','ti bwa','50 50','lyannaj','waka','pikan'}
+def mentioned(text,trusted=False):
+ # Les noms les plus longs priment (Explosion V, Waka Chiré Band, Lyannaj...).
+ text=words(text)
+ for match in names.finditer(text):
+  name=match[0]
+  if not name or len(aliases[name])!=1:continue
+  if not trusted and (name in ambiguous or len(name)<4):
+   if not re.search(r'\b(?:groupe|gwoup|association|collectif|mas) (?:carnavalesque )?$',text[:match.start()]):continue
+  yield next(iter(aliases[name]))
+def participants(e):
+ result=set(mentioned(e.get('org',''),True))
+ # Ces notes sont les listes de groupes du programme saisi, pas du texte de presse.
+ lineup=e.get('org')=='Carnaval de Marie-Galante' and e['title']=='Bik à Carnaval'
+ for label,trusted in [(e['title'],False),(e.get('note',''),lineup)]:
+  if not re.search(r'\b(sans|absent|absence|annule|annulation|ni|forfait|retrait|desistement)\b',words(label)):
+   result.update(mentioned(label,trusted))
+ return result
+def group_report(events,good,changed):
+ index={}
+ for g in groups:
+  links={by_url[u]:title for title,u in g['links'].items() if u in by_url}
+  direct=sum(t in direct_labels for t in links.values())
+  ids=[]
+  for e in events:
+   if g['id'] not in e['participants']:continue
+   ids.append(e['id'])
+   for k in e.get('refs',[]):
+    if k in urls:links.setdefault(k,e['title'])
+  index[g['id']]=dict(events=ids,total=len(links),ok=sum(k in good for k in links),direct=direct,
+                       changed=[dict(title=t,url=urls[k]) for k,t in links.items() if k in changed])
+ return index
+def same_site(url,source):
+ try:
+  parsed=urlparse(url)
+  return parsed.scheme=='https' and not parsed.username and parsed.netloc==urlparse(source).netloc
+ except ValueError:return False
+def announce(result,source,title,url,rss=False):
+ # Ne jamais reprendre sous un nom de groupe une rubrique de site ou un lien partagé.
+ title=' '.join(title.split())
+ if not 8<len(title)<120 or not same_site(url,source):return
+ if re.search(r'\b20(?!27)\d\d\b',title):return
+ if not re.search(r'2027|parade|déboulé|carnaval|kannaval|konvwa|défilé|répétition|concert|masanblaj|vaval|mi-carême',title,re.I):return
+ if not rss and '2027' not in title and '2027' not in url and source not in official:return
+ gids=set(mentioned(title))
+ if source in official and not gids:gids.add(official[source])
+ for gid in gids:
+  links=result['news'].setdefault(gid,{})
+  if len(links)<5 and url not in links.values():links[title]=url
+def press(result,node,source):
+ title=' '.join((node.findtext('{*}title') or '').split())
+ url=(node.findtext('{*}link') or '').strip()
+ if not same_site(url,source) or not re.search(r'carnaval|déboulé|masanblaj|parade|vaval|mi-carême|konvwa|kannaval|gwoup a po',title,re.I):return
+ if re.search(r'\b20(?!27)\d\d\b',title):return
+ if 'news.google.com' in source:
+  publisher=node.find('{*}source')
+  if publisher is None:return
+  try:host=urlparse(publisher.get('url','')).hostname or ''
+  except ValueError:return
+  if not any(host==d or host.endswith('.'+d) for d in ['rci.fm','franceinfo.fr','franceantilles.fr','karibinfo.com','guadeloupe.fr','thelinkfwi.fr','francetvpro.fr','kariculture.net','la1ere.fr']):return
+ try:
+  published=parsedate_to_datetime(node.findtext('{*}pubDate',''))
+  if not 0<=(datetime.datetime.fromisoformat(now)-published).days<31:return
+ except (TypeError,ValueError,OverflowError):return
+ for gid in set(mentioned(title)):
+  rows=result['press'].setdefault(gid,[])
+  if len(rows)<4 and not any(r['url']==url for r in rows):
+   rows.append(dict(title=title[:170],date=published.strftime('%d/%m/%Y'),url=url))
+def route_event(k,u,title,events):
+ if not same_site(u,urls[k]) or not re.search(r'\.(geojson|gpx)$',u,re.I):return None
+ label=words(title+' '+unquote(urlparse(u).path))
+ if re.search(r'\b20(?!27)\d\d\b|\b(annule|reporte|suspendu|annulation|report|suspension)\b',label):return None
+ gid=official.get(urls[k])
+ matches=[e for e in events if (k in e['refs'] or gid in e['participants'])
+          and e['type'] in ('Parade','Déboulé') and len(norm(e['title']))>=6
+          and (' '+words(e['title'])+' ') in (' '+label+' ') and e['date'][:4] in label]
+ # Une même sortie peut être rejouée à la mi-carême. Seule une date complète
+ # permet alors de distinguer les fichiers de parcours de la même édition.
+ dates=set(re.findall(r'\b(2027) (\d{2}) (\d{2})\b',label))
+ dates.update((year,month,day) for day,month,year in re.findall(r'\b(\d{2}) (\d{2}) (2027)\b',label))
+ if dates:matches=[e for e in matches if tuple(e['date'].split('-')) in dates]
+ return matches[0] if len(matches)==1 else None
 def inspect(pair):
  k,u=pair
  try:
@@ -71,7 +171,7 @@ def inspect(pair):
    root=ET.fromstring(raw)
    return k,(digest(raw),raw,root)
   s=BeautifulSoup(raw,'html.parser')
-  if not s.get_text(strip=True) or re.search('captcha|just a moment|login • instagram|access denied',str(s.title),re.I):raise ValueError()
+  if not s.get_text(strip=True) or re.search('captcha|just a moment|login • instagram|access denied|log in to facebook|se connecter à facebook|connexion • instagram',str(s.title),re.I):raise ValueError()
   text=' '.join((s.main or s).stripped_strings)
   if len(text)<50:raise ValueError()
   if 'lesilesdeguadeloupe.com' in u:
@@ -83,7 +183,7 @@ if __name__=='__main__':
  with concurrent.futures.ThreadPoolExecutor(5) as pool: docs=dict(pool.map(inspect,urls.items()))
  good={k:v[0] for k,v in docs.items() if v}
  if not good:raise RuntimeError('Aucune source lisible')
- result=dict(at=now,total=len(urls),ok=len(good),failed=[k for k,v in docs.items() if not v],hashes={**previous.get('hashes',{}),**good},changed=[k for k,h in good.items() if previous.get('hashes',{}).get(k,h)!=h],routes={},alerts=[],news={},extra=[],base=digest(Path('agenda.json').read_bytes()))
+ result=dict(at=now,total=len(urls),ok=len(good),failed=[k for k,v in docs.items() if not v],hashes={**previous.get('hashes',{}),**good},changed=[k for k,h in good.items() if previous.get('hashes',{}).get(k,h)!=h],routes={},alerts=[],news={},press={},extra=[],base=digest(Path('agenda.json').read_bytes()))
  events={e['id']:e for e in a['events']}
  for key,cfg in registry.items():
   e=events[key]
@@ -98,34 +198,28 @@ if __name__=='__main__':
  for key,old in previous.get('routes',{}).items():
   if key in events and key not in registry and old.get('url'):
    result['routes'][key]={**old,'stale':True}
+ paths=[]
  for k,doc in docs.items():
   if not doc or doc[2] is None:continue
   s=doc[2]
   if k.endswith('Rss'):
    for node in s.findall('.//{*}item'):
+    if k in ('linkRss','cultureRss','presseRss'):
+     press(result,node,urls[k])
+     continue
     title=node.findtext('{*}title','').strip()
     url=node.findtext('{*}link','').strip()
     if re.search(r'carnaval|déboulé|masanblaj|parade|vaval|mi-carême',title,re.I):
+     announce(result,urls[k],title,url,True)
      result['alerts'].append({'title':title[:110],'url':url if url.startswith('https://') and urlparse(url).hostname==urlparse(urls[k]).hostname else urls[k]})
    continue
-  if k.startswith('g/') and not any(x in urls[k] for x in ('apple.com','instagram.com','facebook.com','wikipedia.org','youtube.com','rci.fm','lesilesdeguadeloupe.com','annuaire')):
-   gid=k.split('/')[1]
-   for tag in s.select('a[href]'):
-    title=tag.get_text(' ',strip=True)
-    if 8<len(title)<100 and re.search(r'2027|parade|déboulé|carnaval|agenda|répétition|concert',title,re.I):
-     u=urljoin(urls[k],tag['href'])
-     if u.startswith('https://') and urlparse(u).hostname==urlparse(urls[k]).hostname and '?' not in u:
-      result['news'].setdefault(gid,{})[title]=u
-      if len(result['news'][gid])>=4:break
+  if any(urlparse(urls[k]).hostname.endswith(x) for x in ('apple.com','instagram.com','facebook.com','wikipedia.org','youtube.com')):continue
   for tag in s.select('a[href]'):
-   u=urljoin(urls[k],tag['href'])
-   if not re.search(r'\.(geojson|gpx)$',u,re.I) or urlparse(u).hostname!=urlparse(urls[k]).hostname:continue
-   label=norm(tag.get_text(' ',strip=True)+' '+u)
-   matches=[e for e in events.values() if k in e['refs'] and len(norm(e['title']))>=6 and norm(e['title']) in label and '2027' in label and e['type'] in ['Parade','Déboulé']]
-   if len(matches)==1 and matches[0]['id'] not in registry:
-    e=matches[0]
-    try:result['routes'][e['id']]=dict(path=route(get(u),e['city']),steps=[],url=u,at=now)
-    except Exception:pass
+   try:u=urljoin(urls[k],tag['href'])
+   except ValueError:continue
+   title=tag.get_text(' ',strip=True)
+   if '?' not in u and '#' not in u:announce(result,urls[k],title,u)
+   if re.search(r'\.(geojson|gpx)$',u,re.I):paths.append((k,u,title))
  if docs.get('M'):
   result['times']={}
   # Dates et communes explicites uniquement. Ne pas écraser une annonce recoupée.
@@ -150,5 +244,19 @@ if __name__=='__main__':
  else:
   result['extra']=previous.get('extra',[])
   result['times']=previous.get('times',{})
+ events.update({e['id']:e for e in result['extra']})
+ for e in events.values():e['participants']=participants(e)
+ candidates={}
+ for k,u,title in paths:
+  e=route_event(k,u,title,events.values())
+  if e and e['id'] not in registry:candidates.setdefault(e['id'],set()).add(u)
+ for key,links in candidates.items():
+  if len(links)>1:
+   result['routes'][key]={'hold':True}
+   continue
+  u=next(iter(links))
+  try:result['routes'][key]=dict(path=route(get(u),events[key]['city']),steps=[],url=u,at=now)
+  except Exception:pass
+ result['groups']=group_report(events.values(),good,result['changed'])
  Path('suivi.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n',encoding='utf8')
  print('Sources lisibles',len(good),'sur',len(urls),'changements',result['changed'],'nouvelles annonces',len(result['extra']))

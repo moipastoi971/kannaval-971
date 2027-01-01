@@ -28,10 +28,10 @@
   },
   "nukila": {
     "cover": {
-      "url": "https://cdn.helloasso.com/img/photos/croppedimage-b84375b2daa44668928e9e04ae67a50a.png?height=240&img_format=webp&quality=80&resize=fill&width=920",
-      "source": "https://www.helloasso.com/associations/nukila",
-      "credit": "Fiche de l’association sur HelloAsso",
-      "type": "Bannière"
+      "url": "https://thelinkfwi.fr/wp-content/uploads/2025/02/Nukila-9-1800x600.jpg",
+      "source": "https://thelinkfwi.fr/istwa-a-mas-nukila-le-nouveau-mas-a-po-de-la-guadeloupe/",
+      "credit": "The Link FWI · Reportage",
+      "type": "Photo"
     },
     "logo": {
       "url": "https://cdn.helloasso.com/img/logos/croppedimage-e637a72762f74b65a9b5338373338ce7.png?height=140&img_format=webp&quality=80&resize=fill&width=140",
@@ -41,7 +41,27 @@
     "gallery": {
       "url": "https://thelinkfwi.fr/istwa-a-mas-nukila-le-nouveau-mas-a-po-de-la-guadeloupe/",
       "title": "Reportage photo · The Link FWI"
-    }
+    },
+    "photos": [
+      {
+        "url": "https://cdn.helloasso.com/img/photos/croppedimage-b84375b2daa44668928e9e04ae67a50a.png?height=240&img_format=webp&quality=80&resize=fill&width=920",
+        "source": "https://www.helloasso.com/associations/nukila",
+        "credit": "Fiche de l’association sur HelloAsso",
+        "type": "Bannière"
+      },
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2025/02/Nukila--1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/istwa-a-mas-nukila-le-nouveau-mas-a-po-de-la-guadeloupe/",
+        "credit": "The Link FWI · Reportage",
+        "type": "Photo"
+      },
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2025/02/Nukila-6-1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/istwa-a-mas-nukila-le-nouveau-mas-a-po-de-la-guadeloupe/",
+        "credit": "The Link FWI · Reportage",
+        "type": "Photo"
+      }
+    ]
   },
   "waka-chire-band": {
     "logo": {
@@ -65,7 +85,15 @@
       "source": "https://www.helloasso.com/associations/mas-ka-kle",
       "credit": "Fiche de l’association sur HelloAsso",
       "type": "Bannière"
-    }
+    },
+    "photos": [
+      {
+        "url": "https://cdn.iris-etourism.io/media/ctig/8103494/b85a509110a431a0-800x520.webp",
+        "source": "https://www.lesilesdeguadeloupe.com/fete-manifestation/wikenn-kiltirel-2027-nou-an-kalpye/",
+        "credit": "Wikenn Kiltirel · CTIG",
+        "type": "Bannière"
+      }
+    ]
   },
   "akiyo": {
     "logo": {
@@ -79,14 +107,22 @@
       "credit": "Otto Von Viani · CC BY-SA 4.0 · cadrage adapté à l’écran",
       "type": "Photo",
       "licence": "https://creativecommons.org/licenses/by-sa/4.0/"
-    }
+    },
+    "photos": [
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2024/06/omaj-velo-3-1-sur-1-1-scaled.jpg",
+        "source": "https://thelinkfwi.fr/memorial-velo-2024-akiyo-rend-hommage-a-marcel-lollia-dit-velo/",
+        "credit": "The Link FWI · Hommage à Vélo",
+        "type": "Photo"
+      }
+    ]
   },
   "mas-ay": {
     "cover": {
-      "url": "https://cdn.helloasso.com/img/photos/croppedimage-0b21cbcd02c8458ab45f6b969e749104.png?height=240&img_format=webp&quality=80&resize=fill&width=920",
-      "source": "https://www.helloasso.com/associations/mas-ay",
-      "credit": "Fiche de l’association sur HelloAsso",
-      "type": "Bannière"
+      "url": "https://thelinkfwi.fr/wp-content/uploads/2026/02/Mas-ay-3-1620x1080.jpg",
+      "source": "https://thelinkfwi.fr/istwa-a-mas-mas-ay-le-son-qui-bouscule-le-mas-a-po/",
+      "credit": "The Link FWI · Reportage",
+      "type": "Photo"
     },
     "logo": {
       "url": "https://cdn.helloasso.com/img/logos/croppedimage-db97aed7deb043008cc1be4b538625b3.png?height=140&img_format=webp&quality=80&resize=fill&width=140",
@@ -96,7 +132,21 @@
     "gallery": {
       "url": "https://thelinkfwi.fr/istwa-a-mas-mas-ay-le-son-qui-bouscule-le-mas-a-po/",
       "title": "Reportage photo · The Link FWI"
-    }
+    },
+    "photos": [
+      {
+        "url": "https://cdn.helloasso.com/img/photos/croppedimage-0b21cbcd02c8458ab45f6b969e749104.png?height=240&img_format=webp&quality=80&resize=fill&width=920",
+        "source": "https://www.helloasso.com/associations/mas-ay",
+        "credit": "Fiche de l’association sur HelloAsso",
+        "type": "Bannière"
+      },
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2026/02/Mas-ay--1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/istwa-a-mas-mas-ay-le-son-qui-bouscule-le-mas-a-po/",
+        "credit": "The Link FWI · Reportage",
+        "type": "Photo"
+      }
+    ]
   },
   "moun-ki-moun": {
     "logo": {
@@ -107,7 +157,39 @@
     "gallery": {
       "url": "https://thelinkfwi.fr/istwa-a-mas-moun-ki-moun-konnet-pase-a-w-se-on-biye-pou-demen/",
       "title": "Reportage photo · The Link FWI"
-    }
+    },
+    "cover": {
+      "url": "https://www.geedme.com/wp-content/uploads/2026/12/Defile-carnaval-Pointe-a-Pitre-groupe-a-po-costumes-Geedme-1-1024x682.webp",
+      "source": "https://www.geedme.com/reservation/immersion-carnaval-groupe-a-po-moun-ki-moun/",
+      "credit": "Geedme · Moun Ki Moun",
+      "type": "Photo"
+    },
+    "photos": [
+      {
+        "url": "https://www.geedme.com/wp-content/uploads/2026/12/Defile-carnaval-Pointe-a-Pitre-coiffes-cornes-Geedme-3-1024x768.webp",
+        "source": "https://www.geedme.com/reservation/immersion-carnaval-groupe-a-po-moun-ki-moun/",
+        "credit": "Geedme · Moun Ki Moun",
+        "type": "Photo"
+      },
+      {
+        "url": "https://www.geedme.com/wp-content/uploads/2026/12/Defile-carnaval-Pointe-a-Pitre-chants-accueil-Geedme-6-768x1024.webp",
+        "source": "https://www.geedme.com/reservation/immersion-carnaval-groupe-a-po-moun-ki-moun/",
+        "credit": "Geedme · Moun Ki Moun",
+        "type": "Photo"
+      },
+      {
+        "url": "https://www.geedme.com/wp-content/uploads/2026/12/Defile-carnaval-Pointe-a-Pitre-costumes-chachas-Geedme-4-768x1024.webp",
+        "source": "https://www.geedme.com/reservation/immersion-carnaval-groupe-a-po-moun-ki-moun/",
+        "credit": "Geedme · Moun Ki Moun",
+        "type": "Photo"
+      },
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2024/02/Moun-Ki-Moun-7-1473x1080.jpg",
+        "source": "https://thelinkfwi.fr/istwa-a-mas-moun-ki-moun-konnet-pase-a-w-se-on-biye-pou-demen/",
+        "credit": "The Link FWI · Reportage",
+        "type": "Photo"
+      }
+    ]
   },
   "nasyon-a-neg-mawon": {
     "cover": {
@@ -168,15 +250,35 @@
       "credit": "Fiche de l’association sur HelloAsso"
     },
     "cover": {
-      "url": "https://cdn.helloasso.com/img/photos/cropped-image-6fceb442d6ba4100b4879f42526161df.png?height=240&img_format=webp&quality=80&resize=fill&width=920",
-      "source": "https://www.helloasso.com/associations/chenn-la",
-      "credit": "Fiche de l’association sur HelloAsso",
-      "type": "Bannière"
+      "url": "https://thelinkfwi.fr/wp-content/uploads/2024/02/Chenn-La-7-1620x1080.jpg",
+      "source": "https://thelinkfwi.fr/istwa-a-mas-chenn-la-jan-nou-ka-pati-jan-nou-ka-vire/",
+      "credit": "The Link FWI · Reportage",
+      "type": "Photo"
     },
     "gallery": {
       "url": "https://thelinkfwi.fr/istwa-a-mas-chenn-la-jan-nou-ka-pati-jan-nou-ka-vire/",
       "title": "Reportage photo · The Link FWI"
-    }
+    },
+    "photos": [
+      {
+        "url": "https://cdn.helloasso.com/img/photos/cropped-image-6fceb442d6ba4100b4879f42526161df.png?height=240&img_format=webp&quality=80&resize=fill&width=920",
+        "source": "https://www.helloasso.com/associations/chenn-la",
+        "credit": "Fiche de l’association sur HelloAsso",
+        "type": "Bannière"
+      },
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2024/02/Chenn-La-5-1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/istwa-a-mas-chenn-la-jan-nou-ka-pati-jan-nou-ka-vire/",
+        "credit": "The Link FWI · Reportage",
+        "type": "Photo"
+      },
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2024/02/Chenn-La-4-1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/istwa-a-mas-chenn-la-jan-nou-ka-pati-jan-nou-ka-vire/",
+        "credit": "The Link FWI · Reportage",
+        "type": "Photo"
+      }
+    ]
   },
   "kle-la": {
     "cover": {
@@ -209,25 +311,69 @@
       "url": "images/kontak.jpg",
       "source": "https://www.guadeloupekontak.com/",
       "credit": "Kontak · Identité du groupe"
+    },
+    "gallery": {
+      "url": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre",
+      "title": "Photos de la parade de 2024 · RCI"
     }
   },
   "mas-2-0": {
     "gallery": {
       "url": "https://thelinkfwi.fr/mas-2-0-le-renouveau-du-mas-a-po-guadeloupeen/",
       "title": "Reportage photo · The Link FWI"
-    }
+    },
+    "cover": {
+      "url": "https://thelinkfwi.fr/wp-content/uploads/2025/03/Mas-2.0-11-1620x1080.jpg",
+      "source": "https://thelinkfwi.fr/mas-2-0-le-renouveau-du-mas-a-po-guadeloupeen/",
+      "credit": "The Link FWI · Reportage",
+      "type": "Photo"
+    },
+    "photos": [
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2025/03/Mas-2.0-7-1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/mas-2-0-le-renouveau-du-mas-a-po-guadeloupeen/",
+        "credit": "The Link FWI · Reportage",
+        "type": "Photo"
+      }
+    ]
   },
   "vim": {
     "gallery": {
       "url": "https://thelinkfwi.fr/istwa-a-mas-vim-lheure-de-la-transmission/",
       "title": "Reportage photo · The Link FWI"
+    },
+    "cover": {
+      "url": "https://thelinkfwi.fr/wp-content/uploads/2026/03/Mas-Zabym-scaled.jpg",
+      "source": "https://thelinkfwi.fr/istwa-a-mas-vim-lheure-de-la-transmission/",
+      "credit": "The Link FWI · Reportage",
+      "type": "Photo"
     }
   },
   "kongo-karayib": {
     "gallery": {
       "url": "https://www.lesilesdeguadeloupe.com/fete-manifestation/kongo-karayib/",
       "title": "En images · lesilesdeguadeloupe.com"
-    }
+    },
+    "cover": {
+      "url": "https://thelinkfwi.fr/wp-content/uploads/2025/03/Mas-Maten-4-scaled.jpg",
+      "source": "https://thelinkfwi.fr/mas-maten-2025-kongo-karayib/",
+      "credit": "The Link FWI · Mas Maten 2025",
+      "type": "Photo"
+    },
+    "photos": [
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2025/03/Mas-Maten-2-1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/mas-maten-2025-kongo-karayib/",
+        "credit": "The Link FWI · Mas Maten 2025",
+        "type": "Photo"
+      },
+      {
+        "url": "https://thelinkfwi.fr/wp-content/uploads/2025/03/Mas-Maten-3-1620x1080.jpg",
+        "source": "https://thelinkfwi.fr/mas-maten-2025-kongo-karayib/",
+        "credit": "The Link FWI · Mas Maten 2025",
+        "type": "Photo"
+      }
+    ]
   },
   "kasika": {
     "gallery": {
@@ -239,6 +385,11 @@
     "gallery": {
       "url": "https://kkfet.com/event/guimbo-all-star-groupe-a-caisse-claire/",
       "title": "En images · kkfet.com"
+    },
+    "logo": {
+      "url": "https://www.laboutiqueducarnaval.com/wp-content/uploads/2025/11/guimbo_all_stars.jpg",
+      "source": "https://www.laboutiqueducarnaval.com/guimbo-all-stars/",
+      "credit": "La Boutique du Carnaval · fiche du groupe"
     }
   },
   "yon-de-mas": {
@@ -251,12 +402,128 @@
     "gallery": {
       "url": "https://www.karibinfo.com/news/guadeloupe-carnaval-kmawon-10-ans-et-un-reservoir-dinspiration/",
       "title": "En images · Karib’Info"
+    },
+    "cover": {
+      "url": "https://cdn.iris-etourism.io/media/ctig/8076781/aee81868e593cd8c-800x520.webp",
+      "source": "https://www.lesilesdeguadeloupe.com/fete-manifestation/brek-si-brek/",
+      "credit": "Brèk si Brèk · CTIG",
+      "type": "Bannière"
     }
   },
   "kolektif-mas-kiltirel": {
     "gallery": {
       "url": "https://www.kariculture.net/kolektif-mas-kiltirel-presente-larel-an-nou/",
       "title": "Exposition · Kariculture"
+    }
+  },
+  "pikan": {
+    "logo": {
+      "url": "https://www.laboutiqueducarnaval.com/wp-content/uploads/2025/11/pikan.jpg",
+      "source": "https://www.laboutiqueducarnaval.com/pikan/",
+      "credit": "La Boutique du Carnaval · fiche du groupe"
+    }
+  },
+  "pirouli-band": {
+    "logo": {
+      "url": "https://www.laboutiqueducarnaval.com/wp-content/uploads/2025/11/pirouli_band.jpg",
+      "source": "https://www.laboutiqueducarnaval.com/pirouli-band/",
+      "credit": "La Boutique du Carnaval · fiche du groupe"
+    },
+    "cover": {
+      "url": "https://www.kariculture.net/wp-content/uploads/2019/03/Dimanche-Gras2-Guadeloupe-0.jpg",
+      "source": "https://www.kariculture.net/carnaval-de-guadeloupe-dimanche-gras-habituel-pointe-a-pitre-2e-partie/",
+      "credit": "Kariculture · Dimanche gras 2019",
+      "type": "Photo"
+    }
+  },
+  "double-face": {
+    "cover": {
+      "url": "https://cdn.iris-etourism.io/media/ctig/7835765/2cd8322c0e8ab788-800x520.webp",
+      "source": "https://www.lesilesdeguadeloupe.com/commerce-service/double-face-mas-xperience/",
+      "credit": "Comité du tourisme des îles de Guadeloupe · fiche de la prestation",
+      "type": "Photo"
+    }
+  },
+  "volcan": {
+    "cover": {
+      "url": "https://cdn.iris-etourism.io/media/ctig/7836629/3383cf65329e4d70-800x520.webp",
+      "source": "https://www.lesilesdeguadeloupe.com/commerce-service/volcan-snap-carnaval/",
+      "credit": "Comité du tourisme des îles de Guadeloupe · fiche de la prestation",
+      "type": "Photo"
+    }
+  },
+  "matamba": {
+    "cover": {
+      "url": "https://www.villa-lagon-guadeloupe.com/photo/art/default/3683803-9362616.jpg?v=1390740386",
+      "source": "https://www.villa-lagon-guadeloupe.com/programme-carnaval-guadeloupe/?page=2",
+      "credit": "Villa Lagon Guadeloupe",
+      "type": "Photo"
+    },
+    "photos": [
+      {
+        "url": "https://www.villa-lagon-guadeloupe.com/photo/art/default/3683803-7669811.jpg?v=1358598922",
+        "source": "https://www.villa-lagon-guadeloupe.com/programme-carnaval-guadeloupe/?page=2",
+        "credit": "Villa Lagon Guadeloupe",
+        "type": "Photo"
+      }
+    ]
+  },
+  "mas-an-mas": {
+    "cover": {
+      "url": "https://cdn.iris-etourism.io/media/ctig/7838284/12ed4e00017b230d-800x520.webp",
+      "source": "https://www.lesilesdeguadeloupe.com/commerce-service/mas-an-mas-vin-joue/",
+      "credit": "Comité du tourisme des îles de Guadeloupe",
+      "type": "Photo"
+    },
+    "photos": [
+      {
+        "url": "https://cdn.iris-etourism.io/media/ctig/7838284/4fcc25529b845869-380x250.webp",
+        "source": "https://www.lesilesdeguadeloupe.com/commerce-service/mas-an-mas-vin-joue/",
+        "credit": "Comité du tourisme des îles de Guadeloupe",
+        "type": "Photo"
+      }
+    ]
+  },
+  "senat-all-star": {
+    "gallery": {
+      "url": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre",
+      "title": "Photos de la parade de 2024 · RCI"
+    }
+  },
+  "aqua-band-star": {
+    "gallery": {
+      "url": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre",
+      "title": "Photos de la parade de 2024 · RCI"
+    }
+  },
+  "excellence": {
+    "gallery": {
+      "url": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre",
+      "title": "Photos de la parade de 2024 · RCI"
+    }
+  },
+  "atout-band": {
+    "gallery": {
+      "url": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre",
+      "title": "Photos de la parade de 2024 · RCI"
+    }
+  },
+  "avan-van": {
+    "gallery": {
+      "url": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre",
+      "title": "Photos de la parade de 2024 · RCI"
+    }
+  },
+  "waka": {
+    "gallery": {
+      "url": "https://rci.fm/guadeloupe/infos/Culture/Revivez-la-Giga-parade-maestro-du-Mardi-Gras-Basse-Terre",
+      "title": "Photos de la parade de 2024 · RCI"
+    }
+  },
+  "magistral": {
+    "gallery": {
+      "url": "https://rci.fm/guadeloupe/infos/Culture/Revivez-la-Giga-parade-maestro-du-Mardi-Gras-Basse-Terre",
+      "title": "Photos de la parade de 2024 · RCI"
     }
   }
 }
