@@ -18,26 +18,34 @@ function renderVoukoum(g,pick,live=false){
  vou0110:'Bandeau rouge, mélasse et noir de fumée. Le Mas-a-Kongo rend hommage à Guy Pommier, maître de la danse sur bâton à Basse-Terre.',
  vou0117:'De l’argile sur la peau, des feuillages autour du corps. Après le déboulé, les participants rejoignent la mer à Rivière-Sens pour le démofwazaj.'
  };
- const go=(e,label)=>`<button class="vact" data-vdate="${safe(e.id)}">${label} <span>↗</span></button>`;
+ const go=(e,label)=>`<button class="vact" data-vdate="${safe(e.id)}">${label} <span>↓</span></button>`;
  const photos=['https://static.wixstatic.com/media/f2e19d_0eff976fc573401cbe9347a83e277675~mv2.jpg','https://static.wixstatic.com/media/f2e19d_632ca92c5451433f9854607b0b81ec60~mv2.jpg','https://static.wixstatic.com/media/f2e19d_f6c7245157f0427fa4bbea6e13fb03cd~mv2.jpg'];
  const news=[...upcoming,...events.filter(e=>!upcoming.includes(e)).reverse()].slice(0,3);
  dlg.classList.add('profile','vk');dlg.setAttribute('aria-labelledby','v-title');
- panel.innerHTML=`<div class="vbar"><button id="vback">‹ Groupes</button><div>${[['route','Parcours'],['actus','Actus'],['agenda','Agenda'],['culture','Mizik'],['mur','Photos']].map(([id,t])=>`<button data-j="${id}">${t}</button>`).join('')}</div></div>
- <div class="vhero">
- <div class="vbrand"><div class="vcap">Mouvman Kiltirèl Gwadloup</div>
- <h1 id="v-title" aria-label="Voukoum">${[...'VOUKOUM'].map(l=>`<span>${l}</span>`).join('')}</h1>
- <div class="vline">Bas-du-Bourg · Basse-Terre <b>Depuis 1988</b></div></div>
- <div class="vphoto"><img alt="Les mas en rubans de Voukoum dans la rue" src="${safe(cover?.url||photos[2])}" referrerpolicy="no-referrer" fetchpriority="high"><button data-j="mur">＋ Publier une photo</button>${logo?`<img class="vemblem" src="${safe(logo.url)}" referrerpolicy="no-referrer" alt="Emblème de Voukoum">`:''}</div>
- <div class="vlead"><div class="vcap">${upcoming.length?'Prochain rendez-vous':'Dernière date publiée'}</div>
- <b>${date(first)} · ${safe(clock(first))}</b><h2>${safe(first.title)}</h2>${safe(place(first))}<div>${go(first,first.type==='Déboulé'?'Voir le parcours':'Voir le lieu')}</div>${parade!==first?`<button class="vnext" data-vdate="${safe(parade.id)}">Déboulé · ${date(parade)} · ${safe(clock(parade))} ↗</button>`:''}</div></div>
- <div class="vstripe"></div>
+ const feature=(e,label)=>`<button class="vfeature" data-vdate="${safe(e.id)}">
+ <span class="vday"><strong>${e.date.slice(-2)}</strong>${new Date(e.date+'T12:00Z').toLocaleString('fr',{month:'short'})}</span>
+ <span><span class="vtag">${label} · ${safe(clock(e))}</span><b>${safe(e.title)}</b><small>${safe(place(e))}</small></span><i>→</i></button>`;
+ const slides=[[cover?.url||photos[2],'Les mas en rubans dans les rues de Basse-Terre'],[photos[2],'Les tambours de Voukoum'],['https://static.wixstatic.com/media/f2e19d_229203ce39d84386a1df10533ea18388~mv2.jpg','Les mas dans la rue'],['https://static.wixstatic.com/media/f2e19d_18525634e8154cf79592a0aee53d68f2~mv2.jpg','Les rubans multicolores du défilé']];
+ panel.innerHTML=`<div class="vbar"><button id="vback"><span>←</span> Groupes</button><div>${[['actus','Actus'],['route','Parcours'],['agenda','Agenda'],['culture','Mizik'],['mur','Photos']].map(([id,t])=>`<button data-j="${id}">${t}</button>`).join('')}</div></div>
+ <div class="vshell"><div class="vhero">
+ <div class="vphoto"><img alt="${slides[0][1]}" src="${safe(slides[0][0])}" referrerpolicy="no-referrer" fetchpriority="high"></div>
+ <div class="vbrand">
+ <div class="vid">${logo?`<img class="vemblem" src="${safe(logo.url)}" referrerpolicy="no-referrer" alt="Emblème de Voukoum">`:''}
+ <div class="vsub">Mouvman Kiltirèl Gwadloup</div><h1 id="v-title">Voukoum</h1>
+ <div class="vloc">Badibou, Basse-Terre · Depuis 1988</div></div>
+ <div class="vintro"><p>Du lakou à la rue, suis les mas de Voukoum au son des tambours.</p>
+ ${upcoming.length?`<p class="vsoon">${date(first)} · ${safe(clock(first))}<br>${safe(first.title)}</p>`:''}
+ ${go(first,first.type==='Déboulé'?'Horaires et parcours':'Voir le rendez-vous')}<button class="vpost" data-j="mur">Publier une photo</button>
+ <a href="https://www.voukoum.com/" rel="noopener noreferrer" target="_blank">Site de Voukoum ↗</a></div></div>
+  <div class="vgallery"><button aria-label="Photo précédente">‹</button><span aria-live="polite">1 / 4</span><button aria-label="Photo suivante">›</button></div></div>
+ <div class="vlead">${feature(first,upcoming.length?'Prochain rendez-vous':'Dernière sortie')}${parade!==first?feature(parade,'Prochain déboulé'):upcoming[1]?feature(upcoming[1],'À suivre'):''}</div>
+  <div id="v-actus" class="vblock"><div class="vcap">Carnaval 2027</div><h2>Les actus de Voukoum</h2>
+ <div class="vnews">${news.map((e,i)=>`<div><img loading="lazy" src="${[photos[1],photos[0],photos[2]][i]}" alt="" referrerpolicy="no-referrer"><div class="vcap">${date(e)} · ${safe(clock(e))}</div><h3>${safe(e.title)}</h3><p>${safe(stories[e.id]||[e.theme,e.note,place(e)].filter(Boolean).join(' · '))}</p>${go(e,e.type==='Déboulé'?'Voir le parcours':'Situer le lieu')}</div>`).join('')}</div>
+ <div class="vlinks">Sur le site de Voukoum ${visit(watch.news?.voukoum)}</div>
+ <small>Veille toutes les 4 h${watch.at?' · Dernier passage le '+new Date(watch.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}):''} · Les annonces sont tirées du programme de Voukoum.</small></div>
  <div id="v-route" class="vblock"><div class="vcap">An lari · Heures de Guadeloupe</div>
  <div class="vhead"><h2>Parcours</h2><select aria-label="Choisir la sortie" id="vselect">${events.map(e=>`<option value="${safe(e.id)}">${date(e)} · ${safe(e.type)}</option>`).join('')}</select></div>
  <div class="vsplit"><div id="vinfo" aria-live="polite"></div><div id="vmap" aria-label="Carte du rendez-vous"></div></div></div>
- <div id="v-actus" class="vblock"><div class="vcap">Journal du mouvement · Saison 2027</div><h2>Actualités</h2>
- <div class="vnews">${news.map((e,i)=>`<div><div class="vcap">${date(e)} · ${safe(clock(e))}</div><h3>${safe(e.title)}</h3><p>${safe(stories[e.id]||[e.theme,e.note,place(e)].filter(Boolean).join(' · '))}</p>${go(e,e.type==='Déboulé'?'Voir le parcours':'Voir le lieu')}</div>`).join('')}</div>
- <div class="vlinks">Sur le site du groupe ${visit(watch.news?.voukoum)}</div>
- <small>Veille toutes les 4 h${watch.at?' · Dernier passage le '+new Date(watch.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}):''} · Les annonces sont tirées du programme de Voukoum.</small></div>
  <div class="vblock" id="v-agenda"><div class="vcap">${countEvents(events.length)} · ${events.filter(e=>e.type==='Déboulé').length} déboulés</div>
  <div class="vhead"><h2>Dékatman Mas 2027</h2>${link(g.links['Programme 2027'],'Livret du groupe · PDF 54 Mo')}</div>
  <div id="vfilters"></div><div id="vlist"></div></div>
@@ -48,7 +56,7 @@ function renderVoukoum(g,pick,live=false){
  <p>${g.songs.map(safe).join(' &nbsp; / &nbsp; ')}</p>${link(site+'cd-on-larel-on-lespwi','Le disque de 1996')} ${link(g.links['Apple Music'],'Écouter sur Apple Music')}</div>
  <img loading="lazy" src="${photos[1]}" alt="Les tambours derrière les palmes" referrerpolicy="no-referrer"></div></div>
  <div class="vblock" id="v-mur"><div class="vcap">Dans la rue avec Voukoum</div><h2>Vos photos et commentaires</h2><div id="group-wall"></div></div>
- <div class="vblock vcredits">Page indépendante de Kannaval 971 · ${link(site,'Photos et site de Voukoum')} ${logo?link(logo.source,'Emblème sur HelloAsso'):''} ${link(site+'contact','Contacter le groupe')}</div>`;
+ <div class="vblock vcredits">Page indépendante de Kannaval 971 · ${link(site,'Photos d’illustration · Voukoum')} ${logo?link(logo.source,'Emblème sur HelloAsso'):''} ${link(site+'contact','Contacter le groupe')}</div></div>`;
  dlg.showModal();dlg.scrollTop=0;
  const jump=id=>{
   const section=$('#v-'+id);
@@ -63,8 +71,22 @@ function renderVoukoum(g,pick,live=false){
   emblem.onload=reveal;reveal();
  }
  const photo=$('.vphoto img');
- photo.onerror=()=>{photo.onerror=null;photo.src=photos[2]};
- if(photo.complete&&!photo.naturalWidth)photo.onerror();
+ $('.vshell').style.setProperty('--visuel','url("'+photo.src+'")');
+ let slide=0;
+ const displaySlide=(index,tries=0)=>{
+  slide=index;
+  photo.onerror=()=>{
+   if(tries+1<slides.length)displaySlide((index+1)%slides.length,tries+1);
+   else{photo.hidden=true;$('.vgallery span').textContent='Photos indisponibles'}
+  };
+  photo.hidden=false;
+  photo.alt=slides[index][1];
+  if(photo.getAttribute('src')!==slides[index][0])photo.src=slides[index][0];
+  else if(photo.complete&&!photo.naturalWidth)return photo.onerror();
+  $('.vgallery span').textContent=(index+1)+' / '+slides.length;
+ };
+ displaySlide(0);
+ $('.vgallery').querySelectorAll('button').forEach((btn,i)=>btn.onclick=()=>displaySlide((slide+(i?1:-1)+slides.length)%slides.length));
  const map=vouMap=L.map('vmap',{scrollWheelZoom:false,attributionControl:true});
  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
  const layer=L.layerGroup().addTo(map);
