@@ -1,12 +1,15 @@
 {
- "at": "2027-01-01T12:11:23-04:00",
- "total": 38,
- "ok": 34,
+ "at": "2027-01-01T12:13:04-04:00",
+ "total": 51,
+ "ok": 44,
  "failed": [
   "g/mas-ka-kle/1",
+  "g/mas-ka-kle/3",
   "g/moun-ki-moun/1",
   "g/moun-ki-moun/2",
-  "g/kle-la/1"
+  "g/kle-la/1",
+  "g/kontak/3",
+  "g/kontak/4"
  ],
  "hashes": {
   "B": "c072f065a4320b6b6ee267c5c28709855328ed472720c3f0f28a4f06d176db27",
@@ -16,7 +19,7 @@
   "W": "dc6f7ecc8089c40daa9a18cf689b897dca9b628e307863803ae0ed5a44489045",
   "K": "efead19cf3560a424de9e63f6c5ac9ed29000e33a11818afb62b545dfc4f351c",
   "L": "85d2edf800ef66dfb66249da2c9e5d01f0497a7c05a5172fe40c69a8d41b36ad",
-  "M": "d1aa962fa40ed5f5b06ae6d0af36dbfaf3564b1be4f3403a3d326194202181b3",
+  "M": "81fadd95401e8bbbc8c1fd74ae3c2d25a6360bd3868c9c9881b381ad58b460f0",
   "A": "39e35de0c05190520cca0693e8e5d173d3c8021f6169d52e876974cebf7df029",
   "oF": "c5cc4fe2c4fd3d2408394cea5de4d9f8623221de039322496948d49ae135a382",
   "oL": "1d5942a5fb658a31d579681542071c66c8b94035bfc872cb0f0b8ecb2e0437dc",
@@ -24,8 +27,8 @@
   "oP": "08158cbd2444f685fd49e7c779389e9f1ad24b70db5f71b7d33a74937ecf065d",
   "oI": "0160999d46d9d4737dd1080970f0494e0d33cbd50d595d464abefc23e0199311",
   "oG": "a04e4a549e9c06d9e9cb47b0836122bc83eee60f14d308b22f535d79b2b32fcb",
-  "btRss": "adbf765112b4369f29da9eb95d179a282028b62678ff03b61a4072d13dac46a5",
-  "goRss": "9cbfc5ac63ab3153d58982792a655da5cb008f97ace2b2c8ed8f2e84a8a12b3a",
+  "btRss": "cb2127baa36b2a7215b9d82583a249d0361d85c587c6206c213685613984f754",
+  "goRss": "7a8fd151c35f5fcb284dc3f8ac6c45b350c0d0b1cd50aff4838847a83fd0e435",
   "saRss": "bd88c3c14fae14d8a8d36f3e9de956bee2ceadb4facfbe33c94cb257135e2868",
   "btArretes": "5ea3193b384698e0a82e0a239ea529f80d1441c89caa9cce56851a07b23c0824",
   "g/mas-ka-kle/2": "2ee53703d162ad0430fc7474c12bc5b7af3aa733b388d942ef7abbc082f9229a",
@@ -42,13 +45,23 @@
   "g/kle-la/2": "d63d7e546091067bb2619e75610063f71f623ed4f4d3f0b30bec67e714922fb2",
   "g/kle-la/3": "d81e48092ef2cfc9068e039827de6ff54b4e74670d089107ea0da094080613bd",
   "g/kongo-karayib/0": "665d5ee45752dfa78bf607a4ea0ee94840b5f74a4415facd283096d7ab844175",
-  "g/kongo-karayib/1": "fca9082a97b806c203daaf531d4e6346730178ee192b8a3469a9b765668ea5cc"
+  "g/kongo-karayib/1": "fca9082a97b806c203daaf531d4e6346730178ee192b8a3469a9b765668ea5cc",
+  "g/mas-ka-kle/4": "824ade9ddfd80a59915344728c9ba4d81cef6f332f24a3c685e3307f488cbf00",
+  "g/k-mawon/2": "974d02b9b002de5e314e1005f215e92c2fcdfba3b585f5acc8b605f32d5d8d90",
+  "g/k-mawon/3": "a4867495652ee40a39b3f3df379c05adccdc004e683958d4a95c3e13a2082b46",
+  "g/voukoum/2": "9731bd203002e9c0a5b05c32d00ed2f1163cdbcd980b4af8cfbffb75c25ac912",
+  "g/mas-an-nou/1": "4ddab56fdfa256d287ccef75001f6ec6c403e9aa7be38077d9667b5ac599b7a9",
+  "g/vim/2": "5ae2dd155aaaeccf4cda21915b48b76bf4d7927a20e547e1c96e20d655200654",
+  "g/vim/3": "d1f38407fd781d80c99cc08f2aa08250b56fd9ca0ba0a96f68c72172e9e8061b",
+  "g/nukila/2": "aa5142b4d01dc550c3b36a6fbf953aac283000605daa2a73afad41c3323e835d",
+  "g/nukila/3": "8d5f036fa842cbdeab700eff1e003979ec910095f8360ee99bce784d9432aed4",
+  "g/kasika/2": "bc6ba7c60cd438fbc481aec6bd5700c038451b950dcb35638ac257fa6ad2a105",
+  "g/kontak/2": "32e384f9e0f17c484fd605ffb8d8ff499d7bd6f89e7ffe6bad799ec397748907"
  },
  "changed": [
   "M",
   "btRss",
-  "goRss",
-  "g/kle-la/3"
+  "goRss"
  ],
  "routes": {},
  "alerts": [
@@ -65,11 +78,19 @@
    "url": "https://www.ville-sainteanne.fr/actualites/article/arrete-masanblaj-2027-consommation-et-vente-de-boissons-en-bouteilles-en-verre"
   }
  ],
- "news": {},
+ "news": {
+  "k-mawon": {
+   "Guadeloupe. Le GCCRP présente le programme du carnaval 2027": "https://www.karibinfo.com/news/guadeloupe-le-gccrp-presente-le-programme-du-carnaval-2027/"
+  },
+  "voukoum": {
+   "DEKATMAN 2027": "https://www.voukoum.com/dekatman-2016",
+   "Déboulé Thème": "https://www.voukoum.com/copie-de-mas-boukliye"
+  },
+  "vim": {
+   "Anthologie des Carnavals des Caraïbes et Amériques": "https://karibbeanfestimas.com/anthologie-des-carnavals-des-caraibes-et-ameriques/"
+  }
+ },
  "extra": [],
  "base": "bfc9a1dbb15a88906562be96bea91a126a75ea11bdf31632b46511ca500abec5",
- "times": {
-  "0206sr0": "9h",
-  "0208bt0": "9h"
- }
+ "times": {}
 }
