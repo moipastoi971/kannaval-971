@@ -48,11 +48,21 @@ async function updateFeed(next){
  next.events.sort((x,y)=>(x.date+(x.time||'zz')).localeCompare(y.date+(y.time||'zz')));
  for(let e of next.events){
  if(watch.times?.[e.id]&&watch.times[e.id].replace(/^0/,'')!==e.time.replace(/^0/,'')){e.time=watch.times[e.id];e.note+=" Horaire Mediatac modifié, à confirmer auprès du groupe."}
+ const decision=watch.municipal?.byEvent?.[e.id];
+ if(decision?.kind==='hold'||decision?.kind==='unclear'){
+  delete e.path;delete e.steps;e.note+=' Arrêté à vérifier avant le départ.';continue
+ }
+ if(decision?.path?.length>1&&!watch.routes?.[e.id]?.hold&&(!watch.routes?.[e.id]?.path||watch.routes[e.id].stale)){
+  e.path=decision.path;e.steps=decision.steps;e.betweenJunctions=true;
+  e.note+=' Tracé entre les intersections identifiées dans l’arrêté.';
+  next.sources['trace'+e.id]=decision.url;e.refs.push('trace'+e.id);continue
+ }
  let r=watch.routes?.[e.id];if(!r)continue;
  if(r.hold){delete e.path;delete e.steps;e.note+=' Parcours suspendu, arrêté modifié à vérifier.'}
  if(r.path&&r.url.startsWith('https://')){e.path=r.path;e.steps=r.steps;next.sources['trace'+e.id]=r.url;e.refs.push('trace'+e.id)}
  if(r.stale)e.note+=' Dernier tracé connu, source à revérifier.'
  }
+ next.pdfUpdated=watch.pdfUpdated;
  next.check=watch.at
 }
 function watchInfo(){

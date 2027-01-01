@@ -11,12 +11,22 @@ function renderVoukoum(g,pick,live=false){
  const parades=events.filter(e=>e.type==='Déboulé');
  const active=parades.find(e=>e.date===local());
  const parade=active||upcoming.find(e=>parades.includes(e))||parades.at(-1)||events.at(-1);
- const published=e=>e.path?.length>1&&!watch.routes?.[e.id]?.hold&&!watch.routes?.[e.id]?.stale;
+ const published=e=>e.path?.length>1&&!watch.routes?.[e.id]?.hold&&(e.betweenJunctions||!watch.routes?.[e.id]?.stale);
  const atLakou=e=>/Lakou Voukoum|Espace Kiltirèl Voukoum/.test(e.place);
  const pins=e=>atLakou(e)?[16.00046,-61.73422]:({vou0109:[16.00708,-61.73688],vou0129:[16.02809,-61.69682],vou0209:[15.9811,-61.71556]})[e.id];
  const navigate=pt=>'https://www.google.com/maps/dir/?api=1&destination='+pt.join(',');
  const address=e=>atLakou(e)?'Lakou Voukoum · Rue Arnaud Sylvie, Bas-du-Bourg, Basse-Terre':place(e);
- const start=published(parade)?parade.path[0]:pins(parade);
+ const decision=e=>watch.municipal?.byEvent?.[e.id];
+ const hasMap=e=>published(e)||decision(e)?.lines?.length||decision(e)?.crossings?.length;
+ const status=e=>({
+  hold:'Arrêté modifié ou suspendu. Vérifie la sortie auprès du groupe.',
+  unclear:'Arrêtés à recouper. Tracé en attente.',
+  possible:'Voies possibles uniquement. Le passage du groupe reste à confirmer.',
+  unmapped:'Rues non localisées avec certitude. Consulte le document municipal.',
+  no_order:'L’arrêté ne précise pas le parcours.',
+  ordered:'Itinéraire publié. Seuls les tronçons et carrefours identifiés sont indiqués.'
+ })[decision(e)?.kind]||'Rues de passage à confirmer.';
+ const start=published(parade)&&!parade.betweenJunctions?parade.path[0]:pins(parade);
  const {logo,cover}=visuals.voukoum||{}, site='https://www.voukoum.com/';
  const city=e=>data.towns[e.city][0], place=e=>[e.place,city(e)].filter(Boolean).join(' · ');
  const rdv=e=>e.note?.match(/Rassemblement (?:dès|à) (\d+ h(?: \d+)?|midi)( à confirmer)?/)?.slice(1).join('');
@@ -55,16 +65,17 @@ function renderVoukoum(g,pick,live=false){
  <h2>${safe(parade.title)}</h2>
  <div class="vtimes">${rdv(parade)?`<div>Rassemblement<b>${safe(rdv(parade))}</b></div>`:''}<div>Départ annoncé<b>${safe(clock(parade))}</b></div></div>
  <p>${safe(address(parade))}</p>
- <div class="vactions">${go(parade,published(parade)?'Voir le tracé':start?'Voir le départ':'Voir le secteur')}${start?link(navigate(start),'Y aller'):'<button data-j="agenda">Agenda</button>'}</div>
- <small>${published(parade)?'Tracé disponible · Choisis ton point de passage.':'Rues de passage à confirmer.'} Heures de Guadeloupe.</small></div></div>
+ <div class="vactions">${go(parade,hasMap(parade)?'Voir la carte':start?'Voir le départ':'Voir le secteur')}${start?link(navigate(start),'Y aller'):'<button data-j="agenda">Agenda</button>'}</div>
+ <small>${published(parade)&&!parade.betweenJunctions?'Tracé disponible · Choisis ton point de passage.':status(parade)} Heures de Guadeloupe.</small></div></div>
  <div class="vgallery"><button aria-label="Photo précédente">‹</button><span aria-live="polite">1 / 4</span><button aria-label="Photo suivante">›</button></div></div>
    <div id="v-annonces" class="vblock"><div class="vcap">Carnaval 2027</div><h2>Les actus de Voukoum</h2><p class="vcredit">Photos d’archives du mouvement Voukoum</p>
  <div class="vnews">${news.map((e,i)=>`<div><img loading="lazy" src="${[photos[1],photos[0],photos[2]][i]}" alt="" referrerpolicy="no-referrer"><div class="vcap">${date(e)} · ${safe(clock(e))}</div><h3>${safe(e.title)}</h3><p>${safe(stories[e.id]||[e.theme,e.note,place(e)].filter(Boolean).join(' · '))}</p>${go(e,e.type==='Déboulé'?'Voir le parcours':'Situer le lieu')}</div>`).join('')}</div>
  <div class="vlinks">Sources et actualités ${visit(watch.news?.voukoum)}${pressLinks(g)}</div>
- <small>Veille toutes les 4 h${watch.at?' · Dernier passage le '+new Date(watch.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}):''} · Les annonces sont tirées du programme de Voukoum.</small></div>
+ <small>Arrêtés de Basse-Terre toutes les 15 min · Veille générale toutes les 4 h${watch.at?' · Dernier passage le '+new Date(watch.at).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe'}):''} · Les annonces sont tirées du programme de Voukoum.</small></div>
  <div id="v-route" class="vblock"><div class="vcap">An lari · Heures de Guadeloupe</div>
  <div class="vhead"><h2>Parcours</h2><select aria-label="Choisir la sortie" id="vselect">${events.map(e=>`<option value="${safe(e.id)}">${date(e)} · ${safe(e.type)}</option>`).join('')}</select></div>
- <div class="vlinks">${visit(watch.vouArretes)}</div><div class="vsplit"><div id="vinfo" aria-live="polite"></div><div id="vmap" aria-label="Carte des départs et des passages"></div></div></div>
+ <div class="vlinks">${visit(watch.vouArretes)}</div>
+ <div id="vdecision" aria-live="polite"></div><div class="vsplit"><div id="vinfo" aria-live="polite"></div><div id="vmap" aria-label="Carte des départs et des passages"></div></div></div>
  <div class="vblock" id="v-agenda"><div class="vcap">${countEvents(events.length)} · ${events.filter(e=>e.type==='Déboulé').length} déboulés</div>
  <div class="vhead"><h2>Dékatman Mas 2027</h2>${link(g.links['Programme 2027'],'Livret du groupe · PDF 54 Mo')}</div>
  <div id="vfilters"></div><div id="vlist"></div></div>
@@ -150,13 +161,20 @@ function renderVoukoum(g,pick,live=false){
   $('#vselect').value=e.id;
   history.replaceState(null,'','#g-voukoum'+(scroll?'/'+e.id:''));
   const lakou=atLakou(e), path=published(e)?e.path:null;
-  const pin=path?.[0]||pins(e);
+  const doc=decision(e), ordered=doc?.kind==='ordered';
+  const drawDoc=doc&&(!path||e.betweenJunctions)&&!watch.routes?.[e.id]?.hold;
+  const pin=e.betweenJunctions?pins(e):path?.[0]||pins(e);
+  const docs=$('#vdecision');
+  docs.innerHTML=(doc?`<div><strong>${drawDoc?status(e):'Arrêté municipal'}</strong> ${link(doc.url,'Lire le PDF')}</div>`:'')+
+   (drawDoc&&doc.lines?.length?`<span class="vkey ${ordered?'ordered':''}">${ordered?'Tronçons entre carrefours · '+doc.lines.length:'Voies possibles · '+doc.lines.length+' localisées, sans ordre de passage'}</span>`:'')+
+   (watch.municipal?.status==='offline'?'Accès aux arrêtés indisponible. Nouvelle tentative automatique.':watch.municipal?.status==='incomplete'?'Certains arrêtés restent illisibles. Nouvelle tentative automatique.':'');
+
   const center=pin||data.towns[e.city].slice(1);
   const steps=(path&&e.steps?.length?e.steps:null)||({vou0115:['Lakou Voukoum','Baillif','Retour à Basse-Terre'],vou0129:['Mairie de Saint-Claude','Basse-Terre'],vou0205:['Gourbeyre','Basse-Terre'],vou0209:['Plage de Rivière-Sens','Basse-Terre'],vou0219:['Cimetière','Local de Voukoum à 17 h 30']})[e.id];
   const other=!path&&({vou0115:'97104',vou0129:'bt',vou0205:'bt',vou0209:'bt'})[e.id];
   const street=e.type==='Déboulé', hour=rdv(e);
   const stops=[];
-  if(path){
+  if(path&&!e.betweenJunctions){
    const lengths=[0];
    for(let i=1;i<path.length;i++)lengths.push(lengths[i-1]+map.distance(path[i-1],path[i]));
    const total=lengths.at(-1);
@@ -174,14 +192,14 @@ function renderVoukoum(g,pick,live=false){
   <strong>${safe(place(e))}</strong>${lakou?'<br>Rue Arnaud Sylvie, Bas-du-Bourg':''}
   ${steps?`<ol>${steps.map(s=>`<li>${safe(s)}</li>`).join('')}</ol>`:''}
   ${!hour&&e.note&&!steps?`<p>${safe(e.note)}</p>`:''}
-  ${other?'<button id="vwide" aria-pressed="false">Voir les communes</button>':''}<p>${!pin&&!path?'Secteur indicatif. Point de rendez-vous à préciser. ':pin&&!lakou?'Repère du site, point de rencontre indicatif. ':''}${street&&!path?'Parcours rue par rue à confirmer.':''}${safe(watch.routes?.[e.id]?.hold?' Tracé suspendu.':watch.routes?.[e.id]?.stale?' Tracé à revérifier.':'')}</p>
-  ${path?`<h4>Où voir passer Voukoum ?</h4><p>Repères calculés le long du tracé. Vérifie sur place l’accès public au bord de la rue.</p><div id="vstops">${stops.map((s,i)=>`<button data-stop="${i}">${i+1} · ${s.name}</button>`).join('')}<button id="vfull">Revoir tout le tracé</button></div>`:street&&pin?'<p>Pour voir le départ, rejoins le secteur du rassemblement avant '+safe(clock(e))+'.</p>':''}
+  ${other?'<button id="vwide" aria-pressed="false">Voir les communes</button>':''}<p>${!pin&&!path?'Secteur indicatif. Point de rendez-vous à préciser. ':pin&&!lakou?'Repère du site, point de rencontre indicatif. ':''}${street&&!path&&!doc?'Parcours rue par rue à confirmer.':''}${safe(watch.routes?.[e.id]?.hold?' Tracé suspendu.':watch.routes?.[e.id]?.stale?' Tracé à revérifier.':'')}</p>
+  ${drawDoc?'<div id="vstreets"></div>':''}${path&&!e.betweenJunctions?`<h4>Où voir passer Voukoum ?</h4><p>Repères calculés le long du tracé. Vérifie sur place l’accès public au bord de la rue.</p><div id="vstops">${stops.map((s,i)=>`<button data-stop="${i}">${i+1} · ${s.name}</button>`).join('')}<button id="vfull">Revoir tout le tracé</button></div>`:street&&pin&&!doc?'<p>Pour voir le départ, rejoins le secteur du rassemblement avant '+safe(clock(e))+'.</p>':''}
   <div class="vsources">${link(g.links['Programme 2027']+({'vou0103':'#page=7','vou0129':'#page=15','vou0209':'#page=20'}[e.id]||''),'Programme officiel')} ${path&&watch.routes?.[e.id]?.url?link(watch.routes[e.id].url,'Source du tracé'):''}</div>
   ${pin?link(navigate(pin),street?'Aller au départ':'Y aller'):''}<button id="vcal">＋ Calendrier</button><button data-event="${safe(e.id)}">Photos de cette date</button>`;
   $('#vcal').onclick=()=>vouICS(e);
-  layer.clearLayers();map.invalidateSize();
+  map.closePopup();layer.clearLayers();map.invalidateSize();
   const here=$('#vmap');
-  if(path){
+  if(path&&!e.betweenJunctions){
    L.polyline(path,{color:'white',weight:10}).addTo(layer);
    const line=L.polyline(path,{color:'#9c1749',weight:6}).addTo(layer);
    const full=()=>{map.closePopup();map.fitBounds(line.getBounds(),{padding:[30,30],animate:false})};
@@ -196,6 +214,35 @@ function renderVoukoum(g,pick,live=false){
   }else{
    map.setView(center,pin?17:13,{animate:false});
    if(pin)L.marker(pin,{icon:L.divIcon({className:'vdot',iconSize:[22,22]})}).addTo(layer).bindTooltip(safe(e.place),{permanent:true,direction:'top',offset:[0,-12]}).bindPopup(link(navigate(pin),'Y aller'));
+  }
+  if(drawDoc&&(doc.lines?.length||doc.crossings?.length)){
+   const bounds=L.latLngBounds([]), list=$('#vstreets');
+   const group=document.createElement('details');
+   group.open=ordered;
+   group.innerHTML=`<summary>${ordered?'Carrefours du parcours':'Voir les rues possibles'}</summary>`;
+   list.append(group);
+   function control(name,fn){
+    const button=document.createElement('button');button.textContent=name;
+    button.onclick=()=>{here.scrollIntoView({block:'center'});fn()};group.append(button);
+   }
+   for(const road of doc.lines||[]){
+    const style=ordered?{color:'#ac1749',weight:6}:{color:'#674291',weight:4,dashArray:'6 7'};
+    const line=L.polyline(road.parts,style).addTo(layer);
+    bounds.extend(line.getBounds());
+    line.bindPopup(safe(road.name)+(ordered?' · Tronçon identifié':' · Passage non garanti'));
+    if(!ordered)control(road.name,()=>{map.fitBounds(line.getBounds(),{maxZoom:17});line.openPopup()});
+   }
+   (doc.crossings||[]).forEach(({name,pt},i)=>{
+    const label=(i+1)+' · '+name;
+    bounds.extend(pt);
+    const marker=L.marker(pt,{title:label,icon:L.divIcon({className:'vnumber vjct',html:String(i+1),iconSize:[21,21]})}).addTo(layer);
+    marker.bindPopup(`<strong>${safe(label)}</strong><br>${link(navigate(pt),'Rejoindre ce carrefour')}`);
+    control(label,()=>{map.setView(pt,17,{animate:false});marker.openPopup()});
+   });
+   if(pin&&!ordered)bounds.extend(pin);
+   const full=()=>{map.closePopup();map.fitBounds(bounds,{padding:[22,22],maxZoom:17,animate:false})};
+   if(pin)control('Rassemblement',()=>map.setView(pin,17,{animate:false}));
+   control('Vue d’ensemble',full);full();
   }
   if(other){
    const [name,lat,lon]=data.towns[other],wide=$('#vwide');

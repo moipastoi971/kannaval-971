@@ -188,7 +188,22 @@ def inspect(pair):
    if img:text+=img.get('content','')
   return k,(digest(text.encode()),raw,s)
  except Exception:return k,None
+def run_pdf(result,doc):
+ from arretes import scan
+ events=[{k:e[k] for k in ('date','id','type','org')} for e in a['events'] if e['org']=='Voukoum']
+ state=scan(doc[2] if doc else None,urls['btArretes'],events,previous.get('municipal',{}),2027)
+ result['municipal']=state
+ print('Arrêtés Voukoum',state['status'],len(state.get('docs',{})),'lus,',len(state['byEvent']),'dates')
+ if state!=previous.get('municipal'):result['pdfUpdated']=now
+ elif previous.get('pdfUpdated'):result['pdfUpdated']=previous['pdfUpdated']
+
 if __name__=='__main__':
+ import sys
+ if '--pdf-only' in sys.argv:
+  result=dict(previous)
+  run_pdf(result,inspect(('btArretes',urls['btArretes']))[1])
+  if result!=previous:Path('suivi.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n',encoding='utf8')
+  sys.exit(0)
  with concurrent.futures.ThreadPoolExecutor(5) as pool: docs=dict(pool.map(inspect,urls.items()))
  good={k:v[0] for k,v in docs.items() if v}
  if not good:raise RuntimeError('Aucune source lisible')
@@ -270,6 +285,7 @@ if __name__=='__main__':
   u=next(iter(links))
   try:result['routes'][key]=dict(path=route(get(u),events[key]['city']),steps=[],url=u,at=now)
   except Exception:pass
+ run_pdf(result,docs.get('btArretes'))
  result['groups']=group_report(events.values(),good,result['changed'])
  Path('suivi.json').write_text(json.dumps(result,ensure_ascii=False,indent=1)+'\n',encoding='utf8')
  print('Sources lisibles',len(good),'sur',len(urls),'changements',result['changed'],'nouvelles annonces',len(result['extra']))

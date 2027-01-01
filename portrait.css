@@ -114,3 +114,13 @@
  .reportage .vactions a{padding-inline:6px}
 }
 .reportage .vlinks:empty{display:none}
+
+.reportage #vdecision:not(:empty){background:var(--sea);padding:14px 18px;margin-top:12px;border-radius:12px;line-height:1.55}
+.reportage #vdecision a{display:inline-block;margin-left:6px}
+.reportage .vkey{display:block;color:var(--ink);font-size:14px}
+.reportage .vkey:before{content:"";display:inline-block;vertical-align:middle;width:32px;margin-right:10px;border-top:4px dashed #caacf2}
+.reportage .vkey.ordered:before{border-top:5px solid #ff8ea8}
+.reportage #vstreets details{max-height:270px;overflow:auto}
+.reportage #vstreets summary{cursor:pointer;padding:12px 0;font-weight:bold}
+.reportage #vmap .leaflet-popup-content{max-width:185px;overflow-wrap:anywhere}
+.reportage #vmap .vjct{font-size:12px;line-height:17px}

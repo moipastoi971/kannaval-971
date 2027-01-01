@@ -20,7 +20,7 @@ function draw(){
  if(selected){
   L.polyline(selected.path,{weight:9,color:'white'}).addTo(layer);
   L.polyline(selected.path,{weight:5,color:'#bc1150'}).addTo(layer);
-  L.circleMarker(selected.path[0],{radius:8,color:'#261538',fillColor:'#ffca3b',fillOpacity:1}).addTo(layer).bindTooltip('Départ',{permanent:true,direction:'top'});
+  L.circleMarker(selected.path[0],{radius:8,color:'#261538',fillColor:'#ffca3b',fillOpacity:1}).addTo(layer).bindTooltip(selected.betweenJunctions?'Premier carrefour identifié':'Départ',{permanent:true,direction:'top'});
   legend.innerHTML='<b>'+safe(selected.title)+'</b> · Tracé indicatif d’après les rues annoncées et OpenStreetMap (ODbL). <button id="back">Fiche</button><button id="overview">Toutes les communes</button>';
   $('#back').onclick=()=>openEvent(selected);$('#overview').onclick=reset;
  }else{
@@ -75,7 +75,7 @@ async function refresh(){
  const res=await fetch('agenda.json',{cache:'no-cache'});if(!res.ok)throw Error();const bytes=await res.arrayBuffer(),next=JSON.parse(new TextDecoder().decode(bytes));
  if(globalThis.crypto?.subtle)next.feedBase=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
  await updateFeed(next);
- if(data?.feedBase===next.feedBase&&data?.updated===next.updated&&data.check===next.check&&data.today===local())return;
+ if(data?.feedBase===next.feedBase&&data?.updated===next.updated&&data.pdfUpdated===next.pdfUpdated&&data.check===next.check&&data.today===local())return;
  data=next;data.today=local();const old=city.value;city.length=1;
  Object.entries(data.towns).filter(([k])=>k!=='mg').sort((a,b)=>a[1][0].localeCompare(b[1][0],'fr')).forEach(([k,[name]])=>city.add(new Option(name,k)));
  city.value=old;
