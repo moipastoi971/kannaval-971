@@ -39,10 +39,17 @@ document.addEventListener('click',ev=>{
  if(e)openEvent(data.events.find(x=>x.id===e.dataset.event))
 });
 async function updateFeed(next){
- try{
- const r=await fetch(location.hostname==='moipastoi971.github.io'?'https://raw.githubusercontent.com/'+repo+'/main/suivi.json':'suivi.json',{cache:'no-cache',signal:AbortSignal.timeout(6000)});
- if(r.ok)watch=await r.json()
- }catch{}
+ const sources=['suivi.json'];
+ if(location.hostname==='moipastoi971.github.io')sources.push('https://raw.githubusercontent.com/'+repo+'/main/suivi.json');
+ const feeds=await Promise.all(sources.map(async url=>{
+  try{
+   const r=await fetch(url,{cache:'no-cache',signal:AbortSignal.timeout(6000)});
+   if(r.ok)return await r.json();
+  }catch{}
+ }));
+ // Les caches de Pages et du dépôt ne sont pas invalidés en même temps.
+ const stamp=x=>Math.max(Date.parse(x?.at)||0,Date.parse(x?.pdfUpdated)||0);
+ for(const feed of feeds)if(feed?.at&&stamp(feed)>stamp(watch))watch=feed;
  if(!watch.at)return;
  next.events.push(...(watch.extra||[]).filter(e=>!next.events.some(x=>x.id===e.id||x.date===e.date&&x.city===e.city&&norm(x.title)===norm(e.title))));
  next.events.sort((x,y)=>(x.date+(x.time||'zz')).localeCompare(y.date+(y.time||'zz')));
