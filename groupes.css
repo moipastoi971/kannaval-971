@@ -106,3 +106,39 @@ dialog.vk #close{background:var(--deep);border:none;margin-top:calc(6px + env(sa
 .vk .tiles:has(>img:is([src$="/oualiapa-profil.jpg"],[src$="/samba-profil.jpg"],[src$="/explosion-mg-profil.jpg"]):only-child)~.gcredit{right:0;bottom:-26px;max-width:100%}
 .vk .mosaic:has(.tiles>img[src$="/explosion-mg-profil.jpg"]:only-child){height:auto;aspect-ratio:1;align-self:start;width:100%;min-height:0}
 .vk .tiles img[src$="/explosion-mg-profil.jpg"]{object-fit:contain}
+
+/* Blason du groupe et guide bilingue */
+.vk .identity>div{min-width:0}
+.vk .identity .mark-zoom,.vk .identity .mark-zoom:hover{position:relative;display:block;flex:none;width:clamp(74px,24vw,136px);aspect-ratio:1;padding:0;border:0;border-radius:16px;background:white;cursor:zoom-in}
+.vk .identity .mark-zoom .vemblem{display:block;position:static;width:100%;height:100%;padding:4px;object-fit:contain;border:0;border-radius:16px}
+.vk .mark-zoom svg{position:absolute;bottom:-4px;right:-4px;border-radius:50%;background:var(--mint);color:var(--deep);padding:3px}
+.vk .identity{margin:12px 0 10px;gap:16px}
+.vk .identity #v-title{font-size:clamp(29px,9vw,54px);text-wrap:balance}
+.vk .identity .family-help,#detail .family-help{display:flex;align-items:center;gap:6px;min-height:36px;font:600 14px/1.2 "Segoe UI",sans-serif;border:0;padding:5px 0;text-align:left;background:transparent;color:inherit;text-decoration:underline;text-underline-offset:3px}
+#detail.vk .family-help{color:var(--mint)}
+.family-help svg{flex:none}
+.family-help small{font:700 10px/1.5 "Segoe UI",sans-serif;border:1px solid #477579;border-radius:4px;padding:0 4px;white-space:nowrap}
+#detail .directory-guide .family-help small{margin-left:auto}
+.carnival-guide header button:hover{background:#154250}
+#detail #results .group img{width:clamp(70px,19vw,90px);height:clamp(70px,19vw,90px);object-fit:contain}
+#detail #results .group img:not(.loaded){visibility:hidden}
+#detail #results .group img[hidden]{display:none}
+#results .group span{min-width:0;overflow-wrap:anywhere}
+#detail .directory-guide{margin:0 0 14px;background:#0d2b37;border-radius:12px;padding:4px 14px;color:#75efeb}
+#detail .directory-guide .family-help{font-size:16px;width:100%;min-height:44px}
+dialog.carnival-guide{background:#071a25;color:#eff7f8;width:min(94vw,560px);max-height:88dvh;border:1px solid #385c65;border-radius:20px;padding:0;margin:auto;overscroll-behavior:contain;font:16px/1.5 "Segoe UI",sans-serif;overflow-wrap:anywhere}
+dialog.carnival-guide::backdrop{background:#021118cf}
+.carnival-guide header{height:auto;display:flex;position:sticky;top:0;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;background:#0d2936;color:#ffebc8;border-bottom:1px solid #385c65}
+.carnival-guide header small{font-size:12px;color:#74e9e7;text-transform:uppercase;letter-spacing:1px;font-weight:700}
+.carnival-guide h2,.carnival-guide h3{margin:2px 0;color:#ffebc8;font:700 26px/1.15 Fraunces,Georgia,serif;text-transform:none}
+.carnival-guide h3{font-size:22px;border:0;padding:0;letter-spacing:normal}
+.carnival-guide header button{border:1px solid #71919b;flex:none;width:44px;height:44px;padding:0;background:#071a25;color:white;border-radius:50%;font:26px/1 sans-serif}
+.carnival-guide section,.carnival-guide .big-mark,.carnival-guide footer{padding:18px 20px;border-bottom:1px solid #385c65}
+.carnival-guide p{margin:8px 0 0}
+.carnival-guide [lang=en]{border-left:2px solid #55e5e3;padding-left:12px;color:#c9dfe4;margin-top:14px}
+.carnival-guide [lang=en] p{margin-top:3px}
+.carnival-guide [lang=en] strong,.carnival-guide a{color:#75efeb}
+.carnival-guide footer a{display:inline-block;padding:8px 12px 8px 0}
+.carnival-guide .big-mark{text-align:center}
+.carnival-guide .big-mark img{background:white;border-radius:14px;width:100%;height:min(53dvh,480px,80vw);object-fit:contain;padding:7px;display:block}
+@media(max-width:360px){.vk .identity{gap:10px}.vk .identity #v-title{font-size:27px}#detail.vk .family-help{font-size:13px}}

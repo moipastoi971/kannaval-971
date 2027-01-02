@@ -41,13 +41,18 @@ function within(e,g){
  });
 }
 const visit=(pairs)=>Object.entries(pairs||{}).filter(([,v])=>/^https:\/\//.test(v)).map(([k,v])=>link(v,k)).join('');
+document.addEventListener('load',e=>{if(e.target.matches?.('.group img'))e.target.classList.add('loaded')},true);
 document.addEventListener('error',e=>{if(e.target.matches?.('.group img,.pf-badge,.pf-cover'))e.target.hidden=true},true);
 function directory(){leaveProfile();
  history.replaceState(null,'','#groupes');
- panel.innerHTML='<span class="label">Carnaval de Guadeloupe</span><h2>Les groupes</h2><input id="find" type="search" placeholder="Nom, commune, rythme…" aria-label="Rechercher un groupe"><div id="results"></div>';
+ panel.innerHTML='<span class="label">Carnaval de Guadeloupe</span><h2>Les groupes</h2><div class="directory-guide">'+familyButton()+'</div><input id="find" type="search" placeholder="Nom, commune, rythme…" aria-label="Rechercher un groupe"><div id="results"></div>';
  const find=$('#find');
  (find.oninput=()=>{
- let list=groups.filter(g=>norm([g.name,g.city,g.description,...(g.aliases||[])].join(' ')).includes(norm(find.value)));
+ const query=norm(find.value);
+ let list=groups.filter(g=>{
+  const family=familyOf(g);
+  return norm([g.name,g.city,g.description,...(g.aliases||[]),g.category,family?.[1],family?.[4]].join(' ')).includes(query);
+ });
  $('#results').innerHTML='<p>'+list.length+' fiche'+(list.length>1?'s':'')+' · Répertoire historique et actuel. La présence dans cet annuaire ne confirme pas une participation en 2027.'+'</p>'+list.map(g=>'<button class="group" data-g="'+safe(g.id)+'">'+((visuals[g.id]?.logo||visuals[g.id]?.avatar)?'<img loading="lazy" alt="" referrerpolicy="no-referrer" src="'+safe((visuals[g.id].logo||visuals[g.id].avatar).url)+'">':'')+'<span><strong>'+safe(g.name)+'</strong><br>'+safe(g.category+' · '+g.city)+'</span></button>').join('');
  })();dlg.showModal();dlg.scrollTop=0
 }

@@ -19,7 +19,7 @@
     "aliases": [
       "Mas Ka Kle"
     ],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#190b0e",
       "paper": "#2a1518",
@@ -42,7 +42,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0b1913",
       "paper": "#152a20",
@@ -69,7 +69,7 @@
     "aliases": [
       "K'Mawon"
     ],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#220e09",
       "paper": "#38170e",
@@ -117,7 +117,7 @@
     "aliases": [
       "Otantik Mas"
     ],
-    "category": "Groupe",
+    "category": "Ti mas",
     "palette": {
       "bg": "#190b0d",
       "paper": "#2a1517",
@@ -163,7 +163,7 @@
     "aliases": [
       "MG Explosion"
     ],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#120b19",
       "paper": "#1f152a",
@@ -187,7 +187,7 @@
       "Flan'M",
       "Flanm"
     ],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#19160b",
       "paper": "#2a2515",
@@ -211,7 +211,7 @@
       "La Syncopale",
       "Syncopal"
     ],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b1819",
       "paper": "#15282a",
@@ -232,7 +232,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#190b14",
       "paper": "#2a1522",
@@ -259,7 +259,7 @@
       "Eritaj"
     ],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#190d0b",
       "paper": "#2a1815",
@@ -291,7 +291,7 @@
     "aliases": [
       "Voukoum Mouvman Kiltirèl Gwadloup"
     ],
-    "category": "Groupe"
+    "category": "Groupe à po"
   },
   {
     "id": "kle-la",
@@ -314,7 +314,7 @@
     "aliases": [
       "Klé La Mass Gwadloup"
     ],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#121212",
       "paper": "#1f1f1f",
@@ -358,7 +358,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0b1913",
       "paper": "#152a20",
@@ -382,7 +382,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#19130b",
       "paper": "#2a2015",
@@ -403,7 +403,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#18190b",
       "paper": "#272a15",
@@ -427,7 +427,7 @@
       "Le Point d’interrogation",
       "Pwen La"
     ],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0b1419",
       "paper": "#15212a",
@@ -457,7 +457,7 @@
     "aliases": [
       "Very Important Mas"
     ],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#171925",
       "paper": "#242937",
@@ -478,7 +478,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#190c0b",
       "paper": "#2a1615",
@@ -500,7 +500,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0f0b19",
       "paper": "#1b152a",
@@ -522,7 +522,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#19110b",
       "paper": "#2a1e15",
@@ -543,7 +543,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0b1219",
       "paper": "#151f2a",
@@ -564,7 +564,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#190b17",
       "paper": "#2a1527",
@@ -584,7 +584,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#13190b",
       "paper": "#212a15",
@@ -605,7 +605,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#211309",
       "paper": "#36210d",
@@ -625,7 +625,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#190c0b",
       "paper": "#2a1615",
@@ -647,7 +647,7 @@
     "aliases": [
       "Restan La"
     ],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0b1910",
       "paper": "#152a1c",
@@ -673,7 +673,7 @@
       "DEVIRE"
     ],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#19100b",
       "paper": "#2a1c15",
@@ -694,7 +694,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0f190b",
       "paper": "#1a2a15",
@@ -716,7 +716,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#19110b",
       "paper": "#2a1e15",
@@ -737,7 +737,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0b1914",
       "paper": "#152a21",
@@ -758,7 +758,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0b1914",
       "paper": "#152a22",
@@ -778,7 +778,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0c0b19",
       "paper": "#16152a",
@@ -799,7 +799,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#19100b",
       "paper": "#2a1d15",
@@ -822,7 +822,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#241410",
       "paper": "#381d13",
@@ -842,7 +842,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#190b19",
       "paper": "#29152a",
@@ -862,7 +862,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#16190b",
       "paper": "#252a15",
@@ -882,7 +882,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0b1219",
       "paper": "#151f2a",
@@ -904,7 +904,7 @@
     "aliases": [
       "Moun Bitasyon Kapestè"
     ],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#190b0e",
       "paper": "#2a1519",
@@ -924,7 +924,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0b190d",
       "paper": "#152a17",
@@ -944,7 +944,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#110b19",
       "paper": "#1d152a",
@@ -964,7 +964,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#19150b",
       "paper": "#2a2315",
@@ -986,7 +986,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b1919",
       "paper": "#152a29",
@@ -1006,7 +1006,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#190b15",
       "paper": "#2a1524",
@@ -1027,7 +1027,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#11190b",
       "paper": "#1e2a15",
@@ -1049,7 +1049,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b0d19",
       "paper": "#15182a",
@@ -1073,7 +1073,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#190e0b",
       "paper": "#2a1815",
@@ -1095,7 +1095,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#190b18",
       "paper": "#2a1528",
@@ -1115,7 +1115,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#160b19",
       "paper": "#24152a",
@@ -1136,7 +1136,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#081d1c",
       "paper": "#153530",
@@ -1157,7 +1157,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b1519",
       "paper": "#15232a",
@@ -1181,7 +1181,7 @@
       "Medley carnaval (1997) [Live]"
     ],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#190b11",
       "paper": "#2a151d",
@@ -1201,7 +1201,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0d190b",
       "paper": "#172a15",
@@ -1224,7 +1224,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b0d19",
       "paper": "#15172a",
@@ -1244,7 +1244,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#19120b",
       "paper": "#2a1f15",
@@ -1264,7 +1264,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b1916",
       "paper": "#152a25",
@@ -1285,7 +1285,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#190b19",
       "paper": "#2a1529",
@@ -1305,7 +1305,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#14190b",
       "paper": "#222a15",
@@ -1327,7 +1327,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b1019",
       "paper": "#151c2a",
@@ -1348,7 +1348,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#190b0c",
       "paper": "#2a1516",
@@ -1370,7 +1370,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b190f",
       "paper": "#152a1a",
@@ -1390,7 +1390,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#130b19",
       "paper": "#20152a",
@@ -1411,7 +1411,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#19170b",
       "paper": "#2a2615",
@@ -1431,7 +1431,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b1819",
       "paper": "#15272a",
@@ -1452,7 +1452,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#190b14",
       "paper": "#2a1521",
@@ -1472,7 +1472,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#10190b",
       "paper": "#1b2a15",
@@ -1496,7 +1496,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#241021",
       "paper": "#3a182c",
@@ -1517,7 +1517,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#190f0b",
       "paper": "#2a1b15",
@@ -1538,7 +1538,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b1913",
       "paper": "#152a21",
@@ -1559,7 +1559,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#170b19",
       "paper": "#27152a",
@@ -1580,7 +1580,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#17190b",
       "paper": "#262a15",
@@ -1603,7 +1603,7 @@
     "aliases": [
       "Vibration Nouvelle Formule"
     ],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b1319",
       "paper": "#15202a",
@@ -1624,7 +1624,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#190b0f",
       "paper": "#2a151a",
@@ -1645,7 +1645,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b190c",
       "paper": "#152a16",
@@ -1665,7 +1665,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#100b19",
       "paper": "#1c152a",
@@ -1685,7 +1685,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#19140b",
       "paper": "#2a2215",
@@ -1708,7 +1708,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#0b1918",
       "paper": "#152a28",
@@ -1728,7 +1728,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#190b17",
       "paper": "#2a1526",
@@ -1748,7 +1748,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#12190b",
       "paper": "#1f2a15",
@@ -1769,7 +1769,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#0b0e19",
       "paper": "#15192a",
@@ -1789,7 +1789,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#190c0b",
       "paper": "#2a1715",
@@ -1809,7 +1809,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#0b1911",
       "paper": "#152a1d",
@@ -1829,7 +1829,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#150b19",
       "paper": "#23152a",
@@ -1849,7 +1849,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#19190b",
       "paper": "#2a2915",
@@ -1869,7 +1869,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#0b1619",
       "paper": "#15252a",
@@ -1889,7 +1889,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#190b12",
       "paper": "#2a151f",
@@ -1909,7 +1909,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#0e190b",
       "paper": "#192a15",
@@ -1929,7 +1929,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à synthés",
     "palette": {
       "bg": "#0d0b19",
       "paper": "#17152a",
@@ -1948,7 +1948,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#19110b",
       "paper": "#2a1e15",
@@ -2047,7 +2047,7 @@
     "name": "Mas Moul Massif",
     "city": "Le Moule",
     "description": "Né du rassemblement de groupes de quartier du Moule, Mas Moul Massif associe les caisses claires aux tambours en baril, aux chachas et aux conques. Le groupe participe à l’ouverture du 3 janvier 2027.",
-    "category": "Groupe",
+    "category": "Groupe à mas",
     "links": {
       "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement",
       "Repères du groupe": "https://www.lenordguadeloupe.com/blog/top-depart-pour-le-carnaval-de-guadeloupe/",
