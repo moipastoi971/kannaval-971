@@ -115,6 +115,12 @@ def extract(url, soup, names, groups, trusted):
     title = soup.title.get_text(' ',strip=True) if soup.title else ''
     def candidate(gid,kind,src,credit=None):
         target = urljoin(url,src.replace('http://','https://',1))
+        # Une ancienne formation peut avoir porté le même nom.
+        since = groups[gid].get('mediaSince')
+        if since and kind == 'photo':
+            years = [int(y) for y in re.findall(r'(?<!\d)(?:19|20)\d{2}(?!\d)', unquote(url+' '+target+' '+(credit or '')))]
+            if not years or min(years) < since:
+                return
         if host(target) not in {domain, CDN.get(domain)} or len(target)>800:
             return
         if re.search(r'default|placeholder|fallback|blank\.|tracking|pixel|no-image|avatar-default',target,re.I):

@@ -82,7 +82,7 @@
     "id": "yon-de-mas",
     "name": "Yon dé Mas",
     "city": "Grand-Bourg",
-    "description": "À Marie-Galante, Yon dé Mas perpétue les bains collectifs et le mas a roucou sur la plage du 3e Pont. Le groupe anime également le Bik à Carnaval.",
+    "description": "À Grand-Bourg, les tambours à peau de Yon dé Mas accompagnent le carnaval de Marie-Galante. Le groupe perpétue les bains collectifs et le mas a roucou sur la plage du 3e Pont. TEVEKA présente cette famille musicale dans son reportage sur l’ouverture du carnaval de Marie-Galante en 2026.",
     "links": {
       "Programme de Marie-Galante": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
       "RCI": "https://rci.fm/guadeloupe/infos/Societe/Marie-Galante-la-tradition-du-Ben-Demare-respectee-par-les-membres-de-Yon-de-Mas",
@@ -94,7 +94,7 @@
       "Yon de Mas",
       "Yonn de Mas"
     ],
-    "category": "Groupe",
+    "category": "Groupe à po",
     "palette": {
       "bg": "#0b1119",
       "paper": "#151d2a",
@@ -130,7 +130,7 @@
     "id": "samba",
     "name": "Samba",
     "city": "Grand-Bourg",
-    "description": "L’association de Grand-Bourg participe à l’animation culturelle de Marie-Galante. Elle partage le premier Bik à Carnaval de janvier avec Otantik Mass.",
+    "description": "À Grand-Bourg, Samba défile au son des caisses claires. Le groupe partage le premier Bik à Carnaval de janvier avec Otantik Mass. TEVEKA présente cette famille musicale dans son reportage sur l’ouverture du carnaval de Marie-Galante en 2026.",
     "links": {
       "Programme de Marie-Galante": "https://www.lesilesdeguadeloupe.com/fete-manifestation/carnaval-marie-galante-2027/",
       "Annuaire associatif": "https://www.cerfapp.fr/associations/guadeloupe/guadeloupe/grand-bourg/samba-w9g2000742",
@@ -139,7 +139,7 @@
     },
     "songs": [],
     "aliases": [],
-    "category": "Groupe",
+    "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#0b190e",
       "paper": "#152a19",
@@ -2024,11 +2024,12 @@
     "id": "morne-bourg-mass",
     "name": "Morne-Bourg Mass",
     "city": "Petit-Bourg",
-    "description": "Le groupe vient du quartier de Morne-Bourg à Petit-Bourg. Ses tambours accompagnent les enfants de Dégoudi a Timoun à Pointe-à-Pitre le 3 janvier 2027.",
-    "category": "Groupe",
+    "description": "À Petit-Bourg, Morne-Bourg Mass mêle les traditions du mas et du po depuis 2019. Ses tambours accompagnent les enfants de Dégoudi a Timoun à Pointe-à-Pitre le 3 janvier 2027.",
+    "category": "Groupe à mas",
     "links": {
       "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement",
-      "Repères du groupe": "https://kkfet.com/wp-content/uploads/2023/01/Kannaval-Rive-2023-web.pdf#page=16"
+      "Repères du groupe": "https://kkfet.com/wp-content/uploads/2023/01/Kannaval-Rive-2023-web.pdf#page=16",
+      "Dossier des groupes · Dimanche gras 2026": "https://www.scribd.com/document/997925888/Dossier-Groupe-Parade-Dimanche-Gras-2026"
     },
     "songs": [],
     "aliases": [
@@ -2040,7 +2041,8 @@
       "accent": "#8ee5da",
       "heading": "#ffd885",
       "source": "éditoriale"
-    }
+    },
+    "mediaSince": 2019
   },
   {
     "id": "mas-moul-massif",
@@ -2069,11 +2071,12 @@
     "id": "tout-generation-mass",
     "name": "Tout’ Génération Mass",
     "city": "Le Moule",
-    "description": "Le comité carnavalesque du Moule annonce Tout’ Génération Mass parmi les groupes locaux du déboulé du 3 janvier 2027, avec Avan Van et Mas Moul Massif.",
-    "category": "Groupe",
+    "description": "Au Moule, un groupe d’amis fonde Ti Guinée Mass en 2015. Devenu Toutes Générations Mass, le groupe est annoncé devant le CTM le 3 janvier 2027 avec Avan Van et Mas Moul Massif.",
+    "category": "Groupe à mas",
     "links": {
       "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement",
-      "Facebook": "https://www.facebook.com/toutesgenerationsmass/"
+      "Facebook": "https://www.facebook.com/toutesgenerationsmass/",
+      "Dossier des groupes · Dimanche gras 2026": "https://www.scribd.com/document/997925888/Dossier-Groupe-Parade-Dimanche-Gras-2026"
     },
     "songs": [],
     "aliases": [
@@ -2085,7 +2088,8 @@
       "accent": "#ffb078",
       "heading": "#fff1cd",
       "source": "éditoriale"
-    }
+    },
+    "mediaSince": 2015
   },
   {
     "id": "la-yonns-mass",
@@ -2130,11 +2134,13 @@
     "id": "ginger-mass",
     "name": "Ginger Mass",
     "city": "Capesterre-Belle-Eau",
-    "description": "Ginger Mass, association de Capesterre-Belle-Eau, rejoint les groupes invités à défiler au départ du Champ d’Arbaud à Basse-Terre le 3 janvier 2027.",
-    "category": "Groupe",
+    "description": "Ginger Mass est né en juillet 2023 à Capesterre-Belle-Eau, à l’initiative d’un jeune de 17 ans et de ses amis. Le groupe est annoncé au départ du Champ d’Arbaud à Basse-Terre le 3 janvier 2027.",
+    "category": "Groupe à mas",
     "links": {
       "Ouverture 2027 · GCCRP (relais public)": "https://www.findglocal.com/GP/Pointe-%C3%80-Pitre/822148387842254/Gccrp-Groupement",
-      "Repères du groupe": "https://manafrance.org/association/ginger-mass-W9G1011537"
+      "Repères du groupe": "https://manafrance.org/association/ginger-mass-W9G1011537",
+      "Dossier des groupes · Dimanche gras 2026": "https://www.scribd.com/document/997925888/Dossier-Groupe-Parade-Dimanche-Gras-2026",
+      "Parade de Goyave · 2025": "https://rci.fm/sites/default/files/2025-01/Liste%20des%20groupes%20pour%20la%20parade%20carnavalesque%20de%20Goyave%20du%2012.01.2025-1.pdf#page=1"
     },
     "songs": [],
     "aliases": [],
@@ -2144,7 +2150,8 @@
       "accent": "#ffa472",
       "heading": "#ffeabe",
       "source": "éditoriale"
-    }
+    },
+    "mediaSince": 2023
   },
   {
     "id": "tropik-vibes",

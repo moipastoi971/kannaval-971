@@ -76,5 +76,9 @@ class MediaTests(unittest.TestCase):
         docs={m.ALBUM:f'<a href="{cat}">2013</a>',cat:f'<ul id="thumbnails"><li><a href="{url}"><img alt="Vibration"></a></li></ul>',
               url:f'<title>Vibration</title><img id="theMainImage" title="Le groupe Vibration de Sainte-Rose." src="{src}">',src:photo()}
         self.assertEqual(self.run_scan(sources=docs)['added'],1)
+        self.groups[0]['mediaSince']=2023
+        self.assertEqual(self.run_scan(sources=docs)['added'],0)
+        self.groups[0]['mediaSince']=2013
+        self.assertEqual(self.run_scan(sources=docs)['added'],1)
         docs[url]=docs[url].replace('Sainte-Rose','Petit-Bourg')
         self.assertEqual(self.run_scan(sources=docs)['added'],0)
