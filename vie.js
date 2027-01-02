@@ -43,8 +43,11 @@ function within(e,g){
 const visit=(pairs)=>Object.entries(pairs||{}).filter(([,v])=>/^https:\/\//.test(v)).map(([k,v])=>link(v,k)).join('');
 document.addEventListener('load',e=>{if(e.target.matches?.('.group img'))e.target.classList.add('loaded')},true);
 document.addEventListener('error',e=>{if(e.target.matches?.('.group img,.pf-badge,.pf-cover'))e.target.hidden=true},true);
-function directory(){leaveProfile();
- history.replaceState(null,'','#groupes');
+function directory(){
+ navigateTo('#groupes');
+ leaveProfile();
+ // Une vignette chargée tardivement ne doit pas déplacer la liste au retour.
+ dlg.style.overflowAnchor='none';
  panel.innerHTML='<span class="label">Carnaval de Guadeloupe</span><h2>Les groupes</h2><div class="directory-guide">'+familyButton()+'</div><input id="find" type="search" placeholder="Nom, commune, rythme…" aria-label="Rechercher un groupe"><div id="results"></div>';
  const find=$('#find');
  (find.oninput=()=>{
@@ -56,7 +59,12 @@ function directory(){leaveProfile();
  $('#results').innerHTML='<p>'+list.length+' fiche'+(list.length>1?'s':'')+' · Répertoire historique et actuel. La présence dans cet annuaire ne confirme pas une participation en 2027.'+'</p>'+list.map(g=>'<button class="group" data-g="'+safe(g.id)+'">'+((visuals[g.id]?.logo||visuals[g.id]?.avatar)?'<img loading="lazy" alt="" referrerpolicy="no-referrer" src="'+safe((visuals[g.id].logo||visuals[g.id].avatar).url)+'">':'')+'<span><strong>'+safe(g.name)+'</strong><br>'+safe(g.category+' · '+g.city)+'</span></button>').join('');
  })();dlg.showModal();dlg.scrollTop=0
 }
-function group(g,pick,live=false){if(!g)return;if(g.id==='voukoum')return renderVoukoum(g,pick,live);profilePage(g,pick,live)}
+function group(g,pick,live=false){
+ if(!g)return;
+ if(!live)navigateTo('#g-'+g.id+(pick?'/'+pick:''));
+ if(g.id==='voukoum')return renderVoukoum(g,pick,live);
+ profilePage(g,pick,live);
+}
 function leaveProfile(){groupLife?.abort();groupMap?.remove();groupMap=null;dlg.classList.remove('gp');dlg.removeAttribute('style');delete dlg.dataset.gid;vouLife?.abort();vouMap?.remove();vouMap=null;dlg.classList.remove('profile','vk');dlg.removeAttribute('aria-labelledby')}
 document.addEventListener('click',ev=>{
  const g=ev.target.closest('[data-g]'), e=ev.target.closest('[data-event]');

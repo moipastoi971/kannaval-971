@@ -4,9 +4,138 @@ const safe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
 const local=()=>new Date(Date.now()-14400000).toISOString().slice(0,10), fmt=d=>new Date(d+'T12:00Z').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'});
 let data,rows=[],map,layer,selected;
+// Une entrée par écran. Les changements de date d'une fiche gardent son entrée.
+let restoring=false;
+let currentPage={hash:'',depth:0};
+const filters=[q,city,kind,when,day];
+function rememberPage(){
+ if(restoring)return;
+ currentPage.filters=filters.map(input=>input.value);
+ // La liste est masquée sous la carte sur téléphone et renvoie alors zéro.
+ if(items.clientHeight){
+  currentPage.listTop=items.scrollTop;
+  currentPage.pageTop=window.scrollY;
+ }
+ currentPage.filtersOpen=$('#options')?.getAttribute('aria-expanded')==='true';
+ currentPage.top=dlg.scrollTop;
+ currentPage.query=$('#find')?.value||'';
+ currentPage.pick=$('#vselect')?.value;
+ currentPage.month=$('#vfilters [aria-pressed=true]')?.dataset.month;
+ currentPage.expanded=Array.from(panel.querySelectorAll('details'),d=>d.open);
+ currentPage.focusGroup=document.activeElement?.dataset.g;
+ currentPage.focusEvent=document.activeElement?.dataset.event;
+ history.replaceState(currentPage,'');
+}
+function navigateTo(hash){
+ if(restoring||currentPage.hash===hash)return;
+ rememberPage();
+ const {filters,listTop,pageTop,filtersOpen}=currentPage;
+ const depth=currentPage.depth+1;
+ const base=dlg.open?currentPage.base||0:currentPage.depth;
+ currentPage={hash,depth,base,parent:currentPage.hash,filters,listTop,pageTop,filtersOpen};
+ history.pushState(currentPage,'',location.pathname+location.search+hash);
+}
+function profileHash(hash){
+ if(restoring)return;
+ currentPage.hash=hash;
+ history.replaceState(currentPage,'',hash);
+}
+function backToDirectory(){
+ if(currentPage.parent==='#groupes')history.back();
+ else directory();
+}
+function dismiss(){
+ if(currentPage.depth>currentPage.base)history.go(currentPage.base-currentPage.depth);
+ else if(currentPage.depth>0)history.back();
+ else{history.replaceState({hash:'',depth:0},'',location.pathname+location.search);restorePage(history.state)}
+}
+function closeSheet(){
+ if(!dlg.open)return;
+ dlg.close();
+ leaveProfile();
+ panel.replaceChildren();
+}
+function restorePage(state){
+ restoring=true;
+ try{
+  currentPage=state;
+  $('dialog.carnival-guide[open]')?.close();
+  const options=$('#options');
+  if(options&&state.filtersOpen!=null&&state.filtersOpen!==(options.getAttribute('aria-expanded')==='true'))options.click();
+  const {hash,top,query,pick,month,expanded,focusGroup,focusEvent}=state;
+  if(state.filters&&filters.some((input,i)=>input.value!==state.filters[i])){
+   filters.forEach((input,i)=>input.value=state.filters[i]);
+   render();
+  }
+  if(hash==='#groupes'){
+   directory();
+   if(query){$('#find').value=query;$('#find').oninput()}
+  }else if(hash.startsWith('#g-')){
+   const [key,eventId]=hash.slice(3).split('/');
+   group(groups.find(g=>g.id===key),eventId||pick);
+   if(month)panel.querySelector('[data-month="'+CSS.escape(month)+'"]')?.click();
+  }else if(hash==='#veille')openInfo();
+  else{
+   const ev=data.events.find(e=>'#'+e.id===hash);
+   if(ev)openEvent(ev);
+   else{
+    closeSheet();
+    selected=data.events.find(e=>'#carte/'+e.id===hash&&available(e));
+    showMap(hash==='#carte'||!!selected);
+    draw();
+   }
+  }
+  if(dlg.open){
+   panel.querySelectorAll('details').forEach((el,i)=>{if(expanded?.[i])el.open=true});
+   if(focusGroup||focusEvent){
+    const sel=focusGroup?'[data-g="'+CSS.escape(focusGroup)+'"]':'[data-event="'+CSS.escape(focusEvent)+'"]';
+    panel.querySelector(sel)?.focus({preventScroll:true});
+   }
+   if(top!=null)dlg.scrollTop=top;
+  }
+  if(state.listTop!=null)items.scrollTop=state.listTop;
+  if(state.pageTop!=null)window.scrollTo({top:state.pageTop,behavior:'instant'});
+ }finally{restoring=false}
+}
+function startNavigation(){
+ history.scrollRestoration='manual';
+ const hash=location.hash;
+ if(history.state?.hash===hash)restorePage(history.state);
+ else{
+  history.replaceState(currentPage,'',location.pathname+location.search);
+  if(hash){
+   rememberPage();
+   const target={...currentPage,hash,depth:1,base:0,parent:''};
+   delete target.top;
+   history.pushState(target,'',hash);
+   restorePage(target);
+  }
+ }
+ window.addEventListener('popstate',ev=>{
+  if(ev.state?.hash===location.hash)restorePage(ev.state);
+  else{
+   const page={hash:location.hash,depth:currentPage.depth+1,base:currentPage.base||0,parent:currentPage.hash};
+   history.replaceState(page,'');
+   restorePage(page);
+  }
+ });
+ window.addEventListener('pagehide',rememberPage);
+}
+
+
 function showMap(on){
+ if(on){
+  navigateTo(selected?'#carte/'+selected.id:'#carte');
+  closeSheet();
+ }else if(!restoring&&currentPage.hash.startsWith('#carte')){
+  selected=null;
+  currentPage.hash='';
+  history.replaceState(currentPage,'',location.pathname+location.search);
+ }
+
  document.body.classList.toggle('mapmode',on);toggle.textContent=on?'Voir la liste':'Voir la carte';
  if(on)requestAnimationFrame(()=>{map?.invalidateSize();draw()});
+ else if(!restoring&&currentPage.listTop!=null)items.scrollTop=currentPage.listTop;
 }
 function base(){
  if(!window.L){legend.textContent='Carte indisponible. Les fiches restent accessibles dans la liste.';return}
@@ -61,8 +190,10 @@ function eventHours(e){
  const range=e.window&&e.note?.match(/de (\d+h\d*) à (\d+h\d*)/i);
  return range?range[1]+' – '+range[2]:e.time;
 }
-function openEvent(e){leaveProfile();
- history.replaceState(null,'','#'+e.id);
+function openEvent(e){
+ if(!e)return;
+ navigateTo('#'+e.id);
+ leaveProfile();
  const name=data.towns[e.city][0], parade=['Déboulé','Parade'].includes(e.type);
  const lineup=groups.filter(g=>within(e,g)), only=lineup.length===1&&norm(lineup[0].name)===norm(e.org||'');
  const groupLink=g=>`<button data-g="${safe(g.id)}">${safe(g.name)} <span aria-hidden="true">↗</span></button>`;
@@ -110,15 +241,19 @@ function openEvent(e){leaveProfile();
  ${extra('Sources',Array.from(new Set(e.refs)).map(source).join(''))}
  </div>`;
  mountWall($('#evwall'),'e-'+e.id);dlg.scrollTop=0;
- if($('#route'))$('#route').onclick=()=>{selected=e;dlg.close();showMap(true)};
+ if($('#route'))$('#route').onclick=()=>{selected=e;showMap(true)};
  $('#share').onclick=async()=>{try{if(navigator.share)await navigator.share({title:e.title,url:location.href});else{await navigator.clipboard.writeText(location.href);$('#share').textContent='Lien copié'}}catch(err){if(err.name!=='AbortError')window.prompt('Lien à copier',location.href)}};
  dlg.showModal();dlg.scrollTop=0
 }
-$('#close').onclick=()=>dlg.close();dlg.onclose=()=>{leaveProfile();history.replaceState(null,'',location.pathname+location.search);panel.replaceChildren()};
-$('#info').onclick=()=>{
+$('#close').onclick=dismiss;
+dlg.oncancel=ev=>{ev.preventDefault();dismiss()};
+function openInfo(){
+ navigateTo('#veille');
+ leaveProfile();
  panel.innerHTML=watchInfo()+'<h2>Veille carnaval</h2><p>Guide indépendant et évolutif. Heures de Guadeloupe (UTC−4). Les annonces peuvent changer. Vérifiez la source avant de partir.</p><p>Veille programmée toutes les 4 h. Le relevé affiché indique la dernière édition disponible. Les annonces privées ou non publiées peuvent manquer.</p><h3>Programmes suivis</h3>'+Object.keys(data.orgs).map(k=>source('o'+k)).join('')+'<h3>Autres sources</h3>'+['M','A','B','R','W','E','K','L','KK'].map(source).join('')+'<p>Les chiffres sur la carte regroupent les sorties par commune. Les tracés sont des reconstitutions indicatives. Les arrêtés municipaux font foi.</p><small>Fond et géométrie © contributeurs OpenStreetMap, ODbL. La carte charge des tuiles depuis OpenStreetMap. Centres indicatifs des communes complémentaires issus de geo.api.gouv.fr. Aucune géolocalisation demandée.</small>';
  dlg.showModal();dlg.scrollTop=0
 };
+$('#info').onclick=openInfo;
 items.onclick=ev=>{let b=ev.target.closest('[data-key]');if(b)openEvent(data.events.find(e=>e.id===b.dataset.key))};
 toggle.onclick=()=>showMap(!document.body.classList.contains('mapmode'));
 async function refresh(){
@@ -131,13 +266,13 @@ async function refresh(){
  city.value=old;
  $('#stamp').innerHTML='Veille · Guadeloupe<br><b>'+new Date(data.check||data.updated).toLocaleString('fr-FR',{timeZone:'America/Guadeloupe',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+'</b>';
  if(Date.now()-Date.parse(data.check||data.updated)>6*3600000)$('#stamp').innerHTML+='<br>À actualiser';
- const previousId=selected?.id;render();
+ const previousId=selected?.id,previousTop=items.scrollTop;render();items.scrollTop=previousTop;
  if(dlg.open&&dlg.classList.contains('vk'))group(groups.find(g=>g.id===dlg.dataset.gid),$('#vselect')?.value,true);
  if(previousId){selected=rows.find(x=>x.id===previousId&&available(x));draw()}
 }
 $('#groups').onclick=directory;
 base();Promise.all([refresh(),fetch('visuels.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{baseVisuals=v;mergeVisuals()}).catch(()=>{}),fetch('groupes.json',{cache:'no-cache'}).then(r=>r.json()).then(g=>{groups=g.sort((a,b)=>a.name.localeCompare(b.name,'fr'))})]).then(()=>{
- const deep=()=>{if(location.hash.startsWith('#g-')){const [key,pick]=location.hash.slice(3).split('/');return group(groups.find(g=>g.id===key),pick)}if(location.hash==='#groupes')return directory();const e=data.events.find(e=>e.id===location.hash.slice(1));if(e)openEvent(e)};deep();window.onhashchange=deep;
+ startNavigation();
  q.oninput=city.onchange=kind.onchange=render;
  day.onchange=()=>{when.value=day.value?'pick':'next';render()};
  when.onchange=()=>{day.value=when.value==='pick'?local():'';render();if(day.value)day.focus()};

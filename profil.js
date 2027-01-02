@@ -1,5 +1,5 @@
 'use strict';
-let groupMap,groupLife,groupReturn;
+let groupMap,groupLife;
 function groupHeading(g,logo,menu){
  return `<div class="vbar"><button id="vback" aria-label="Retour aux groupes">←</button><b>Kannaval <em>971</em></b></div>
  <div class="identity">${groupMark(g,logo)}<div><h1 id="v-title">${safe(g.name)}</h1><span>${g.id==='voukoum'?'Bas-du-Bourg · Basse-Terre':safe(g.city)}</span>${familyButton(g)}</div></div>
@@ -55,8 +55,7 @@ function mountMosaic(items,start=0){
  prev.onclick=()=>draw(index-1);next.onclick=()=>draw(index+1);draw(start);
 }
 function profilePage(g,pick,live=false){
- const wall=live&&$('#group-wall'),top=dlg.scrollTop,focus=document.activeElement,hash=location.hash;
- if(!live)groupReturn={query:$('#find')?.value||'',scroll:$('#find')?top:0};
+ const wall=live&&$('#group-wall'),top=dlg.scrollTop,focus=document.activeElement;
  leaveProfile();
  groupLife=new AbortController();
  const thread='g-'+g.id, info=watch.groups?.[g.id], media=visuals[g.id]||{};
@@ -102,21 +101,18 @@ function profilePage(g,pick,live=false){
  <div id="v-mur" class="vblock"><div class="vcap">Avec ${name}</div><h2>Vos photos et commentaires</h2><div id="group-wall"></div></div>
  <div class="vblock vcredits"><details><summary>Sources et crédits</summary><p>${logo?'':'Logo non vérifié.'}</p><p>Veille toutes les 4 h${stamp?' · Dernier passage le '+stamp:''}${info?' · '+info.ok+' / '+info.total+' sources consultables':''}. ${!info||info.direct?'':'Aucune source directe suivie lors de ce relevé.'}</p>${credit(logo||avatar)}${assets.map(credit).join('')}${visit(refs)}</details></div></div>`;
  mountMosaic(slides);
- $('#vback').onclick=()=>{
-  const origin=groupReturn;directory();const input=$('#find');input.value=origin.query;input.dispatchEvent(new Event('input'));
-  dlg.scrollTop=origin.scroll;panel.querySelector('[data-g="'+g.id+'"]')?.focus({preventScroll:true});
- };
+ $('#vback').onclick=backToDirectory;
  $('#copygroup').onclick=async ev=>{
   const btn=ev.currentTarget,url=location.href;
   try{if(navigator.share)await navigator.share({title:g.name,url});else{await navigator.clipboard.writeText(url);btn.textContent='Lien copié'}}
   catch(err){if(err.name!=='AbortError')window.prompt('Lien à copier',url)}
  };
  const jump=id=>{const el=$('#v-'+(id==='route'&&!events.length?'agenda':id));el.tabIndex=-1;el.focus({preventScroll:true});el.scrollIntoView({block:'start'})};
- dlg.showModal();dlg.scrollTop=0;history.replaceState(null,'','#'+thread);
+ dlg.showModal();dlg.scrollTop=0;
  function selectEvent(e,scroll){
   $('#vselect').value=e.id;
   const r=watch.routes?.[e.id];
-  if(scroll)history.replaceState(null,'','#'+thread+'/'+e.id);
+  if(scroll)profileHash('#'+thread+'/'+e.id);
   $('#vinfo').innerHTML=`<div class="vcap">${date(e)} · ${safe(e.type)}${past.includes(e)?' · Archive':''}</div><h3>${safe(e.title)}</h3>
   ${safe(e.theme)}<div class="vtimes"><div>${e.window?'Créneau autorisé':'Horaire'}<b>${hour(e)}</b></div></div><strong>${place(e)}</strong><p>${safe(e.note)}</p>
   ${e.steps?.length?`<ol>${e.steps.map(s=>`<li>${safe(s)}</li>`).join('')}</ol>`:''}
@@ -152,7 +148,7 @@ function profilePage(g,pick,live=false){
  }
  if(wall){
   $('#group-wall').replaceWith(wall);if(wall.contains(focus))focus.focus({preventScroll:true});
-  history.replaceState(null,'',hash);dlg.scrollTop=top;
+  dlg.scrollTop=top;
  }else mountWall($('#group-wall'),thread);
 }
 

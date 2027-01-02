@@ -1,7 +1,7 @@
 'use strict';
 let vouMap,vouLife;
 function renderVoukoum(g,pick,live=false){
- const wall=live&&$('#group-wall'),top=dlg.scrollTop,focus=document.activeElement,hash=location.hash;
+ const wall=live&&$('#group-wall'),top=dlg.scrollTop,focus=document.activeElement;
  const prevRecord=live&&$('#v-records button[aria-pressed=true]')?.dataset.album;
  const prevSlide=live&&$('.gnum')?.textContent.split(' ')[0];
  const prevMonth=live&&$('#vfilters [aria-pressed=true]')?.dataset.month;
@@ -110,7 +110,7 @@ function renderVoukoum(g,pick,live=false){
   section.focus({preventScroll:true});
   section.scrollIntoView({block:'start'});
  };
- $('#vback').onclick=directory;
+ $('#vback').onclick=backToDirectory;
  mountMosaic(slides.map(([url,alt])=>({url,alt})),Number(prevSlide||1)-1);
  const album=n=>{
   const [,title,meta,summary,slug]=discs[n];
@@ -128,7 +128,7 @@ function renderVoukoum(g,pick,live=false){
  const layer=L.layerGroup().addTo(map);
  const show=(e,scroll)=>{
   $('#vselect').value=e.id;
-  history.replaceState(null,'','#g-voukoum'+(scroll?'/'+e.id:''));
+  if(scroll)profileHash('#g-voukoum/'+e.id);
   const lakou=atLakou(e), path=published(e)?e.path:null;
   const doc=decision(e), ordered=doc?.kind==='ordered';
   const drawDoc=doc&&(!path||e.betweenJunctions)&&!watch.routes?.[e.id]?.hold;
@@ -222,7 +222,6 @@ function renderVoukoum(g,pick,live=false){
   $('#group-wall').replaceWith(wall);
   if(prevMonth&&months.includes(prevMonth))$('#vfilters [data-month="'+prevMonth+'"]').click();
   if(wall.contains(focus))focus.focus({preventScroll:true});
-  history.replaceState(null,'',hash);
   dlg.scrollTop=top;
  }else mountWall($('#group-wall'),'g-voukoum');
 }
