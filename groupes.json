@@ -997,15 +997,19 @@
   },
   {
     "id": "bouyot-doree",
-    "name": "Bouyot dorée",
+    "name": "Bouyot Doré",
     "city": "Bouillante",
-    "description": "Bouyot dorée appartient aux formations à caisses claires du carnaval à Bouillante. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
+    "description": "À Bouillante, les caisses claires de Bouyot Doré rythment les défilés. Boulevard de Pigeon, l’association organise aussi un marché de Noël avec un chanté Nwèl. Elle figure parmi les 17 groupes annoncés pour l’ouverture du carnaval à Basse-Terre le 3 janvier 2027.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Marché de Noël · Les Îles de Guadeloupe": "https://www.lesilesdeguadeloupe.com/fete-manifestation/le-marche-de-noel/",
+      "Ouverture 2027 · Ville de Basse-Terre": "https://www.ville-basseterre.fr/index.php/actualites/48-evenements/1257-coup-d-envoi-carnaval-2027"
     },
     "songs": [],
-    "aliases": [],
+    "aliases": [
+      "Bouyot dorée"
+    ],
     "category": "Groupe à caisses claires",
     "palette": {
       "bg": "#190b15",
