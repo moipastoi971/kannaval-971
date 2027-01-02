@@ -1620,11 +1620,12 @@
     "id": "arioka",
     "name": "Arioka",
     "city": "Gourbeyre",
-    "description": "Arioka appartient aux formations à caisses claires du carnaval à Gourbeyre. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
+    "description": "À Gourbeyre, les caisses claires d’Arioka donnent le tempo aux danseurs. Lors du carnaval 2025, le GCCRP a classé le groupe deuxième au concours Ambians a Vaval et troisième à Festiféérie.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
       "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
-      "Facebook": "https://www.facebook.com/ariokaofficiel/"
+      "Facebook": "https://www.facebook.com/ariokaofficiel/",
+      "Palmarès 2025 · Karibinfo": "https://www.karibinfo.com/news/guadeloupe-carnaval-le-gccrp-a-recompense-les-laureats/"
     },
     "songs": [],
     "aliases": [],
@@ -1641,11 +1642,12 @@
     "id": "excellence",
     "name": "Excellence",
     "city": "Les Abymes",
-    "description": "Excellence appartient aux formations à caisses claires du carnaval aux Abymes. Dans la parade, les roulements de tambour accompagnent les évolutions des danseurs costumés.",
+    "description": "Aux Abymes, Excellence défile au rythme des caisses claires. En 2025, le groupe a remporté le Major a Vaval du GCCRP, avec deux premières places dans les concours Ambians a Vaval et Festiféérie.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
       "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
-      "Repère documentaire": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre"
+      "Repère documentaire": "https://rci.fm/guadeloupe/infos/Culture/EN-DIRECT-La-parade-du-dimanche-gras-Pointe-Pitre",
+      "Palmarès 2025 · Karibinfo": "https://www.karibinfo.com/news/guadeloupe-carnaval-le-gccrp-a-recompense-les-laureats/"
     },
     "songs": [],
     "aliases": [],
@@ -1682,13 +1684,16 @@
     "id": "phoenix",
     "name": "Phoénix",
     "city": "Bouillante",
-    "description": "Depuis septembre 2017, cette formation de Bouillante défile avec les groupes à synthés. Ses musiciens utilisent une sonorisation mobile.",
+    "description": "À Bouillante, Phoénix fait défiler ses synthétiseurs grâce à une sonorisation mobile. Créée en septembre 2017, la formation figure au palmarès 2025 du GCCRP sous le nom de Phœnix, dans la catégorie des groupes à synthé.",
     "links": {
       "Répertoire · Wikipédia": "https://fr.wikipedia.org/wiki/Carnaval_de_Guadeloupe",
-      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/"
+      "Familles musicales · Trois-Rivières": "https://villetroisrivieres.fr/histoire-et-origines-du-carnaval-en-guadeloupe/",
+      "Palmarès 2025 · Karibinfo": "https://www.karibinfo.com/news/guadeloupe-carnaval-le-gccrp-a-recompense-les-laureats/"
     },
     "songs": [],
-    "aliases": [],
+    "aliases": [
+      "Phœnix"
+    ],
     "category": "Groupe à synthés",
     "palette": {
       "bg": "#19140b",
@@ -2176,5 +2181,72 @@
       "heading": "#ffe6a3",
       "source": "éditoriale"
     }
+  },
+  {
+    "id": "atafaya",
+    "name": "Atafaya",
+    "city": "Sainte-Anne",
+    "description": "À Sainte-Anne, les musiciens d’Atafaya transmettent aux jeunes les rythmes hérités de deux anciens groupes de la commune, Ouragan et Neg Soudé. Fondé en 2001, le groupe a pris la deuxième place dans la catégorie mas au concours du GCCRP en 2025.",
+    "category": "Groupe à mas",
+    "links": {
+      "Dossier des groupes · Dimanche gras 2026": "https://www.scribd.com/document/997925888/Dossier-Groupe-Parade-Dimanche-Gras-2026",
+      "Palmarès 2025 · Karibinfo": "https://www.karibinfo.com/news/guadeloupe-carnaval-le-gccrp-a-recompense-les-laureats/"
+    },
+    "songs": [],
+    "aliases": [
+      "Ata-Faya"
+    ],
+    "palette": {
+      "bg": "#071a25",
+      "paper": "#102e3b",
+      "accent": "#55e5e3",
+      "heading": "#ffebc8",
+      "source": "éditoriale"
+    },
+    "mediaSince": 2001
+  },
+  {
+    "id": "tonshi-mass",
+    "name": "Tonshi Mass",
+    "city": "Pointe-à-Pitre",
+    "description": "Chez Tonshi Mass, les roulements de caisse claire se mêlent aux notes du steel pan, un instrument en métal que l’on frappe avec des baguettes. Né en novembre 2008 dans les cités Chanzy et Henri-IV, ce groupe de ti mas a remporté le premier prix des groupes à mas du GCCRP en 2025.",
+    "category": "Groupe à mas",
+    "links": {
+      "Dossier des groupes · Dimanche gras 2026": "https://www.scribd.com/document/997925888/Dossier-Groupe-Parade-Dimanche-Gras-2026",
+      "Palmarès 2025 · Karibinfo": "https://www.karibinfo.com/news/guadeloupe-carnaval-le-gccrp-a-recompense-les-laureats/"
+    },
+    "songs": [],
+    "aliases": [],
+    "palette": {
+      "bg": "#071a25",
+      "paper": "#102e3b",
+      "accent": "#55e5e3",
+      "heading": "#ffebc8",
+      "source": "éditoriale"
+    },
+    "mediaSince": 2008
+  },
+  {
+    "id": "reality-bimass",
+    "name": "Reality Bimass",
+    "city": "Baie-Mahault",
+    "description": "À Baie-Mahault, d’anciens carnavaliers se sont réunis en 2011 pour fonder Reality Bimass. Entre deux carnavals, l’association propose du soutien scolaire et des spectacles avec sa troupe de danse Reality Dancer’z. En 2025, elle a terminé troisième du concours du GCCRP dans la catégorie mas.",
+    "category": "Groupe à mas",
+    "links": {
+      "Dossier des groupes · Dimanche gras 2026": "https://www.scribd.com/document/997925888/Dossier-Groupe-Parade-Dimanche-Gras-2026",
+      "Palmarès 2025 · Karibinfo": "https://www.karibinfo.com/news/guadeloupe-carnaval-le-gccrp-a-recompense-les-laureats/"
+    },
+    "songs": [],
+    "aliases": [
+      "Réality Bimass"
+    ],
+    "palette": {
+      "bg": "#071a25",
+      "paper": "#102e3b",
+      "accent": "#55e5e3",
+      "heading": "#ffebc8",
+      "source": "éditoriale"
+    },
+    "mediaSince": 2011
   }
 ]
