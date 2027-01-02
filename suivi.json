@@ -1,7 +1,7 @@
 {
- "at": "2027-01-01T20:16:09-04:00",
- "total": 218,
- "ok": 183,
+ "at": "2027-01-01T21:14:11-04:00",
+ "total": 219,
+ "ok": 186,
  "failed": [
   "oGC",
   "g/mas-ka-kle/1",
@@ -17,7 +17,6 @@
   "g/nasyon-a-neg-mawon/4",
   "g/inite-mas/2",
   "g/sonje-sa/2",
-  "g/oualiapa/2",
   "g/mangrov-la/2",
   "g/yo-min-m/2",
   "g/sik-a-mas/2",
@@ -33,7 +32,6 @@
   "g/pikan/4",
   "g/mouvman-kalite/1",
   "g/morne-bourg-mass/1",
-  "image/ginger-mass/cover",
   "image/explosion-v/cover",
   "image/karukera-star/cover",
   "image/van-leve-super-star/cover",
@@ -47,7 +45,7 @@
   "W": "dc6f7ecc8089c40daa9a18cf689b897dca9b628e307863803ae0ed5a44489045",
   "K": "efead19cf3560a424de9e63f6c5ac9ed29000e33a11818afb62b545dfc4f351c",
   "L": "85d2edf800ef66dfb66249da2c9e5d01f0497a7c05a5172fe40c69a8d41b36ad",
-  "M": "28af5b004fe6a57b97b6f562218bdf4e74b237c7de0378bd4a9a69aaafa0075d",
+  "M": "a3bb9fdf65f16eb811438ce279942b988b51c06c5ce6ada10c6dc6f0ff703d8a",
   "A": "39e35de0c05190520cca0693e8e5d173d3c8021f6169d52e876974cebf7df029",
   "oF": "c5cc4fe2c4fd3d2408394cea5de4d9f8623221de039322496948d49ae135a382",
   "oL": "1d5942a5fb658a31d579681542071c66c8b94035bfc872cb0f0b8ecb2e0437dc",
@@ -55,8 +53,8 @@
   "oP": "8a639d34cd9c2bc7b683d758474b0c8b2618df886ee96874fe9843042d83fb75",
   "oI": "0160999d46d9d4737dd1080970f0494e0d33cbd50d595d464abefc23e0199311",
   "oG": "a04e4a549e9c06d9e9cb47b0836122bc83eee60f14d308b22f535d79b2b32fcb",
-  "btRss": "b0057383fa93d92d1456a5626f46ef7225ce61e724aaa0939055080e5f25ec1d",
-  "goRss": "e6fcc45ae2b5a6020339df5d58c795e4500c4cba3913c6c20a65ab97d452186a",
+  "btRss": "7df0a2370a8d09c632b23b2fe17ecb812768ddc7d265793d7502713cf6166202",
+  "goRss": "6c5aca48cd27777cc08c353f8f6fc997964e18d0d920708000b2a4c595df8306",
   "saRss": "bd88c3c14fae14d8a8d36f3e9de956bee2ceadb4facfbe33c94cb257135e2868",
   "btArretes": "5ea3193b384698e0a82e0a239ea529f80d1441c89caa9cce56851a07b23c0824",
   "g/mas-ka-kle/2": "2ee53703d162ad0430fc7474c12bc5b7af3aa733b388d942ef7abbc082f9229a",
@@ -67,8 +65,8 @@
   "g/explosion-v/0": "3898e1271eeb6dd2ada8bb0c9c6b99ca373cb3e83c04c88e62206cb72faafdf8",
   "g/explosion-v/1": "b9b0153ac0e3e2933bc896444f71f2fe6f5ec069f999e86860eb37d77b6e866b",
   "g/akiyo/0": "bacbe07b70c132cc9726f93e8829ee3403abf03bfe6e3915c6761a027fc46b64",
-  "g/akiyo/1": "ec0ef0779ed9b50d39efccffdb9f5d597d217cc3030f153848a2704773ea43b4",
-  "g/voukoum/1": "cade7f1f6439a64986c88dacbf49323bd8ef10092cfae4f45d2e5a48b9657468",
+  "g/akiyo/1": "e2ec4b5825b55e7afae88cc75f4f6bafbd4c21ee3cceaefc4685147cc88326e8",
+  "g/voukoum/1": "459e0de3f9ba688c0b94f6bb4108ca6f6f17a152edbfdc98f61e4680cb210ddd",
   "g/kle-la/0": "c185ba710e46ec5a0f8e027389750ecc31e22b24bfff764ebe3108e8ddc14dbf",
   "g/kle-la/2": "15a68da8eab5fbc9fd7c4e7ffa5faafe2c0fcfca5cf510e6cd83951356a3ca0c",
   "g/kle-la/3": "d81e48092ef2cfc9068e039827de6ff54b4e74670d089107ea0da094080613bd",
@@ -80,7 +78,7 @@
   "g/voukoum/2": "9731bd203002e9c0a5b05c32d00ed2f1163cdbcd980b4af8cfbffb75c25ac912",
   "g/mas-an-nou/1": "4ddab56fdfa256d287ccef75001f6ec6c403e9aa7be38077d9667b5ac599b7a9",
   "g/vim/2": "5ae2dd155aaaeccf4cda21915b48b76bf4d7927a20e547e1c96e20d655200654",
-  "g/vim/3": "266499bf987558096308004c3e5913ec5c22f1cdbe8d43aacbf9813f4557f06a",
+  "g/vim/3": "0af9cebdf6273a79c3d5acea4ba5d7ddd5a390adf0214f142f01a400274779f0",
   "g/nukila/2": "aa5142b4d01dc550c3b36a6fbf953aac283000605daa2a73afad41c3323e835d",
   "g/nukila/3": "8d5f036fa842cbdeab700eff1e003979ec910095f8360ee99bce784d9432aed4",
   "g/kasika/2": "7dfaf94974c2edbfb51a658040a0691f38d75fa5cdd9e093809d38fcd23dcf95",
@@ -89,7 +87,7 @@
   "g/voukoum/5": "5ff1068dfecac5020d9e624bc1f246b78abe4927651a98c68c379c74c562dcc0",
   "g/mas-ka-kle/3": "87d2bba5563d675d528eba8c9cfcf1e63a74990a0c22ee42f7ce47843185cdd9",
   "g/moun-ki-moun/2": "ecb9b3e7d85cd069efb7583c7252713abfda1cf87f9522b09cafb80912b2deee",
-  "g/kontak/4": "200045a186fd831f9547e6242bf847ba82a8f8038bcbf425ffcee7b25c06abb4",
+  "g/kontak/4": "4ad6b22903937d86fd1461cc08a418fe6277c108aedb17b02921f30ed246aab2",
   "image/mangrov-la/logo": "9470e17584ac564a711320e69b776fbabfbe73ccdaac1d38b82aadd996003911",
   "image/inite-mas/logo": "97078370078d979b916e8eae384647b07322e60d3056094730e4a259d8b3d2f8",
   "image/sonje-sa/logo": "d5ade7e9e149fae147274d01c87f609c7a26ebc26fb9fe2047aa850de356d0f7",
@@ -117,13 +115,13 @@
   "image/kle-la/cover": "862f0db23d9a2d6e317d34647cc3ce137c9d078fdf9aa7e86471ae2f16b2b032",
   "image/ti-kanno/logo": "0ee079705d3b5b7bddd009bfec1aed6b4c4268e89c5f9764ef2d526695862390",
   "image/kontak/cover": "24468c82c03ecb0eec17bea3c1e85f3a722d56ed1f6091cf82c8c055e91ca262",
-  "KK": "53ae37ab7687432be84978f17954714261341cc7fd4c0239e28ca1da26d805bb",
-  "KK9": "d106229d301f7f49f9a04aba517266cdf9e95bf0b40fafda2cacb2b8392a2525",
-  "KK16": "b3ea7a8fab50b644e40e69fcd1ad5ac4a610f6f6d5e24a349745a790b245ba53",
-  "KK23": "0244af2c02d582babdc905eceb88e3a12479e6fe01bcca4b1f22ec96389dec00",
+  "KK": "99fe7a71c004723eb5c06a7c1353cbfe7e8faa7b72d3be18149541dfa7123ace",
+  "KK9": "5c280ab47a578f993a5932c2158d0e3ae3e14d92548cc854b5e1342d0348739d",
+  "KK16": "c23516e9b14a2d4e2217a472f1e081fda40a51e1f5e1f7afb2336c6729b811c9",
+  "KK23": "30ef10255574f8f62e4dd46028dcd148bc3bcffff66790766dc3d8fdb68023e0",
   "linkRss": "ce916489dce290e26c48c559586bc27c95b8062550c38a84576c46c6e1fc8510",
-  "cultureRss": "ca9a069f156f27bc43963673160f10a5d1c93fa7e815760e3ab16d98e45ac01e",
-  "presseRss": "8b2a4d3e76b859fd20808cae9ec52e4a7c3d643dd6775a18374579a43727d8b7",
+  "cultureRss": "f8a497875e2892bf61d056a5bbf568b7abde0261b9e3b51960592632bb5aa531",
+  "presseRss": "9f72d6819a4c6d6ef8b627bef358a1eba4625b2bab5a2e92fbab2c3da6bd8eaa",
   "g/moun-ki-moun/4": "d9bcfa835f5ee5e91efa17303bf0929e3899589d3a49cb49751c5cbf02b9c247",
   "g/akiyo/3": "46a09d3dd840af683f109700559c386d2c2dce902ceaa32e50b5980c3eab4db0",
   "g/kongo-karayib/2": "97c7a00eedf711c0bd8413230439927dc13cc33def73699dcba9be3660cb7c88",
@@ -131,7 +129,7 @@
   "g/chenn-la/2": "d22dadf171a96fca8ab94dabf3ec3e1c244bcdc2720164d889470c681f7465fc",
   "g/mas-2-0/2": "0e2eee2f776e7c7948e8ae2bf22b4aeb823983d09968e7d0a7fe74ccb56e491e",
   "g/mas-ay/3": "1c76eda53331bbf1434abfe5d566d1e2bdfb9cffe5c8b56b47188441e8d36dd3",
-  "g/ti-kanno/2": "670bec0b65d66f06c162dbf420499e07a2a461e1363bb62908aee7cb4d4996b6",
+  "g/ti-kanno/2": "675af89d82357e207acc306c203489fc47c02a58da856116d0880fec11e88abf",
   "g/mas-an-mas/2": "10fff40eed9cafb99dfadbf51ee94df90f54043ad3b0db946cdf8eeec7df2ee6",
   "g/avan-van/2": "6d6c2960b23c087ff3a2eb7dbdecfdf06d09ebb340859cb514a1dfd2f1f9dbf1",
   "g/waka/2": "7c59c10de4459c78a8f68ad84223bbce477e764957d49a3365872565c311c1fb",
@@ -139,10 +137,10 @@
   "g/waka-chire-band/2": "ddb454b6a85eaf0e7f10bc0e6174479b5137fbf48dd9179c2f5fb1c410faf96c",
   "g/matamba/2": "4eee61c52a188a016d2f9cd971cedb1081991211e14e59d3af1a36f80f62713f",
   "g/kasika/3": "a94b6a236fb89fdeb367cab07685a04eba5ff6239dd74dcd2430b219e4a28f6d",
-  "g/pirouli-band/2": "2920b96a8c052cb8f9e1350c5026b33ab148ec7c1d46d139dc7a2bed2ea8f8dc",
+  "g/pirouli-band/2": "c632e2bfea004877065caa6cdc534c34a275958e392aa533a88ae9573a847eb9",
   "g/pikan/2": "bb8e753ecc3ac7fb60fb066bad14613bc257075a9d126048c4ecf5c3eb90a66b",
   "g/volcan/2": "085874b53c5abb8d1d944530810e4f9a66b18e065eb0fcb8dc8c1830a494cd5a",
-  "g/kolektif-mas-kiltirel/1": "92a724046161541ade59474a5092af39c04bd9b852e96b97faa1e31c9ab097f6",
+  "g/kolektif-mas-kiltirel/1": "9b987c654b224d9b2b2a2a106e85c31097db096896ef7e7ce85fecae601ba890",
   "image/moun-ki-moun/cover": "68288f9764babf78bf0514356bf6820bb0d3bdf18cde0e7eb9c3bcbb0eb45687",
   "image/mas-2-0/cover": "5adfa81d7dcede4e3e3b7900927c2f624fa399d4abd66f8b1cef3ba870b2ddc6",
   "image/vim/cover": "c10fb4f913c7ab3ad55079e54bc75e2e5b7287b13a42e679d2e97d25cfc08385",
@@ -162,14 +160,14 @@
   "g/tropik-vibes/1": "d026087b1744a71d32445fe5cd2ac80248eb849c16ba8390e974c084e0c5c987",
   "vouProgramme": "d749794e7963a8d1b50c7623a6d584309bf05bb52ad1a4b6763a8964bcdbced7",
   "g/nasyon-a-neg-mawon/5": "eb93eef013d256a2192a4242b26d54dda3f6ffc5122b39e7955c003cf8f9ac08",
-  "g/mas-an-mas/3": "bc655065680dd4499552c1dddcb9f42429e9c0500ff402141bbcb48b080072e4",
-  "g/double-face/3": "158b191762bff0b14f2d9dbbe1cca2039e84d5e85f6bd603bee7b2d2f8eb5c05",
-  "g/guimbo-all-star/3": "e8e65314fcd37c2a41a0cd8293013cf525fdacdb4d38822a4307922abc3411a5",
+  "g/mas-an-mas/3": "1cf7cfb7c091f5d9445974a8812bba59958b7f0dc1ac47520cb672160412f4b1",
+  "g/double-face/3": "9b7fed261f15b37c3998417e484bdc641306af7696150cd96fe62f298acb2737",
+  "g/guimbo-all-star/3": "8cbd7c9f67d6fd481e6f900668f7bd4c7f7e9811e728a8a5ebbd957626a1d55b",
   "g/guimbo-all-star/5": "269f3590a5814ebdd042cf946010445932cce52a3b62bf6a6c8d084d5d6850f3",
-  "g/atout-band/3": "be1c2abf1a5d0afeea66e766d8f672aa86dbe31b5e134b5befae594d8ef768bc",
-  "g/pirouli-band/3": "214d5758e720fee5617202cf93216052ef6d5f596f54ed05e968dfbcdd006731",
+  "g/atout-band/3": "c82bab09a61243f2c108ea00848b1b463ce6115f050a3ec8d75614a0469b9d1e",
+  "g/pirouli-band/3": "ae1da36136acd62683a32a487943c1a6ad9e33018a3eb4ea9e7fd15fc3bd83b0",
   "g/pirouli-band/5": "eacc06edfd49db59d11741095a696f13cb77ba1587caa4305b49d4dd706618cf",
-  "g/pikan/3": "3748667ba395a550e179e8d2d0f3dbde291ca18d25e6207d300c0aee6fd57da8",
+  "g/pikan/3": "1ba661194fc958ea45d6b179257b59546f719c72606b148f3d4ed8ee6c1c41b9",
   "image/inite-mas/cover": "0a3177886332ea71135b1fb7f49d5c2a6a71880be721090a7ccb501c5102eb4e",
   "image/waka-chire-band/cover": "e36ab7e79b11b8753e1707e547e5968e2ca779d7ef6530b6c7bce4d3aebb85ca",
   "image/mas-2-0/logo": "4a87efd27d815ddee1cab25c816be90fd9bc216e5a40a1fd6d2908b3f429f0cd",
@@ -208,50 +206,52 @@
   "image/ti-bwa/cover": "7c8b9bbdee20f59b8147eae66f6fe6af6eb3edb8f4fe855e83e950b7a69e520f",
   "image/toumblack-tns/cover": "832159b664a31fb982ab5418ea2f20add87fbc22bcf65c5ceaefb6beb3eb6589",
   "g/yon-de-mas/3": "171c02b1251064372cbaabf8d1d3bf983a46a481a7cc07268e6da95451017ed7",
-  "g/nasyon-a-neg-mawon/3": "21b6baa8d1878e98dd3d1257a7d9315361624d9b01f7e3851fa3e50c6e3cd984",
+  "g/nasyon-a-neg-mawon/3": "0eaa946ff6511431ede74a732d2e54faa06faa2cfe19b3282d2a8eb47bfec4ba",
   "g/le-pwen/2": "b4c714e47e9df6d3876d7c03b1ee4cc7c422a2cc87f483ab54792f67953d45f3",
-  "g/vim/5": "a7c003fdc58270ebcdd0a45a925ffa1ae0874dedd4022e4efc4c1c13a04188e9",
-  "g/mas-a-wobe/3": "ecea4fef068bd815f3803ba544fd06539970b0ffaeaf0c36ba07abd280cdd965",
-  "g/inite-mas/3": "b6a937ab30ee118f6d147642aabb6155a22151efe50690d1ab47e9872e72af89",
-  "g/oualiapa/2": "b3ca21b60408fc572bc25f6ad0374c92390a021d9b8aa08a779ce579f52110bf",
-  "g/avan-van/3": "5e0f9627d47615c183abd13785542cbe8fbdc5d1dff85130591eb63643579b47",
-  "g/pikanga/2": "4b0deee7be62bf23a1dc4a167fa18f26aae96ca447175df2e42a57370242ed1e",
-  "g/golden-star-114/2": "32bb606ef2401f6b7873a15e6b0d3fe5f944bb259cc1e3a840cbf74e9aa6ab6a",
-  "g/akwarel/2": "692c0ee7a65e2c714c6defba42a099ae034321f7ac06c1d2847a601f7cc68d4d",
-  "g/arioka/2": "67cda34f11571b8b6c802498250a258f562ce9b73d7e8f855a5e9af4b699c82a",
-  "g/mas-moul-massif/2": "bdefecb25e10dadd1bf342eacd8797e2e4799f17d370abd06101c4efbfffba9f",
+  "g/vim/5": "d510ec17e57b645afa5d66107527d46b5381dcae816bde1de7d34776e4550786",
+  "g/mas-a-wobe/3": "5009cc6bab1daec06880c8a271beea725dac8cc6412723944aa6e1586fbfe92d",
+  "g/inite-mas/3": "bb7b8e515df27740c666d94f1b2cd588cfa4a3f74180ba1af8e5d9a7593dc0e0",
+  "g/oualiapa/2": "d625c6c85a829d0bebf6b851189793d009f8150836f388c09809cb0880cc1165",
+  "g/avan-van/3": "91e16083e504ce8b9018486fe45ecdfa5cb6f57f00514d1f2da68f691e5d3b5d",
+  "g/pikanga/2": "1ef4f7e960e8aae3b3ff463b255af1dbee5f02ebec166b5c1aaf535bc4b0ad1b",
+  "g/golden-star-114/2": "ccf69ccaeef14ea598a6fd36e2911ffc6184df9dbbc646de6f5ed54662691e9f",
+  "g/akwarel/2": "d8eef9fa01a4e854f0ffd03bce130821f2828c8653b02b1fa4fd4eac0e7ce600",
+  "g/arioka/2": "f4b3df4d1be3f3c0a32b7d78a603dff488239697f68b51597954bb21a3f7aa89",
+  "g/mas-moul-massif/2": "cf89d16ba9460bddbb6aa69129f95a18523c4d4af699d6381916afbe33d23002",
   "image/le-pwen/cover": "8be921d31a5bfece6fb1fc5cfc20bb10a434081dc6fe4093c5847faf18b72688",
-  "g/lyannaj/2": "1571e1ee88a2a7dc52d8a8f91fa4a80d011085d4c940ac6cbac2f2be2e302cbc",
-  "g/tout-generation-mass/1": "695f2dc7f0cf9902562ce770e576fb759e2f990b54b248a56a0847e7ba5cf223",
+  "g/lyannaj/2": "4d707b05bcd55db902b9ffee0a9016bc9ef6eb00195941b7a493f7fb28924a97",
+  "g/tout-generation-mass/1": "1fe6cc5c3a95ad6cf7cef7156fe88965e19eb6ded91a1f05cf8f215b444fe4f7",
   "image/vibration/logo": "11a73f8d82702ae6d2e270c431f780968b9067e1f81e02aab863187533db0268",
   "image/mouvman-kalite/logo": "70071090ef3656d3e6b62774f09f1aa263dcbccb1ff90498064650dd8a698db3",
   "image/mouvman-kalite/cover": "00eee0d61edda7048d44863b6e36b9d3bcda51b8efb41455a60d551a6670680a",
-  "trace0103bt0": "9d38acef4d4562fe5fb5f3c6e31b8e2f7e5cab8b919dfe85191aaa2d131e152b"
+  "trace0103bt0": "9d38acef4d4562fe5fb5f3c6e31b8e2f7e5cab8b919dfe85191aaa2d131e152b",
+  "g/morne-bourg-mass/2": "e91d38d69d4f98d0f37444e19173877101130412df85716ec98ad7ce8ab74f80",
+  "g/ginger-mass/3": "9092f2f48e93645454e744f92fd2f255d33d77c1d26c58d2af10bedeb6f4162f"
  },
  "changed": [
   "M",
-  "oP",
   "KK",
   "KK9",
   "KK16",
   "KK23",
   "btRss",
   "goRss",
+  "cultureRss",
   "presseRss",
   "g/akiyo/1",
   "g/voukoum/1",
   "g/nasyon-a-neg-mawon/3",
+  "g/vim/3",
   "g/vim/5",
   "g/mas-a-wobe/3",
   "g/inite-mas/3",
+  "g/oualiapa/2",
   "g/ti-kanno/2",
   "g/mas-an-mas/3",
   "g/avan-van/3",
-  "g/double-face/2",
   "g/double-face/3",
   "g/guimbo-all-star/3",
   "g/pikanga/2",
-  "g/kontak/2",
   "g/kontak/4",
   "g/atout-band/3",
   "g/golden-star-114/2",
@@ -261,7 +261,6 @@
   "g/pirouli-band/3",
   "g/arioka/2",
   "g/pikan/3",
-  "g/volcan/2",
   "g/kolektif-mas-kiltirel/1",
   "g/mas-moul-massif/2",
   "g/tout-generation-mass/1"
@@ -315,7 +314,7 @@
  "base": "cabb60402c0f052e7ed18edea9d5c636a94ea326f11fcaf8a27f6fd0874e1eae",
  "times": {},
  "municipal": {
-  "signature": "4d42c70db5ff9982215f43a46514faf33202313ed433632d9e1f3636fe862239",
+  "signature": "f808b0a7cb5dca12ae9233a7e5efabd5e401d0e110181f48c4011baea022e348",
   "status": "ok",
   "docs": {
    "https://www.villedugosier.fr/IMG/pdf/arrete_no2026-20_daj_1_.pdf": {
@@ -4496,7 +4495,7 @@
    }
   }
  },
- "pdfUpdated": "2027-01-01T20:16:09-04:00",
+ "pdfUpdated": "2027-01-01T21:14:11-04:00",
  "groups": {
   "mas-ka-kle": {
    "events": [
@@ -4667,10 +4666,6 @@
     {
      "title": "Mas Maten",
      "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
-    },
-    {
-     "title": "Mas Maten",
-     "url": "https://www.lesilesdeguadeloupe.com/fete-manifestation/gwoup-a-po-kalandriye-mas-2027/"
     }
    ]
   },
@@ -4713,6 +4708,10 @@
    "ok": 6,
    "direct": 1,
    "changed": [
+    {
+     "title": "Apple Music",
+     "url": "https://music.apple.com/fr/artist/vim/1580395765"
+    },
     {
      "title": "Facebook",
      "url": "https://www.facebook.com/vim971/"
@@ -4767,9 +4766,14 @@
   "oualiapa": {
    "events": [],
    "total": 3,
-   "ok": 2,
+   "ok": 3,
    "direct": 1,
-   "changed": []
+   "changed": [
+    {
+     "title": "Facebook",
+     "url": "https://www.facebook.com/oualiapa/"
+    }
+   ]
   },
   "ka-mass-ka": {
    "events": [],
@@ -4970,10 +4974,6 @@
    "direct": 1,
    "changed": [
     {
-     "title": "Repère documentaire",
-     "url": "https://www.lesilesdeguadeloupe.com/commerce-service/double-face-mas-xperience/"
-    },
-    {
      "title": "Facebook",
      "url": "https://www.facebook.com/doubleface971/"
     }
@@ -5058,10 +5058,6 @@
    "ok": 4,
    "direct": 2,
    "changed": [
-    {
-     "title": "Office de tourisme",
-     "url": "https://www.lesilesdeguadeloupe.com/commerce-service/kontak-dans-les-coulisses-du-carnaval-immersion-backstage/"
-    },
     {
      "title": "Facebook",
      "url": "https://www.facebook.com/GuadeloupeKontak/"
@@ -5322,10 +5318,6 @@
    "direct": 0,
    "changed": [
     {
-     "title": "Repère documentaire",
-     "url": "https://www.lesilesdeguadeloupe.com/commerce-service/volcan-snap-carnaval/"
-    },
-    {
      "title": "Parade d’ouverture",
      "url": "https://www.mediatac.fr/carnaval-guadeloupe/"
     }
@@ -5413,10 +5405,6 @@
    "direct": 1,
    "changed": [
     {
-     "title": "Calendrier du collectif",
-     "url": "https://www.lesilesdeguadeloupe.com/fete-manifestation/gwoup-a-po-kalandriye-mas-2027/"
-    },
-    {
      "title": "Repère documentaire",
      "url": "https://www.kariculture.net/kolektif-mas-kiltirel-presente-larel-an-nou/"
     },
@@ -5458,8 +5446,8 @@
    "events": [
     "0103pptimoun"
    ],
-   "total": 2,
-   "ok": 0,
+   "total": 3,
+   "ok": 1,
    "direct": 0,
    "changed": []
   },
@@ -5481,8 +5469,8 @@
    "events": [
     "0103moctm"
    ],
-   "total": 2,
-   "ok": 1,
+   "total": 3,
+   "ok": 2,
    "direct": 1,
    "changed": [
     {
@@ -5523,8 +5511,8 @@
    "events": [
     "0103bt0"
    ],
-   "total": 7,
-   "ok": 6,
+   "total": 9,
+   "ok": 8,
    "direct": 0,
    "changed": [
     {
@@ -5549,10 +5537,10 @@
   }
  },
  "media": {
-  "at": "2027-01-01T20:16:09-04:00",
+  "at": "2027-01-01T21:14:11-04:00",
   "groups": 100,
-  "pages": 44,
-  "unavailable": 0,
+  "pages": 43,
+  "unavailable": 1,
   "rejected": 0,
   "added": 0,
   "items": {
